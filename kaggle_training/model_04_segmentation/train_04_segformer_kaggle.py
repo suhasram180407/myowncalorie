@@ -363,7 +363,7 @@ def main() -> int:
         else:
             bad_ep += 1
 
-        # Atomic checkpoint save with full resume state
+        # Atomic checkpoint save with full resume state (Phase 6 required files)
         ckpt_payload = {
             "epoch": ep,
             "global_step": global_step,
@@ -386,14 +386,22 @@ def main() -> int:
         tmp_ck = last_ck.with_suffix(".tmp")
         torch.save(ckpt_payload, tmp_ck)
         tmp_ck.replace(last_ck)
+        shutil.copy2(last_ck, CKPT_DIR / "last_checkpoint.pt")
+        if bad_ep == 0:
+            shutil.copy2(last_ck, CKPT_DIR / "best_checkpoint.pt")
         if ep % CONFIG["backup_frequency_epochs"] == 0:
             shutil.copy2(last_ck, CKPT_DIR / f"backup_ep{ep:03d}.pt")
             maybe_upload_drive(last_ck, "GDRIVE_SEG_FOLDER_ID")
 
-        (WORK / "04_segformer_progress.json").write_text(
-            json.dumps({"latest": rec, "best_miou": best_miou, "bad_ep": bad_ep, "stopped_for_time": False}, indent=2),
-            encoding="utf-8",
-        )
+        import csv as _csv
+        with (CKPT_DIR / "metrics_history.csv").open("w", newline="", encoding="utf-8") as cf:
+            w = _csv.DictWriter(cf, fieldnames=list(hist[0].keys()))
+            w.writeheader()
+            w.writerows(hist)
+        state_json = {"latest": rec, "best_miou": best_miou, "bad_ep": bad_ep, "stopped_for_time": False, "last_checkpoint_sha256": sha256_file(last_ck)}
+        (CKPT_DIR / "training_state.json").write_text(json.dumps(state_json, indent=2) + "\n", encoding="utf-8")
+        (CKPT_DIR / "run_manifest.json").write_text(json.dumps({"config": CONFIG, "manifest_sha256": manifest_hash, "gpu": gpu_name, "resumed_from": str(resume_src) if resume_src else None, "epochs_in_history": len(hist)}, indent=2) + "\n", encoding="utf-8")
+        (WORK / "04_segformer_progress.json").write_text(json.dumps(state_json, indent=2) + "\n", encoding="utf-8")
         if bad_ep >= patience:
             print(f"[EARLY_STOP] Triggered at epoch {ep} (best_mIoU={best_miou:.4f}).", flush=True)
             break
@@ -423,10 +431,11 @@ def main() -> int:
             t_runs.append((time.perf_counter() - t0) * 1000.0)
     pt_cpu_ms = round(float(np.median(t_runs)), 2)
 
-    # Export package (PyTorch safetensors + config + category_id.txt + optional ONNX)
+    # Export package (PyTorch + safetensors + config + category_id.txt + ONNX + report + SHA-256 manifest)
     if EXPORT_DIR.exists():
         shutil.rmtree(EXPORT_DIR)
     shutil.copytree(best_dir, EXPORT_DIR)
+    torch.save(best_cpu.state_dict(), EXPORT_DIR / "segformer_b0_best.pt")
     if cat_path and cat_path.exists():
         shutil.copy2(cat_path, EXPORT_DIR / "category_id.txt")
 
@@ -438,7 +447,7 @@ def main() -> int:
                 self.m = m
             def forward(self, pixel_values: torch.Tensor) -> torch.Tensor:
                 return self.m(pixel_values=pixel_values).logits
-        onnx_p = EXPORT_DIR / "segformer_b0_foodseg103.onnx"
+        onnx_p = EXPORT_DIR / "segformer_b0.onnx"
         torch.onnx.export(_SegWrap(best_cpu), dummy, str(onnx_p), input_names=["pixel_values"], output_names=["logits"], opset_version=17, dynamo=False)
         sess = ort.InferenceSession(str(onnx_p), providers=["CPUExecutionProvider"])
         ort_out = sess.run(None, {"pixel_values": dummy.numpy()})[0]
@@ -467,8 +476,23 @@ def main() -> int:
         "history": hist,
     }
     meta_no_hist = {k: v for k, v in rep.items() if k not in ("history", "per_class_iou")}
+    (EXPORT_DIR / "segformer_config.json").write_text(json.dumps(meta_no_hist, indent=2) + "\n", encoding="utf-8")
     (EXPORT_DIR / "metadata.json").write_text(json.dumps(meta_no_hist, indent=2) + "\n", encoding="utf-8")
+    (EXPORT_DIR / "metrics.json").write_text(json.dumps(rep, indent=2) + "\n", encoding="utf-8")
     (WORK / "04_segformer_metrics.json").write_text(json.dumps(rep, indent=2) + "\n", encoding="utf-8")
+    if (CKPT_DIR / "metrics_history.csv").exists():
+        shutil.copy2(CKPT_DIR / "metrics_history.csv", EXPORT_DIR / "training_history.csv")
+    (EXPORT_DIR / "evaluation_report.md").write_text(
+        f"# Model 04 — SegFormer-B0 FoodSeg103 Evaluation\n\n"
+        f"- **GPU:** {gpu_name}\n- **Epochs completed:** {len(hist)}\n"
+        f"- **Best val mIoU (400-img monitor):** {best_miou:.4f}\n"
+        f"- **Full test metrics (n={len(va_rows)}):** `{json.dumps(full_eval)}`\n"
+        f"- **ONNX export:** `{json.dumps(onnx_info)}`\n"
+        f"- **Limitation:** 104-class semantic *ingredient* masks, NOT individual dish instances.\n",
+        encoding="utf-8",
+    )
+    sha_map = {p.name: {"sha256": sha256_file(p), "bytes": p.stat().st_size} for p in sorted(EXPORT_DIR.iterdir()) if p.is_file()}
+    (EXPORT_DIR / "sha256_manifest.json").write_text(json.dumps(sha_map, indent=2) + "\n", encoding="utf-8")
 
     zip_path = WORK / "foodseg103_segformer_b0.zip"
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
