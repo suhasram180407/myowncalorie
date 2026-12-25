@@ -1,0 +1,5 @@
+# Model comparison — 2026-12-14
+
+**Exploratory result only; production model rejected.** A real 24-image Nutrition5k kcal-regression pilot (17 train, 4 validation, 3 held-out test; dish IDs disjoint) trained randomly initialized MobileNetV3-small on CUDA for five epochs. The held-out test MAE was **80.10 kcal**, RMSE **81.51 kcal**, R² **−28.20**. A train-mean baseline had **22.79 kcal MAE** on the same three test dishes: the learned model was worse. It was **not promoted** and must not provide live meal calories. See `reports/classification_training_report.md` and `models/registry/pilots/nutrition5k_20261214/manifest.json` for exact predictions, hashes and split counts. A three-dish test is too small for reliable claims.
+
+The four intended end-to-end baselines (fixed per food; reference recipe/default portion; recipe/learned portion; complete dish+ingredient pipeline) **cannot yet be compared** because no evaluated Indian dish classifier, instance segmentation, reference recipes or independent real-meal dataset exist. No classifier precision/F1 is claimed.

@@ -1,0 +1,22 @@
+# Research engineering smoke only: 24 AI-inspected CC BY/CC0 Commons crops.
+# Labels are provisional, only 3 classes, 5 held-out images; NOT production.
+dataset:
+  image_column: image_path
+  label_column: class_name
+  group_column: group_id
+training:
+  architecture: mobilenet_v3_small
+  pretrained: false
+  image_size: 128
+  epochs: 4
+  freeze_epochs: 0
+  early_stopping_patience: 3
+  batch_size: 4
+  mixed_precision: true
+  learning_rate: 0.001
+  finetune_learning_rate: 0.0001
+  weight_decay: 0.0001
+  seed: 20261215
+  device: auto
+  deterministic: true
+  split: [0.7, 0.15, 0.15]

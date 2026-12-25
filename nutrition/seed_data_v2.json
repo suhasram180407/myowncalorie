@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "description": "Three USDA SR Legacy 2019 ready-to-eat reference foods; 10 additional validated mg micronutrients per 100 g. Not Indian mixed recipes.",
+  "source_authority": "USDA FoodData Central SR Legacy, publication 2019-04-01; official API foodNutrients per 100 g and cited foodPortions. Additional mg micronutrients revalidated against direct API JSON on 2026-12-15.",
+  "recipes": [
+    {
+      "recipe_id": "usda-sr-legacy-169757-white-rice-cooked-cup-micronutrients-v2",
+      "ingredients": [
+        {
+          "name": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "mass_g": "158",
+          "per_100g": {
+            "energy_kcal": "130",
+            "protein_g": "2.69",
+            "total_fat_g": "0.28",
+            "saturated_fat_g": "0.077",
+            "carbohydrate_g": "28.17",
+            "fiber_g": "0.4",
+            "sugars_g": "0.05",
+            "sodium_mg": "1",
+            "calcium_mg": "10.0",
+            "iron_mg": "0.2",
+            "magnesium_mg": "12.0",
+            "potassium_mg": "35.0",
+            "zinc_mg": "0.49",
+            "vitamin_c_mg": "0.0",
+            "thiamin_mg": "0.02",
+            "riboflavin_mg": "0.013",
+            "niacin_mg": "0.4",
+            "vitamin_b6_mg": "0.093"
+          },
+          "evidence": {
+            "kind": "authoritative_citation",
+            "organization": "USDA FoodData Central, SR Legacy",
+            "citation": "FDC ID 169757, SR Legacy publication 2019-04-01; foodNutrients per 100 g, baseline IDs 1008,1003,1004,1258,1005,1079,2000,1093; additional mg nutrient IDs 1087,1089,1090,1092,1095,1162,1165,1166,1167,1175",
+            "url": "https://api.nal.usda.gov/fdc/v1/food/169757?api_key=DEMO_KEY"
+          }
+        }
+      ],
+      "serving": {
+        "name": "cup",
+        "quantity": "1",
+        "grams_per_unit": "158",
+        "evidence": {
+          "kind": "authoritative_citation",
+          "organization": "USDA FoodData Central, SR Legacy",
+          "citation": "FDC ID 169757; foodPortions: 1 cup = 158 g",
+          "url": "https://api.nal.usda.gov/fdc/v1/food/169757?api_key=DEMO_KEY"
+        }
+      }
+    },
+    {
+      "recipe_id": "usda-sr-legacy-173424-hard-boiled-egg-large-micronutrients-v2",
+      "ingredients": [
+        {
+          "name": "Egg, whole, cooked, hard-boiled",
+          "mass_g": "50",
+          "per_100g": {
+            "energy_kcal": "155",
+            "protein_g": "12.58",
+            "total_fat_g": "10.61",
+            "saturated_fat_g": "3.267",
+            "carbohydrate_g": "1.12",
+            "fiber_g": "0",
+            "sugars_g": "1.12",
+            "sodium_mg": "124",
+            "calcium_mg": "50.0",
+            "iron_mg": "1.19",
+            "magnesium_mg": "10.0",
+            "potassium_mg": "126.0",
+            "zinc_mg": "1.05",
+            "vitamin_c_mg": "0.0",
+            "thiamin_mg": "0.066",
+            "riboflavin_mg": "0.513",
+            "niacin_mg": "0.064",
+            "vitamin_b6_mg": "0.121"
+          },
+          "evidence": {
+            "kind": "authoritative_citation",
+            "organization": "USDA FoodData Central, SR Legacy",
+            "citation": "FDC ID 173424, SR Legacy publication 2019-04-01; foodNutrients per 100 g, baseline IDs 1008,1003,1004,1258,1005,1079,2000,1093; additional mg nutrient IDs 1087,1089,1090,1092,1095,1162,1165,1166,1167,1175",
+            "url": "https://api.nal.usda.gov/fdc/v1/food/173424?api_key=DEMO_KEY"
+          }
+        }
+      ],
+      "serving": {
+        "name": "large egg",
+        "quantity": "1",
+        "grams_per_unit": "50",
+        "evidence": {
+          "kind": "authoritative_citation",
+          "organization": "USDA FoodData Central, SR Legacy",
+          "citation": "FDC ID 173424; foodPortions: 1 large egg = 50 g",
+          "url": "https://api.nal.usda.gov/fdc/v1/food/173424?api_key=DEMO_KEY"
+        }
+      }
+    },
+    {
+      "recipe_id": "usda-sr-legacy-171265-whole-milk-cup-micronutrients-v2",
+      "ingredients": [
+        {
+          "name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "mass_g": "244",
+          "per_100g": {
+            "energy_kcal": "61",
+            "protein_g": "3.15",
+            "total_fat_g": "3.25",
+            "saturated_fat_g": "1.865",
+            "carbohydrate_g": "4.8",
+            "fiber_g": "0",
+            "sugars_g": "5.05",
+            "sodium_mg": "43",
+            "calcium_mg": "113.0",
+            "iron_mg": "0.03",
+            "magnesium_mg": "10.0",
+            "potassium_mg": "132.0",
+            "zinc_mg": "0.37",
+            "vitamin_c_mg": "0.0",
+            "thiamin_mg": "0.046",
+            "riboflavin_mg": "0.169",
+            "niacin_mg": "0.089",
+            "vitamin_b6_mg": "0.036"
+          },
+          "evidence": {
+            "kind": "authoritative_citation",
+            "organization": "USDA FoodData Central, SR Legacy",
+            "citation": "FDC ID 171265, SR Legacy publication 2019-04-01; foodNutrients per 100 g, baseline IDs 1008,1003,1004,1258,1005,1079,2000,1093; additional mg nutrient IDs 1087,1089,1090,1092,1095,1162,1165,1166,1167,1175",
+            "url": "https://api.nal.usda.gov/fdc/v1/food/171265?api_key=DEMO_KEY"
+          }
+        }
+      ],
+      "serving": {
+        "name": "cup",
+        "quantity": "1",
+        "grams_per_unit": "244",
+        "evidence": {
+          "kind": "authoritative_citation",
+          "organization": "USDA FoodData Central, SR Legacy",
+          "citation": "FDC ID 171265; foodPortions: 1 cup = 244 g",
+          "url": "https://api.nal.usda.gov/fdc/v1/food/171265?api_key=DEMO_KEY"
+        }
+      }
+    }
+  ]
+}

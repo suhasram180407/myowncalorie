@@ -1,0 +1,436 @@
+# Canonical regional food taxonomy & alias table for South India + pan-India dishes.
+# Preserves all stable IDs from configs/food_taxonomy.yaml (food_001..food_090) and
+# extends with canonical IDs food_091..food_134 for Tamil Nadu, Kerala, Puducherry,
+# Karnataka, Andhra Pradesh, Telangana, and Pan-India everyday dishes.
+# Regional names & transliterations map as aliases instead of duplicate classes.
+# Every class documents visible ingredient cues, verified recipe catalog links (or null),
+# and whether the dish is reliably distinguishable from a single photograph alone.
+version: 2
+priority_regions:
+  - Tamil Nadu
+  - Kerala
+  - Puducherry
+  - Karnataka
+  - Andhra Pradesh
+  - Telangana
+  - Pan-India
+
+extended_classes:
+  - id: food_091
+    name: mini_idli
+    category: breakfast
+    regions: [Tamil Nadu, Puducherry, Karnataka]
+    ingredient_description: Small steamed rice-and-urad-dal cakes, often tossed in ghee/sambar.
+    recipe_mapping_id: katori-idli-home
+    visually_distinguishable: true
+    visual_note: Distinguishable by bite-sized button shape served in clusters or soaked in sambar.
+  - id: food_092
+    name: sweet_pongal
+    category: breakfast
+    regions: [Tamil Nadu, Puducherry, Andhra Pradesh]
+    ingredient_description: Rice and moong dal cooked with jaggery, ghee, cashews, and cardamom.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Dark golden-brown color with visible jaggery gloss and roasted cashews vs pale ven pongal.
+  - id: food_093
+    name: puttu
+    category: breakfast
+    regions: [Kerala, Tamil Nadu, Puducherry]
+    ingredient_description: Steamed cylindrical rice flour and grated coconut layers.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct cylindrical tube shape with alternating white rice flour and coconut bands.
+  - id: food_094
+    name: kadala_curry
+    category: gravies
+    regions: [Kerala]
+    ingredient_description: Black chickpeas simmered in roasted coconut, onion, and spiced brown gravy.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Dark brown thick gravy with visible whole black chickpeas.
+  - id: food_095
+    name: avial
+    category: vegetables
+    regions: [Kerala, Tamil Nadu]
+    ingredient_description: Mixed native vegetables in coarse grated coconut, cumin, and curd sauce with coconut oil.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Chunky mixed vegetables (drumstick, carrot, yam, plantain) coated in pale yellow coconut paste.
+  - id: food_096
+    name: thoran
+    category: vegetables
+    regions: [Kerala]
+    ingredient_description: Finely chopped vegetables dry-sauteed with grated coconut, curry leaves, and green chillies.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Dry finely minced vegetable dish with visible white grated coconut flakes; overlaps with TN poriyal.
+  - id: food_097
+    name: olan
+    category: gravies
+    regions: [Kerala]
+    ingredient_description: Ash gourd and cowpeas gently simmered in thin coconut milk with curry leaves.
+    recipe_mapping_id: null
+    visually_distinguishable: false
+    visual_note: Pale white watery coconut-milk curry; easily confused with white kurma or stew without close-up.
+  - id: food_098
+    name: bisi_bele_bath
+    category: rice
+    regions: [Karnataka]
+    ingredient_description: Spiced rice, toor dal, mixed vegetables, tamarind, and ghee mash.
+    recipe_mapping_id: katori-sambar-home
+    visually_distinguishable: false
+    visual_note: Visually close to Tamil sambar rice (food_051); regional spice blend not reliably visible.
+  - id: food_099
+    name: neer_dosa
+    category: breakfast
+    regions: [Karnataka]
+    ingredient_description: Thin soft lacy white crepe made from ground soaked rice batter.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Very pale, soft, translucent folded white crepe lacking golden crispness of plain dosa.
+  - id: food_100
+    name: ragi_mudde
+    category: staple
+    regions: [Karnataka]
+    ingredient_description: Steamed finger millet flour shaped into smooth dark-brown balls.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct smooth glossy dark-brown spherical dumpling.
+  - id: food_101
+    name: akki_rotti
+    category: breakfast
+    regions: [Karnataka]
+    ingredient_description: Savoury rice-flour flatbread studded with onion, dill/coriander, and green chillies.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Thick pale speckled flatbread with visible chopped onions and herbs.
+  - id: food_102
+    name: pesarattu
+    category: breakfast
+    regions: [Andhra Pradesh, Telangana]
+    ingredient_description: Green moong dal crepe typically topped with chopped onion, ginger, and chillies.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct greenish-olive hue compared to golden fermented rice-urad dosa.
+  - id: food_103
+    name: pulihora
+    category: rice
+    regions: [Andhra Pradesh, Telangana]
+    ingredient_description: Tangy tamarind rice tempered with peanuts, chana dal, curry leaves, and dried chillies.
+    recipe_mapping_id: null
+    visually_distinguishable: false
+    visual_note: Close to Tamil puliyodarai (food_049) — mapped as shared concept alias below when identical.
+  - id: food_104
+    name: pappu
+    category: gravies
+    regions: [Andhra Pradesh, Telangana]
+    ingredient_description: Thick cooked lentil dal tempered with garlic, cumin, red chillies, and leafy greens/tomato.
+    recipe_mapping_id: katori-toor-dal-home
+    visually_distinguishable: false
+    visual_note: Visually overlaps with yellow dal/toor dal; exact leaf/vegetable variety often requires close-up.
+  - id: food_105
+    name: gongura_pachadi
+    category: sides
+    regions: [Andhra Pradesh, Telangana]
+    ingredient_description: Tangy dark-green/brown chutney made from sorrel leaves, red chillies, and tempered spices.
+    recipe_mapping_id: null
+    visually_distinguishable: false
+    visual_note: Dark coarse chutney easily confused with tamarind/curry-leaf/coriander thokku.
+  - id: food_106
+    name: puducherry_fish_curry
+    category: seafood
+    regions: [Puducherry, Tamil Nadu]
+    ingredient_description: Coastal tangy fish curry with tamarind, tomato, curry leaves, and optional coconut milk.
+    recipe_mapping_id: null
+    visually_distinguishable: false
+    visual_note: Visual appearance overlaps with general South Indian/Kerala fish curry unless garnish differs.
+  - id: food_107
+    name: vegetable_pulao
+    category: rice
+    regions: [Pan-India]
+    ingredient_description: Fragrant basmati rice cooked with whole spices, peas, carrots, and beans.
+    recipe_mapping_id: katori-veg-pulao-home
+    visually_distinguishable: true
+    visual_note: Lighter hue with discrete whole grains vs darker layered biryani.
+  - id: food_108
+    name: dal_makhani
+    category: gravies
+    regions: [Pan-India]
+    ingredient_description: Creamy slow-cooked black urad dal and kidney beans finished with butter/cream.
+    recipe_mapping_id: katori-dal-makhani-home
+    visually_distinguishable: true
+    visual_note: Rich dark reddish-brown creamy texture often swirled with cream.
+  - id: food_109
+    name: dal_tadka
+    category: gravies
+    regions: [Pan-India]
+    ingredient_description: Yellow lentils finished with hot ghee tempering of cumin, garlic, and red chilli.
+    recipe_mapping_id: katori-dal-tadka-home
+    visually_distinguishable: true
+    visual_note: Bright golden yellow lentil base with visible dark-red/brown spice tempering layer.
+  - id: food_110
+    name: palak_paneer
+    category: gravies
+    regions: [Pan-India]
+    ingredient_description: Fresh paneer cubes simmered in pureed spinach and aromatic spices.
+    recipe_mapping_id: katori-palak-paneer-home
+    visually_distinguishable: true
+    visual_note: Vibrant opaque green spinach gravy with white rectangular paneer cubes.
+  - id: food_111
+    name: kadai_paneer
+    category: gravies
+    regions: [Pan-India]
+    ingredient_description: Paneer cubes tossed with bell peppers, onions, and chunky spiced tomato gravy.
+    recipe_mapping_id: katori-kadai-paneer-home
+    visually_distinguishable: true
+    visual_note: Orange-red chunky gravy with distinct green/red capsicum and onion petals.
+  - id: food_112
+    name: aloo_gobi
+    category: vegetables
+    regions: [Pan-India]
+    ingredient_description: Dry stir-fry of potato cubes and cauliflower florets with turmeric and cumin.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct golden-yellow cauliflower florets alongside diced potatoes.
+  - id: food_113
+    name: bhindi_masala
+    category: vegetables
+    regions: [Pan-India]
+    ingredient_description: Sliced okra sauteed with onions, tomatoes, and dry spices.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Easily identifiable green tubular okra slices with visible seeds.
+  - id: food_114
+    name: chole_bhature
+    category: meal
+    regions: [Pan-India]
+    ingredient_description: Spiced chickpea curry served with puffed deep-fried leavened flatbread.
+    recipe_mapping_id: katori-chole-bhature-home
+    visually_distinguishable: true
+    visual_note: Combo of large puffed golden bhatura and dark-brown chickpea curry.
+  - id: food_115
+    name: pav_bhaji
+    category: snack
+    regions: [Pan-India]
+    ingredient_description: Spiced mashed mixed-vegetable curry served with butter-toasted soft bread rolls.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Red-orange thick vegetable mash alongside square toasted pav buns and chopped onion.
+  - id: food_116
+    name: kal_dosa
+    category: breakfast
+    regions: [Tamil Nadu, Puducherry]
+    ingredient_description: Soft, thick, slightly spongy fermented rice-urad dosa cooked on a thick griddle.
+    recipe_mapping_id: katori-dosa-home
+    visually_distinguishable: true
+    visual_note: Smaller, thicker, porous soft disc compared to thin crisp plain/paper dosa.
+  - id: food_117
+    name: paniyaram
+    category: breakfast
+    regions: [Tamil Nadu, Karnataka, Kerala]
+    ingredient_description: Bite-sized spherical fermented rice-lentil dumplings cooked in a cast-iron mould.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct golden-brown round balls with crisp exterior; sweet vs savoury cannot always be told visually.
+  - id: food_118
+    name: salna
+    category: gravies
+    regions: [Tamil Nadu, Puducherry]
+    ingredient_description: Thin, oily, aromatic spiced gravy with coconut and fennel served with parotta.
+    recipe_mapping_id: null
+    visually_distinguishable: false
+    visual_note: Thin reddish-orange broth closely resembling other TN meat/veg gravies (empty vs chicken/mutton).
+  - id: food_119
+    name: matta_rice
+    category: rice
+    regions: [Kerala]
+    ingredient_description: Parboiled Kerala red rice with thick plump pinkish-brown grains.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct thick reddish-tan parboiled grains vs slender white basmati/sona masoori rice.
+  - id: food_120
+    name: erissery
+    category: vegetables
+    regions: [Kerala]
+    ingredient_description: Pumpkin or yam and cowpeas cooked with ground coconut and topped with fried grated coconut.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Thick orange-yellow mash topped with toasted golden-brown grated coconut.
+  - id: food_121
+    name: pachadi
+    category: sides
+    regions: [Kerala, Tamil Nadu]
+    ingredient_description: Yogurt-based coconut and mustard side dish with vegetables (cucumber, beetroot, pineapple).
+    recipe_mapping_id: null
+    visually_distinguishable: false
+    visual_note: Thick creamy white/pink yogurt side; overlaps visually with raita except beetroot pachadi.
+  - id: food_122
+    name: kerala_fish_fry
+    category: seafood
+    regions: [Kerala, Tamil Nadu, Puducherry]
+    ingredient_description: Pan-fried whole or steak fish marinated in red chilli, turmeric, and curry leaves.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Crispy reddish-brown spiced fish fillet/slice, often garnished with fried curry leaves.
+  - id: food_123
+    name: chicken_stew
+    category: gravies
+    regions: [Kerala]
+    ingredient_description: Mild creamy white coconut-milk stew with chicken, potatoes, carrots, and whole spices.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Pale ivory coconut-milk broth with large potato/carrot chunks alongside appam/idiyappam.
+  - id: food_124
+    name: pazham_pori
+    category: snack
+    regions: [Kerala]
+    ingredient_description: Ripe nendran banana slices coated in flour batter and deep-fried golden.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Elongated golden-yellow crispy battered fritters with visible banana end/cross-section.
+  - id: food_125
+    name: banana_chips
+    category: snack
+    regions: [Kerala, Tamil Nadu]
+    ingredient_description: Thin crisp raw plantain slices fried in coconut oil with turmeric and salt.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Distinct thin bright-yellow circular/oval wavy crisps.
+  - id: food_126
+    name: unniyappam
+    category: snack
+    regions: [Kerala, Tamil Nadu]
+    ingredient_description: Small dark-brown sweet fried rice-jaggery-banana dumplings.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Dark caramelized glossy round balls smaller and darker than savoury paniyaram.
+  - id: food_127
+    name: paneer_butter_masala
+    category: gravies
+    regions: [Pan-India]
+    ingredient_description: Paneer cubes simmered in smooth rich tomato-cashew-butter gravy.
+    recipe_mapping_id: katori-paneer-butter-masala-home
+    visually_distinguishable: true
+    visual_note: Smooth bright orange-red glossy gravy with rectangular white paneer cubes.
+  - id: food_128
+    name: butter_chicken
+    category: gravies
+    regions: [Pan-India]
+    ingredient_description: Tandoor-roasted chicken pieces in creamy spiced tomato-butter sauce.
+    recipe_mapping_id: katori-butter-chicken-home
+    visually_distinguishable: false
+    visual_note: Closely resembles chicken tikka masala and paneer butter masala when chunks are submerged.
+  - id: food_129
+    name: rajma_chawal
+    category: meal
+    regions: [Pan-India]
+    ingredient_description: Red kidney bean curry served over steamed white rice.
+    recipe_mapping_id: katori-rajma-chawal-home
+    visually_distinguishable: true
+    visual_note: Reddish-brown gravy with visible kidney beans paired with plain white rice.
+  - id: food_130
+    name: aloo_paratha
+    category: bread
+    regions: [Pan-India]
+    ingredient_description: Whole-wheat flatbread stuffed with spiced mashed potato and pan-roasted with ghee/butter.
+    recipe_mapping_id: katori-aloo-paratha-home
+    visually_distinguishable: false
+    visual_note: Stuffed paratha filling (aloo vs gobi vs paneer) is difficult to distinguish unless cut open.
+  - id: food_131
+    name: jeera_rice
+    category: rice
+    regions: [Pan-India]
+    ingredient_description: Steamed basmati rice tempered with cumin seeds and ghee.
+    recipe_mapping_id: katori-jeera-rice-home
+    visually_distinguishable: true
+    visual_note: White fluffy rice grains distinctly flecked with dark roasted cumin seeds.
+  - id: food_132
+    name: chicken_tikka
+    category: non_veg
+    regions: [Pan-India]
+    ingredient_description: Char-grilled boneless chicken chunks marinated in yogurt and red spices.
+    recipe_mapping_id: katori-chicken-tikka-home
+    visually_distinguishable: true
+    visual_note: Distinct bright red-orange charred boneless pieces.
+  - id: food_133
+    name: jalebi
+    category: sweet
+    regions: [Pan-India]
+    ingredient_description: Coiled deep-fried batter spirals soaked in saffron sugar syrup.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Iconic glossy orange coiled pretzel-spiral shape.
+  - id: food_134
+    name: gulab_jamun
+    category: sweet
+    regions: [Pan-India]
+    ingredient_description: Deep-fried khoya milk dumplings soaked in rose/cardamom sugar syrup.
+    recipe_mapping_id: null
+    visually_distinguishable: true
+    visual_note: Glossy dark-brown spherical balls resting in clear syrup.
+
+# Canonical aliases & transliterations (Tamil, Malayalam, Kannada, Telugu, Hindi/English)
+# Maps regional synonyms to a SINGLE canonical ID — zero duplicate classes.
+aliases:
+  food_005: [idly, idlis, steamed rice cake, "இட்லி", "ഇഡ്ഡലി", "ಇಡ್ಲಿ", "ఇడ్లీ"]
+  food_006: [dosai, sada dosa, "தோசை", "ദോശ", "ದೋಸೆ", "దోశ"]
+  food_007: [sambhar, tiffin sambar, arachuvitta sambar, drumstick sambar, "சாம்பார்", "സാമ്പാർ", "ಸಾಂಬಾರ್", "సాంబార్"]
+  food_035: [plain dosai, roast dosa, paper dosa]
+  food_036: [masala dosai, aloo dosa, mysore masala dosa, "மசாலா தோசை", "മസാല ദോശ"]
+  food_037: [rava dosai, ravai dosai, onion rava dosa]
+  food_038: [uthappam, oothappam, oothapam, "ஊத்தப்பம்", "ഊത്തപ്പം"]
+  food_040: [khara pongal, ghee pongal, pongal, huggi, "வெண் பொங்கல்", "പൊങ്കൽ"]
+  food_041: [upma, uppittu, rava uppuma, "உப்புமா", "ഉപ്പുമാവ്", "ಉಪ್ಪಿಟ್ಟು", "ఉప్మా"]
+  food_043: [string hoppers, nool puttu, sevai, "இடியாப்பம்", "ഇടിയപ്പം"]
+  food_044: [palappam, vellappam, hoppers, "ஆப்பம்", "അപ്പം"]
+  food_046: [thayir sadam, dahi chawal, mosaranna, "தயிர் சாதம்", "തൈര് സാദം"]
+  food_047: [elumichai sadam, chitranna, "எலுமிச்சை சாதம்"]
+  food_049: [puliyodarai, puliyogare, pulihora, telugu tamarind rice, "புளியோதரை"]
+  food_051: [sambar sadam, bisibele bath, "சாம்பார் சாதம்"]
+  food_055: [carrot porial, carrot thoran, "கேரட் பொரியல்", "ക്യാരറ്റ് തോരൻ"]
+  food_056: [beans porial, beans thoran, "பீன்ஸ் பொரியல்", "ബീൻസ് തോരൻ"]
+  food_057: [cabbage porial, muttaikose poriyal, cabbage thoran, "முட்டைகோஸ் பொரியல்"]
+  food_058: [beetroot porial, beetroot thoran, "பீட்ரூட் பொரியல்"]
+  food_059: [urulaikizhangu poriyal, potato fry, aloo fry, "உருளைக்கிழங்கு பொரியல்"]
+  food_064: [rasam, pepper rasam, tomato rasam, "ரசம்", "രസം", "రసం"]
+  food_070: [meen kuzhambu, meen curry, fish curry, kerala fish curry, "மீன் குழம்பு", "മീൻ കറി"]
+  food_071: [thengai chutney, nariyal chutney, "தேங்காய் சட்னி", "തേങ്ങാ ചട്നി"]
+  food_072: [thakkali chutney, kara chutney, "தக்காளி சட்னி"]
+  food_074: [pudina chutney, mint chutney, "புதினா சட்னி"]
+  food_079: [medu vadai, ulundu vadai, uzhunnu vada, vada, vadai, uddina vada, "மெது வடை", "ഉഴുന്ന് വട"]
+  food_080: [paruppu vadai, chana dal vada, ambode, "மசாலா வடை", "പരിപ്പ് വട"]
+  food_083: [puri, poori masala, "பூரி", "പൂരി"]
+  food_084: [roti, phulka, chapathi, "சப்பாத்தி", "ചപ്പാത്തി"]
+  food_085: [malabar parotta, kerala parotta, barotta, porotta, "பரோட்டா", "പൊറോട്ട"]
+  food_092: [sakkarai pongal, chakkara pongal, sweet pongal, "சர்க்கரை பொங்கல்", "ശർക്കര പൊങ്കൽ"]
+  food_093: [pittu, rice puttu, "புட்டு", "പുട്ട്"]
+  food_094: [kadala, black chickpea curry, "കടല കറി"]
+  food_095: [aviyal, "அவியல்", "അവിയൽ"]
+  food_096: [vegetable thoran, "തോരൻ"]
+  food_098: [bisi bele bhath, "ಬಿಸಿಬೇಳೆ ಬಾತ್"]
+  food_099: [neer dosai, "ನೀರ್ ದೋಸೆ"]
+  food_100: [ragi ball, kelvaragu kali, "ರಾಗಿ ಮುದ್ದೆ", "கேழ்வரகு களி"]
+  food_101: [akki roti, "ಅಕ್ಕಿ ರೊಟ್ಟಿ"]
+  food_102: [pesarattu dosa, green gram dosa, "పెసరట్టు"]
+  food_103: [pulihora, tamarind rice andhra, "పులిహోర"]
+  food_104: [dal andhra, mudda pappu, tomato pappu, "పప్పు"]
+  food_105: [sorrel leaves chutney, gongura pickle, "గోంగూర పచ్చడి"]
+  food_116: [set dosa, sponge dosa, "கல் தோசை"]
+  food_117: [kuzhi paniyaram, paddu, gundponglu, unniyappam savoury, "குழி பணியாரம்"]
+  food_118: [empty salna, parotta salna, "சால்னா"]
+  food_119: [palakkadan matta rice, kerala red rice, "മട്ട അരി"]
+  food_120: [mathanga erissery, "എരിശ്ശേരി"]
+  food_121: [cucumber pachadi, beetroot pachadi, "പച്ചടി", "பச்சடி"]
+  food_122: [meen varuval, meen fry, fish fry, "மீൻ வறுവൽ", "മീൻ വറുത്തത്"]
+  food_123: [kerala chicken stew, ishtu, "ചിക്കൻ സ്റ്റൂ"]
+  food_124: [ethakka appam, banana fritter, "പഴം പൊരി"]
+  food_125: [nendran chips, upperi, "ഏത്തക്കായ ഉപ്പേരി"]
+  food_126: [karappam, "ഉണ്ണിയപ്പം"]
+  food_129: [rajma, kidney bean curry rice, "राजमा चावल"]
+  food_133: [jangiri, imarti, "ஜிலேபி", "जलेबी"]
+  food_134: [jamun, "குலாப் ஜாமுன்", "गुलाब जामुन"]
+
+# Explicit notes on visual indistinguishability & duplicate prevention
+visual_distinguishability_policy:
+  description: Dishes marked visually_distinguishable=false must return alternative candidates and request user confirmation rather than claiming certainty from a single RGB photo.
+  shared_regional_note: TN puliyodarai (food_049) & AP pulihora (food_103), and TN sambar rice (food_051) & KA bisi bele bath (food_098), remain distinct recipe entries because spice/oil profiles differ while sharing visual aliases for recognition ambiguity.

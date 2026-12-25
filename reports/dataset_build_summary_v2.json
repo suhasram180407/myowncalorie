@@ -1,0 +1,34 @@
+{
+  "total_rgb_scanned": 30533,
+  "unique_sha256": 29855,
+  "unique_non_aug_originals": 29855,
+  "segmentation_masks": 7118,
+  "depth_raw_files": 3474,
+  "hard_excluded": 690,
+  "task_datasets": {
+    "1_food_vs_nonfood": {
+      "total": 7834,
+      "food": 3980,
+      "non_food": 3854
+    },
+    "2_classification": {
+      "total": 12355,
+      "classes": 257
+    },
+    "3_regional_fine_grained": 2396,
+    "4_vlm_finetune": {
+      "train": 2387,
+      "val": 822
+    },
+    "5_detection": {
+      "images": 1643,
+      "unique_groups": 1393,
+      "boxes": 4559
+    },
+    "6_segmentation": 7070,
+    "7_ingredients_classes": 104,
+    "8_piece_counting_candidates": 1805,
+    "9_portion_measured_weight": 3473,
+    "10_independent_eval": 268
+  }
+}

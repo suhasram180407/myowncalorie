@@ -1,0 +1,58 @@
+{
+  "architecture": "mobilenet_v3_small",
+  "created_at_utc": "2026-12-14T18:02:49.043744+00:00",
+  "dataset_license": "CC BY 4.0",
+  "dataset_source": "https://github.com/google-research-datasets/Nutrition5k",
+  "device": "cuda",
+  "epochs_completed": 5,
+  "model_sha256": "182b30ecd8a4af12edf34e70d58816f9e70ad5c754cfa9c84cf954eed6c2ac4c",
+  "pretrained": false,
+  "seed": 20261214,
+  "split_counts": {
+    "test": 3,
+    "train": 17,
+    "val": 4
+  },
+  "status": "pilot_not_promoted",
+  "task": "exploratory_nutrition5k_kcal_regression",
+  "test_metrics": {
+    "actual_kcal": [
+      103.30000305175781,
+      103.29999542236328,
+      71.29999542236328
+    ],
+    "mae_kcal": 80.10306199391682,
+    "predicted_kcal": [
+      12.530285835266113,
+      12.530269622802734,
+      12.530252456665039
+    ],
+    "r2": -28.197503839860094,
+    "rmse_kcal": 81.51107772064587,
+    "samples": 3
+  },
+  "test_train_mean_baseline_mae_kcal": 22.79368564705885,
+  "torch": "2.6.0+cu124",
+  "validation_history": [
+    {
+      "epoch": 1,
+      "validation_mae_kcal": 124.66336214542389
+    },
+    {
+      "epoch": 2,
+      "validation_mae_kcal": 123.7198497056961
+    },
+    {
+      "epoch": 3,
+      "validation_mae_kcal": 125.75516617298126
+    },
+    {
+      "epoch": 4,
+      "validation_mae_kcal": 125.38090932369232
+    },
+    {
+      "epoch": 5,
+      "validation_mae_kcal": 124.6113840341568
+    }
+  ]
+}

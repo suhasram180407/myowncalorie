@@ -1,0 +1,153 @@
+{
+  "model": "efficientnet_b0",
+  "sha256": "533262d72576b379f7c6b3d269be82a30f1e93ecee90f377ac0b574a64057b5b",
+  "thresholds": {
+    "food": 0.68,
+    "ambiguous_low": 0.48
+  },
+  "independent_eval_n": 268,
+  "confusion": {
+    "tp": 14,
+    "tn": 249,
+    "fp": 5,
+    "fn": 0
+  },
+  "accuracy": 0.9813,
+  "far_nonfood_accepted": 0.0197,
+  "frr_food_rejected": 0.0,
+  "median_cpu_ms": 27.75,
+  "by_source": {
+    "commons_negatives": {
+      "n": 4,
+      "acc": 1.0
+    },
+    "food5k_cc0_eval": {
+      "n": 249,
+      "acc": 0.9839
+    },
+    "vlm_benchmark_commons": {
+      "n": 7,
+      "acc": 0.8571
+    },
+    "vlm_south_indian_eval": {
+      "n": 8,
+      "acc": 1.0
+    }
+  },
+  "synthetic_empty_plate": {
+    "accepted": false,
+    "status": "no_food_detected",
+    "prob": 0.0004
+  },
+  "all_commons_negatives": [
+    {
+      "cat": "electronics",
+      "file": "50364389.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0002
+    },
+    {
+      "cat": "electronics",
+      "file": "53206232.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0001
+    },
+    {
+      "cat": "electronics",
+      "file": "58816981.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0
+    },
+    {
+      "cat": "electronics",
+      "file": "81129435.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0001
+    },
+    {
+      "cat": "kitchen_utensils",
+      "file": "183820851.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0138
+    },
+    {
+      "cat": "people",
+      "file": "112919211.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0008
+    },
+    {
+      "cat": "people",
+      "file": "193447766.png",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0001
+    },
+    {
+      "cat": "people",
+      "file": "9447170.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0058
+    },
+    {
+      "cat": "people",
+      "file": "98401264.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.002
+    },
+    {
+      "cat": "scenery",
+      "file": "134682226.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0
+    },
+    {
+      "cat": "scenery",
+      "file": "915077.jpg",
+      "accepted": false,
+      "status": "no_food_detected",
+      "prob": 0.0006
+    }
+  ],
+  "errors_sample": [
+    {
+      "kind": "FP_nonfood_accepted",
+      "path": "datasets/raw/vlm_benchmark_commons_20261216/159656798/original.jpg",
+      "prob": 0.9915,
+      "status": "food_candidate"
+    },
+    {
+      "kind": "FP_nonfood_accepted",
+      "path": "datasets/raw/food5k/extracted/evaluation/non_food/239.jpg",
+      "prob": 0.6332,
+      "status": "ambiguous_food"
+    },
+    {
+      "kind": "FP_nonfood_accepted",
+      "path": "datasets/raw/food5k/extracted/evaluation/non_food/270.jpg",
+      "prob": 0.8245,
+      "status": "food_candidate"
+    },
+    {
+      "kind": "FP_nonfood_accepted",
+      "path": "datasets/raw/food5k/extracted/evaluation/non_food/272.jpg",
+      "prob": 0.5463,
+      "status": "ambiguous_food"
+    },
+    {
+      "kind": "FP_nonfood_accepted",
+      "path": "datasets/raw/food5k/extracted/evaluation/non_food/30.jpg",
+      "prob": 0.8416,
+      "status": "food_candidate"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "license": "Apache-2.0 (per official model card)",
+  "prepared_directory": "D:\\myowncalorie\\models\\pretrained\\smolvlm2_500m\\prepared",
+  "total_bytes": 2034845339,
+  "files": [
+    {
+      "name": "added_tokens.json",
+      "bytes": 4739,
+      "publisher_hash": "71dc811700b6aa9274d3697ee7d4fb2d5375e766",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/added_tokens.json"
+    },
+    {
+      "name": "chat_template.json",
+      "bytes": 517,
+      "publisher_hash": "98b2b9d2f85a5c6c6b6c70ecf74e41d4b7d5d849",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/chat_template.json"
+    },
+    {
+      "name": "config.json",
+      "bytes": 3767,
+      "publisher_hash": "2463e842695989a207176fdb249327a494b05cfb",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/config.json"
+    },
+    {
+      "name": "generation_config.json",
+      "bytes": 136,
+      "publisher_hash": "eace9aa6d392fd94dbe0c90825074c53fd7ecd4a",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/generation_config.json"
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 466391,
+      "publisher_hash": "69503b13f727ba3812b6803e97442a6de05ef5eb",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/merges.txt"
+    },
+    {
+      "name": "model.safetensors",
+      "bytes": 2029990624,
+      "publisher_hash": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3",
+      "hash_method": "sha256",
+      "local_sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/model.safetensors"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "bytes": 599,
+      "publisher_hash": "bf7669a38692ad141d333db3be18bd55cb6e2c59",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/preprocessor_config.json"
+    },
+    {
+      "name": "processor_config.json",
+      "bytes": 67,
+      "publisher_hash": "83df8c48da1f41e1a9129a4bc2aba000eb2b529f",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/processor_config.json"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 868,
+      "publisher_hash": "2b5aee28d56c0e9d89ff6bc70818fba986a90ca9",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/special_tokens_map.json"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 3548256,
+      "publisher_hash": "a4005d1cf3170a31600a5c96f95768166cbc2b28",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/tokenizer.json"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 28713,
+      "publisher_hash": "2e2fd27c1e4a3998998b9922d6a6866523b42069",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/tokenizer_config.json"
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 800662,
+      "publisher_hash": "0ad5ecc2035b7031b88afb544ee95e2d49baa484",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/blob/4cde9d208e19519c36917aa170fffc7e381aa0ad/vocab.json"
+    }
+  ],
+  "created_utc": "2026-12-16T15:55:34.164162+00:00",
+  "status": "downloaded_verified_not_evaluated",
+  "trust_remote_code": false
+}

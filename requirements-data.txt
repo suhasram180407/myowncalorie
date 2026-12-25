@@ -1,0 +1,7 @@
+# Processing dependencies (install only for approved dataset work).
+Pillow==11.2.1
+numpy==2.2.6
+pandas==2.3.0
+scikit-learn==1.7.0
+opencv-python-headless==4.11.0.86
+albumentations==2.0.8

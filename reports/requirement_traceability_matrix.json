@@ -1,0 +1,1166 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-15T16:11:22.884719+00:00",
+  "overall_status": "FAIL",
+  "source_specification": "latest user-supplied 29-section MyOwnCal directive plus MASTER.md and CLAUDE.md",
+  "limits": "Milestones aggregate subrequirements; PASS covers only the actual scenario evidence stated, not global product acceptance.",
+  "requirements": [
+    {
+      "requirement_id": "M00",
+      "original_requirement": "Audit existing implementation",
+      "implementation_files": [
+        "MASTER.md",
+        "CLAUDE.md",
+        "PROJECT_STATUS.md",
+        "reports/FINAL_ACCEPTANCE_REPORT.md"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Original long prompt is available in conversation, but MASTER.md stores only a summary",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -m pytest -q backend/tests nutrition/tests tests/data_pipeline tests/ml",
+      "acceptance_criteria": "Pass original milestone gate M on executed evidence",
+      "actual_evidence": "Read source/registry/reports; this matrix and prioritized backlog generated",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "MASTER.md",
+        "CLAUDE.md",
+        "PROJECT_STATUS.md",
+        "reports/FINAL_ACCEPTANCE_REPORT.md"
+      ]
+    },
+    {
+      "requirement_id": "M01",
+      "original_requirement": "Execute CUDA training and CPU diagnostics",
+      "implementation_files": [
+        "scripts/diagnostics.py",
+        "reports/environment_report.md"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": "Mixed-precision production trainer not accepted without data/model evaluation",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe scripts/diagnostics.py; nvidia-smi; PyTorch CUDA matmul command in reports/environment_report.md",
+      "acceptance_criteria": "Pass original milestone gate A on executed evidence",
+      "actual_evidence": "PyTorch 2.6.0+cu124 CUDA matrix product 1024x1024 succeeded on RTX 3050 6143MB; CPU candidate export measured",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "scripts/diagnostics.py",
+        "reports/environment_report.md"
+      ]
+    },
+    {
+      "requirement_id": "M02",
+      "original_requirement": "Acquire and audit accessible relevant datasets",
+      "implementation_files": [
+        "datasets/manifests/dataset_manifest.json",
+        "datasets/manifests/commons_food_research.csv"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Most proposed image/annotation sources not rights-cleared; no Indian plate instance masks",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -I data_pipeline/download/acquire.py report; check Commons SHA-256 per reports/commons_research_dataset.md",
+      "acceptance_criteria": "Pass original milestone gate A on executed evidence",
+      "actual_evidence": "24 Nutrition5k plates, 32 individually licensed Commons originals, 3 USDA food references",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "datasets/manifests/dataset_manifest.json",
+        "datasets/manifests/commons_food_research.csv"
+      ]
+    },
+    {
+      "requirement_id": "M03",
+      "original_requirement": "Acquire multiple independent photos for 10-15 fine-grained classes",
+      "implementation_files": [
+        "reports/commons_research_dataset.md",
+        "configs/food_taxonomy.yaml"
+      ],
+      "existing_implementation_status": "FAIL",
+      "missing_functionality": "At least 10-15 classes and independent human annotation review missing",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -I -c \"from ml.pipeline import collect,split_rows; ...\" (exact command in reports/commons_research_dataset.md)",
+      "acceptance_criteria": "Pass original milestone gate A on executed evidence",
+      "actual_evidence": "Only 5 idli/9 dosa/10 samosa provisional cropped photos; 90 taxonomy IDs are not trained",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "reports/commons_research_dataset.md",
+        "configs/food_taxonomy.yaml"
+      ]
+    },
+    {
+      "requirement_id": "M04",
+      "original_requirement": "Validate/de-duplicate/group/inspect all supervised datasets",
+      "implementation_files": [
+        "data_pipeline/validation/images.py",
+        "ml/pipeline.py",
+        "datasets/splits/commons_3class_provisional_v3.csv"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Provisional AI-only labels; cross-source duplicates and detection-mask validation missing",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -I -c \"from ml.pipeline import collect,split_rows; ...\" (exact command in reports/commons_research_dataset.md)",
+      "acceptance_criteria": "Pass original milestone gate A on executed evidence",
+      "actual_evidence": "24 Commons candidate crops decoded, creator-grouped 16/3/5 split, dHash cross-split leakage check passed",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "data_pipeline/validation/images.py",
+        "ml/pipeline.py",
+        "datasets/splits/commons_3class_provisional_v3.csv"
+      ]
+    },
+    {
+      "requirement_id": "M05",
+      "original_requirement": "Train and evaluate transfer-learning food classifier",
+      "implementation_files": [
+        "ml/train.py",
+        "reports/classification_training_report.md"
+      ],
+      "existing_implementation_status": "FAIL",
+      "missing_functionality": "Pretrained checkpoint load denied; tiny preliminary dataset, no supported class",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -I ml/train.py --config configs/commons_smoke.yaml --data-root datasets/interim --metadata datasets/splits/commons_3class_provisional_v3.csv --registry models/registry --validation-only",
+      "acceptance_criteria": "Pass original milestone gate B,C on executed evidence",
+      "actual_evidence": "Two random-init CUDA candidate runs; test 2/5 accuracy and macro F1 .1905; validation-only retrain no improvement",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "ml/train.py",
+        "reports/classification_training_report.md"
+      ]
+    },
+    {
+      "requirement_id": "M06",
+      "original_requirement": "Error analysis and targeted retraining",
+      "implementation_files": [
+        "models/registry/runs/20261215T152923Z-3e441147/manifest.json",
+        "reports/classification_training_report.md"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "No new human-reviewed training data or statistically meaningful candidate comparison",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -I ml/train.py --config configs/commons_smoke.yaml --data-root datasets/interim --metadata datasets/splits/commons_3class_provisional_v3.csv --registry models/registry --validation-only",
+      "acceptance_criteria": "Pass original milestone gate J on executed evidence",
+      "actual_evidence": "Detected LR phase bug; retrained validation-only; F1 remained .1667 (1/3)",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "models/registry/runs/20261215T152923Z-3e441147/manifest.json",
+        "reports/classification_training_report.md"
+      ]
+    },
+    {
+      "requirement_id": "M07",
+      "original_requirement": "Train multi-food object detector",
+      "implementation_files": [
+        "backend/app/main.py"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "Verified annotated Indian plate boxes and trained detector missing",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate D on executed evidence",
+      "actual_evidence": "No labeled multi-food detection cohort; API returns 503",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "backend/app/main.py"
+      ]
+    },
+    {
+      "requirement_id": "M08",
+      "original_requirement": "Train and evaluate individual food masks",
+      "implementation_files": [
+        "backend/app/main.py"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "Licensed plate segmentation annotations missing",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate D on executed evidence",
+      "actual_evidence": "No reviewed masks/overlay model",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "backend/app/main.py"
+      ]
+    },
+    {
+      "requirement_id": "M09",
+      "original_requirement": "Train visible ingredient multilabel and segmentation",
+      "implementation_files": [
+        "datasets/manifests/dataset_manifest.json"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "Licensed visible ingredient labels/masks required",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate E on executed evidence",
+      "actual_evidence": "No ingredient-image ground truth/model",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "datasets/manifests/dataset_manifest.json"
+      ]
+    },
+    {
+      "requirement_id": "M10",
+      "original_requirement": "Learn measured-weight portions and count pieces",
+      "implementation_files": [
+        "nutrition/seed_data.json"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "Measured portions, independent count/weight tests required",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate F on executed evidence",
+      "actual_evidence": "Three source-backed fixed serving conversions exist; no visual portion model",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "nutrition/seed_data.json"
+      ]
+    },
+    {
+      "requirement_id": "M11",
+      "original_requirement": "Create sourced South Indian nutrition and recipe catalogue",
+      "implementation_files": [
+        "nutrition/seed_data.json",
+        "scripts/import_reference_foods.py"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "No sourced multi-ingredient South Indian recipes, IFCT product rights, category nutrient coverage",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -m pytest -q backend/tests nutrition/tests tests/data_pipeline tests/ml",
+      "acceptance_criteria": "Pass original milestone gate G on executed evidence",
+      "actual_evidence": "Three verified USDA ready-to-eat reference foods imported; missing nutrients null",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "nutrition/seed_data.json",
+        "scripts/import_reference_foods.py"
+      ]
+    },
+    {
+      "requirement_id": "M12",
+      "original_requirement": "Calibrate classifier confidence/uncertainty and reject unknowns",
+      "implementation_files": [
+        "ml/inference.py"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "Validation/OOD data and calibrated thresholds required",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -m pytest -q backend/tests nutrition/tests tests/data_pipeline tests/ml",
+      "acceptance_criteria": "Pass original milestone gate H on executed evidence",
+      "actual_evidence": "Candidate returns uncalibrated score, production loader refuses candidate",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "ml/inference.py"
+      ]
+    },
+    {
+      "requirement_id": "M13",
+      "original_requirement": "Integrate actual detector/classifier/ingredient/portion pipeline",
+      "implementation_files": [
+        "backend/app/main.py"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "No promoted/evaluated multi-food model or full pipeline",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate H,I on executed evidence",
+      "actual_evidence": "Validated JPEG upload returns 503 rather than fabricated inference",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "backend/app/main.py"
+      ]
+    },
+    {
+      "requirement_id": "M14",
+      "original_requirement": "Export and optimize verified production models",
+      "implementation_files": [
+        "models/registry/runs/20261215T153246Z-30719fbf/export.json"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Underperforming unpromoted classifier; no end-to-end CPU food/nutrition run",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -I ml/export.py --manifest models/registry/runs/20261215T153246Z-30719fbf/manifest.json --max-samples 5",
+      "acceptance_criteria": "Pass original milestone gate H on executed evidence",
+      "actual_evidence": "Research candidate ONNX max logit diff 1.86e-9 over 5 inputs; ORT CPU 1.648ms preprocessed",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "models/registry/runs/20261215T153246Z-30719fbf/export.json"
+      ]
+    },
+    {
+      "requirement_id": "M15",
+      "original_requirement": "Complete functional frontend including photo recognition",
+      "implementation_files": [
+        "frontend/src/App.tsx",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Recognition overlays/alternatives and physical camera unverified",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "powershell.exe -NoProfile -File scripts/run_tests.ps1; MYOWNCAL_E2E_URL=http://127.0.0.1:<frontend-port>/ npm run test:e2e",
+      "acceptance_criteria": "Pass original milestone gate I,K on executed evidence",
+      "actual_evidence": "Chrome manual USDA meal flow, theme and mobile passed; null values not rendered as zero",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "frontend/src/App.tsx",
+        "frontend/tests/e2e.cjs"
+      ]
+    },
+    {
+      "requirement_id": "M16",
+      "original_requirement": "Personalization, consent and reviewed corrections",
+      "implementation_files": [
+        "backend/app/main.py",
+        "backend/tests/test_api.py"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "No reviewed feedback dataset or retained image consent/delete workflow",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -m pytest -q backend/tests nutrition/tests tests/data_pipeline tests/ml",
+      "acceptance_criteria": "Pass original milestone gate J on executed evidence",
+      "actual_evidence": "Preferences counts and pending correction ownership tests passed",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "backend/app/main.py",
+        "backend/tests/test_api.py"
+      ]
+    },
+    {
+      "requirement_id": "M17",
+      "original_requirement": "Execute controlled retraining and rollback",
+      "implementation_files": [
+        "models/registry/registry.json",
+        "scripts/retrain_models.ps1"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "Verified training set, quality gates and production baseline required",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate J on executed evidence",
+      "actual_evidence": "Two rejected research candidates, no production model",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "models/registry/registry.json",
+        "scripts/retrain_models.ps1"
+      ]
+    },
+    {
+      "requirement_id": "M18",
+      "original_requirement": "Verify PostgreSQL migrations, Docker and backups",
+      "implementation_files": [
+        "docker-compose.yml",
+        "backend/migrations/versions/0002_auth_rate_events.py"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "Docker/psql binaries absent; deployment not executed",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -m alembic upgrade head (SQLite only); docker compose up --build awaits Docker/PostgreSQL",
+      "acceptance_criteria": "Pass original milestone gate K on executed evidence",
+      "actual_evidence": "Fresh/existing SQLite migrations pass; Compose schema parses, source-only seed service configured",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "docker-compose.yml",
+        "backend/migrations/versions/0002_auth_rate_events.py"
+      ]
+    },
+    {
+      "requirement_id": "M19",
+      "original_requirement": "Verify security, privacy and dependencies",
+      "implementation_files": [
+        "reports/security_review_report.md"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Dev-only advisories; npm upgrade denied; no full security review or production proxy test",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": ".venv/Scripts/python.exe -m pytest -q backend/tests nutrition/tests tests/data_pipeline tests/ml",
+      "acceptance_criteria": "Pass original milestone gate K on executed evidence",
+      "actual_evidence": "JWT isolation/rotation, rate limits tests; production npm audit zero",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "reports/security_review_report.md"
+      ]
+    },
+    {
+      "requirement_id": "M20",
+      "original_requirement": "Execute Python, browser and real-model integration tests",
+      "implementation_files": [
+        "scripts/run_tests.ps1",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "No multi-food model-to-browser test or independent nutritional evaluation",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "powershell.exe -NoProfile -File scripts/run_tests.ps1; MYOWNCAL_E2E_URL=http://127.0.0.1:<frontend-port>/ npm run test:e2e",
+      "acceptance_criteria": "Pass original milestone gate K on executed evidence",
+      "actual_evidence": "Python 29 passed/1 skipped before matrix; frontend 8 tests/build and Chrome manual flow pass",
+      "exit_code": 0,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "scripts/run_tests.ps1",
+        "frontend/tests/e2e.cjs"
+      ]
+    },
+    {
+      "requirement_id": "M21",
+      "original_requirement": "Demonstrate 35 real-meal acceptance scenarios",
+      "implementation_files": [
+        "reports/FINAL_ACCEPTANCE_REPORT.md"
+      ],
+      "existing_implementation_status": "FAIL",
+      "missing_functionality": "No idli/dosa/poriyal real-photo recognition, masks, portion, feedback retrain",
+      "required_datasets": "as specified in dataset manifest",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate I,L on executed evidence",
+      "actual_evidence": "Manual USDA flow and corrupt upload exercised",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "reports/FINAL_ACCEPTANCE_REPORT.md"
+      ]
+    },
+    {
+      "requirement_id": "M22",
+      "original_requirement": "Quantify independently measured 30-50 real meals",
+      "implementation_files": [
+        "reports/real_meal_evaluation_report.md"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "Consented meal photos, measured weights and recipe ground truth required",
+      "required_datasets": "reviewed licensed Indian plate and food images",
+      "required_dependencies": "Python 3.11; PyTorch/CUDA for ML; PostgreSQL/Docker for deployment",
+      "test_procedure": "Not executable to acceptance: obtain required dataset/model and run scenario-specific test described in original directive",
+      "acceptance_criteria": "Pass original milestone gate L on executed evidence",
+      "actual_evidence": "No independent measured-real-meal cohort",
+      "exit_code": null,
+      "dataset_version": "Commons provisional v3 + Nutrition5k 24-image subset; see dataset_manifest.json",
+      "model_version": "No production; candidate 20261215T153246Z-30719fbf only where applicable",
+      "artifacts": [
+        "reports/real_meal_evaluation_report.md"
+      ]
+    },
+    {
+      "requirement_id": "S01",
+      "original_requirement": "Unseen idli image recognition",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No production model; no real prediction",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Unseen idli image recognition actually exercised against relevant running application",
+      "actual_evidence": "No production model; no real prediction",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S02",
+      "original_requirement": "Unseen dosa variety recognition",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No evaluated fine-grained model",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Unseen dosa variety recognition actually exercised against relevant running application",
+      "actual_evidence": "No evaluated fine-grained model",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S03",
+      "original_requirement": "Idli+sambar+chutney plate",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No multi-food detector",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Idli+sambar+chutney plate actually exercised against relevant running application",
+      "actual_evidence": "No multi-food detector",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S04",
+      "original_requirement": "Detect components/quantities",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No detector or portion estimator",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Detect components/quantities actually exercised against relevant running application",
+      "actual_evidence": "No detector or portion estimator",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S05",
+      "original_requirement": "Poriyal varieties",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No trained poriyal class",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Poriyal varieties actually exercised against relevant running application",
+      "actual_evidence": "No trained poriyal class",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S06",
+      "original_requirement": "Rice+gravy+vegetable plate",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No plate model",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Rice+gravy+vegetable plate actually exercised against relevant running application",
+      "actual_evidence": "No plate model",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S07",
+      "original_requirement": "Real segmentation overlays",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "No mask model",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Real segmentation overlays actually exercised against relevant running application",
+      "actual_evidence": "No mask model",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S08",
+      "original_requirement": "Visible ingredient recognition",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "NOT_IMPLEMENTED",
+      "missing_functionality": "No ingredient model",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Visible ingredient recognition actually exercised against relevant running application",
+      "actual_evidence": "No ingredient model",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S09",
+      "original_requirement": "Nutrition for recognized dishes",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Three USDA foods only; no recognized meal",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Nutrition for recognized dishes actually exercised against relevant running application",
+      "actual_evidence": "Three USDA foods only; no recognized meal",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S10",
+      "original_requirement": "Correct wrong recognition",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "Synthetic correction API tested; no real prediction",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Correct wrong recognition actually exercised against relevant running application",
+      "actual_evidence": "Synthetic correction API tested; no real prediction",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S11",
+      "original_requirement": "Change detected-food quantity",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Chrome changed manually added eggs, not model detection",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Change detected-food quantity actually exercised against relevant running application",
+      "actual_evidence": "Chrome changed manually added eggs, not model detection",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S12",
+      "original_requirement": "Recalculate detected meal",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Chrome recalculated manual USDA foods",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Recalculate detected meal actually exercised against relevant running application",
+      "actual_evidence": "Chrome recalculated manual USDA foods",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S13",
+      "original_requirement": "Add model-missed item",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Manual add exercised, no model detection",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Add model-missed item actually exercised against relevant running application",
+      "actual_evidence": "Manual add exercised, no model detection",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S14",
+      "original_requirement": "Remove false detection",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "UI remove button exists, no detected item to test",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Remove false detection actually exercised against relevant running application",
+      "actual_evidence": "UI remove button exists, no detected item to test",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S15",
+      "original_requirement": "Home/restaurant supported recipe",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Selector works, same generic USDA reference; no distinct recipe evidence",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Home/restaurant supported recipe actually exercised against relevant running application",
+      "actual_evidence": "Selector works, same generic USDA reference; no distinct recipe evidence",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S16",
+      "original_requirement": "Save meal",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Save meal actually exercised against relevant running application",
+      "actual_evidence": "Chrome saved sourced manual USDA meal",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S17",
+      "original_requirement": "Persist saved meal",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Persist saved meal actually exercised against relevant running application",
+      "actual_evidence": "SQLite meal persisted and history retrieved; restart scenario separate",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S18",
+      "original_requirement": "Meal history",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Meal history actually exercised against relevant running application",
+      "actual_evidence": "Chrome history shows saved meal",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S19",
+      "original_requirement": "Daily nutrition totals",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Daily nutrition totals actually exercised against relevant running application",
+      "actual_evidence": "Chrome dashboard shows calculated 360kcal",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S20",
+      "original_requirement": "Weekly totals",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Weekly totals actually exercised against relevant running application",
+      "actual_evidence": "Backend grouped test and Chrome weekly chart labels",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S21",
+      "original_requirement": "Monthly totals",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Monthly totals actually exercised against relevant running application",
+      "actual_evidence": "Backend grouped test and Chrome monthly chart labels",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S22",
+      "original_requirement": "Restart and preserve snapshots",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Snapshot revision unit test; explicit restart scenario not executed",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Restart and preserve snapshots actually exercised against relevant running application",
+      "actual_evidence": "Snapshot revision unit test; explicit restart scenario not executed",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S23",
+      "original_requirement": "Unknown food image",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No calibrated classifier",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Unknown food image actually exercised against relevant running application",
+      "actual_evidence": "No calibrated classifier",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S24",
+      "original_requirement": "Non-food image rejection",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No OOD model; format checks only",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Non-food image rejection actually exercised against relevant running application",
+      "actual_evidence": "No OOD model; format checks only",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S25",
+      "original_requirement": "Corrupted photograph",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Corrupted photograph actually exercised against relevant running application",
+      "actual_evidence": "Backend test returns HTTP 422 for invalid PNG",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S26",
+      "original_requirement": "Poor light/odd angle",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No model/evaluation cohort",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Poor light/odd angle actually exercised against relevant running application",
+      "actual_evidence": "No model/evaluation cohort",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S27",
+      "original_requirement": "Repeated pieces",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No instance detector",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Repeated pieces actually exercised against relevant running application",
+      "actual_evidence": "No instance detector",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S28",
+      "original_requirement": "Overlapping food regions",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No masks",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Overlapping food regions actually exercised against relevant running application",
+      "actual_evidence": "No masks",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S29",
+      "original_requirement": "Feedback persistence",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Pending correction created; no reviewed training usage",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Feedback persistence actually exercised against relevant running application",
+      "actual_evidence": "Pending correction created; no reviewed training usage",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S30",
+      "original_requirement": "Reviewed-data retraining",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "Only provisional AI labels; no promoted baseline",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Reviewed-data retraining actually exercised against relevant running application",
+      "actual_evidence": "Only provisional AI labels; no promoted baseline",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S31",
+      "original_requirement": "Candidate-model comparison",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Two tiny validation runs unchanged macro F1, no production baseline",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Candidate-model comparison actually exercised against relevant running application",
+      "actual_evidence": "Two tiny validation runs unchanged macro F1, no production baseline",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S32",
+      "original_requirement": "Model rollback",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "BLOCKED",
+      "missing_functionality": "No approved production model",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "Model rollback actually exercised against relevant running application",
+      "actual_evidence": "No approved production model",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S33",
+      "original_requirement": "CPU inference",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PARTIALLY_IMPLEMENTED",
+      "missing_functionality": "Rejected candidate ONNX parity/timing on real crops; no meal pipeline",
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "Run a relevant real-image authenticated browser/API scenario after its required models and data exist; do not substitute manual food entry",
+      "acceptance_criteria": "CPU inference actually exercised against relevant running application",
+      "actual_evidence": "Rejected candidate ONNX parity/timing on real crops; no meal pipeline",
+      "exit_code": null,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S34",
+      "original_requirement": "Mobile browser",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Mobile browser actually exercised against relevant running application",
+      "actual_evidence": "Chrome 390px dark layout visually inspected",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    },
+    {
+      "requirement_id": "S35",
+      "original_requirement": "Cross-user data isolation",
+      "implementation_files": [
+        "reports/integration_test_report.md",
+        "frontend/tests/e2e.cjs"
+      ],
+      "existing_implementation_status": "PASS",
+      "missing_functionality": null,
+      "required_datasets": "Independent real meal photo and recipe reference where applicable",
+      "required_dependencies": "Promoted classifier+detector+segmenter for photo scenarios",
+      "test_procedure": "npm run test:e2e against live FastAPI+Vite",
+      "acceptance_criteria": "Cross-user data isolation actually exercised against relevant running application",
+      "actual_evidence": "Backend tests deny other user meal and prediction access",
+      "exit_code": 0,
+      "dataset_version": null,
+      "model_version": null,
+      "artifacts": []
+    }
+  ]
+}

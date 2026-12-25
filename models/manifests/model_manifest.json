@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-25T14:25:00+00:00",
+  "models": {
+    "food_nonfood_gate": {
+      "model_id": "01",
+      "architecture": "efficientnet_b0",
+      "stage": "candidate_live_in_fastapi",
+      "path": "models/candidates/food_nonfood_gate/food_nonfood_gate.onnx",
+      "metadata": "models/candidates/food_nonfood_gate/food_nonfood_gate.json",
+      "sha256": "533262d72576b379f7c6b3d269be82a30f1e93ecee90f377ac0b574a64057b5b",
+      "bytes": 16025317,
+      "verified_local": true
+    },
+    "qwen3_vl_2b": {
+      "model_id": "02",
+      "architecture": "Qwen/Qwen3-VL-2B-Instruct + 4-bit QLoRA v2",
+      "stage": "pending_drive_download",
+      "expected_zip": "models/candidates/qwen3_vl_2b_lora_colab_v2.zip",
+      "expected_sha256": "c5290fce3adbdaba76df9e42a86afc22fb8951d4927828b2b98de392318ca864",
+      "verified_local": false,
+      "note": "Requires suhasram04@gmail.com Drive access; older local 3.69 MB adapter remains in models/candidates/qwen3_vl_2b_lora/"
+    },
+    "yolo_detector": {
+      "model_id": "03",
+      "architecture": "yolov8s (36 classes)",
+      "stage": "candidate_parity_verified",
+      "pt_path": "models/candidates/yolo_detector/food_detector_yolov8s.pt",
+      "onnx_path": "models/candidates/yolo_detector/food_detector_yolov8s.onnx",
+      "metadata": "models/candidates/yolo_detector/food_detector_yolov8s.json",
+      "sha256_pt": "aeb8ea755a4288815f6c965fbc5912e3584368bc5fbe8ee819a03f5f3207da61",
+      "sha256_onnx": "8ae077b6ca466d29e920aa64486bf3cd5a61e4027733a00cb329ed88e949439d",
+      "onnx_parity_verified": true,
+      "verified_local": true
+    },
+    "food_segmentation": {
+      "model_id": "04",
+      "architecture": "segformer_b0 (nvidia/mit-b0)",
+      "mask_type": "semantic_ingredient_104class_NOT_dish_instances",
+      "stage": "checkpoint_ep4_awaiting_kaggle_gpu_eligibility",
+      "resume_checkpoint": "checkpoints/local_rtx3050/segformer_foodseg/last_full.pt",
+      "resume_epoch": 4,
+      "resume_best_miou": 0.1995,
+      "verified_local": false
+    },
+    "portion_estimation": {
+      "model_id": "05",
+      "architecture": "resnet18 (rgb_only and rgb_plus_depth)",
+      "mass_scope": "total_plate_mass_NOT_single_dish",
+      "stage": "awaiting_kaggle_gpu_eligibility",
+      "verified_local": false
+    }
+  }
+}

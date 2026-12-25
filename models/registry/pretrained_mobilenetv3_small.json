@@ -1,0 +1,10 @@
+{
+  "source_url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+  "torchvision_weight_enum": "MobileNet_V3_Small_Weights.DEFAULT",
+  "filename": "mobilenet_v3_small-047dcff4.pth",
+  "size_bytes": 10306551,
+  "sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "published_sha256_prefix": "047dcff4",
+  "downloaded_utc": "2026-12-15T09:45:33.118020+00:00",
+  "deployment_license_review": "pending; do not auto-promote candidate models"
+}

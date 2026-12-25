@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "generated_date": "2026-12-15",
+  "observed_state_file": "acquisition_state.json",
+  "planned_objects_file": "acquisition_plan.json",
+  "verification_report": "../../reports/dataset_acquisition.json",
+  "datasets": [
+    {"id": "nutrition5k", "status": "PARTIALLY_AVAILABLE", "verified_rgb_images": 24, "verified_metadata_csv": 3, "license": "CC BY 4.0", "limitation": "24 selected plates are not single-dish class labels and not representative training coverage"},
+    {"id": "usda", "status": "PARTIALLY_AVAILABLE", "verified_archives": 1, "license": "CC0/public domain", "limitation": "October 2026 Foundation ZIP omits food.csv and food_nutrient.csv; three independently checked SR Legacy API references stored in nutrition/seed_data.json"},
+    {"id": "food101", "status": "LICENSE_RESTRICTED", "verified_images": 0, "limitation": "Foodspotting original image rights are not blanket-licensed for intended reuse"},
+    {"id": "foodseg103", "status": "LICENSE_RESTRICTED", "verified_images": 0, "limitation": "Code license is Apache 2.0; image rights not established"},
+    {"id": "indian_thali", "status": "AUTHORIZATION_REQUIRED", "verified_images": 0, "limitation": "Official dataset download and image-use terms require clarification from authors"},
+    {"id": "ifct2017", "status": "AUTHORIZATION_REQUIRED", "verified_records": 0, "limitation": "NIN permission required for electronic product reproduction"},
+    {"id": "commons_food_research", "status": "PARTIALLY_AVAILABLE", "verified_manifest_images": 32, "provisional_single_food_crops": 24, "class_counts": {"food_005": 5, "food_006": 9, "food_015": 10}, "license": "Per-file CC BY 2.0/3.0/4.0 or CC0; see commons_food_research.csv", "limitation": "Only three sparse provisional AI-inspected classes; creator-disjoint split 16/3/5 cannot establish reliability or production support"},
+    {"id": "khana", "status": "LICENSE_RESTRICTED", "verified_images": 0, "limitation": "Project web photos not owned by publisher; noncommercial limitation and photo rights require clarification"},
+    {"id": "sohl_enhanced_indian", "status": "AUTHORIZATION_REQUIRED", "verified_images": 0, "limitation": "HF card lists CC BY 4.0 but original photo provenance/ownership unresolved; reported 15404 images not locally verified"},
+    {"id": "sohl_multidish_yolo", "status": "AUTHORIZATION_REQUIRED", "verified_images": 0, "limitation": "HF card lists MIT but missing referenced LICENSE and original photo provenance unresolved"},
+    {"id": "rajistics_indian_images", "status": "LICENSE_RESTRICTED", "verified_images": 0, "limitation": "Google-sourced images; no demonstrated redistribution/use rights"},
+    {"id": "bharat_indian_foods", "status": "LICENSE_RESTRICTED", "verified_images": 0, "limitation": "Claimed CC0 conflicts with Google-scraped photo provenance; rights unresolved"},
+    {"id": "rasoi", "status": "LICENSE_RESTRICTED", "verified_images": 0, "limitation": "CC BY-NC-SA 4.0 noncommercial research only; access/size/annotations not verified"},
+    {"id": "indianfoodnet30", "status": "UNAVAILABLE", "verified_images": 0, "limitation": "Original authorized distribution not yet independently verified"},
+    {"id": "custom_indian", "status": "UNAVAILABLE", "verified_images": 0, "limitation": "No consented real homemade meal photo collection"}
+  ]
+}

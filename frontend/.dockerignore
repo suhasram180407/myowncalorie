@@ -1,0 +1,7 @@
+node_modules
+dist
+*.log
+.env*
+tests/browser_*.png
+test-results/
+playwright-report/

@@ -1,0 +1,15 @@
+{
+  "id": "suhasramm/myowncal-gpu-nb-diagnostic",
+  "title": "MyOwnCal GPU NB Diagnostic",
+  "code_file": "diag_nb.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

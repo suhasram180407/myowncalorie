@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "description": "USDA SR Legacy single-food reference portions only; rice and egg are already cooked, milk is ready to consume. These are not multi-ingredient preparations or claims about homemade/restaurant foods. Each recipe object is accepted unchanged by nutrition.calculate_recipe.",
+  "source_authority": "USDA FoodData Central API; foodNutrients[].amount per 100 g; foodPortions[].gramWeight for the specifically named measureUnit and modifier; verified directly against official API records on 2026-12-14.",
+  "recipes": [
+    {
+      "recipe_id": "usda-sr-legacy-169757-white-rice-cooked-cup",
+      "ingredients": [
+        {
+          "name": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "mass_g": "158",
+          "per_100g": {
+            "energy_kcal": "130",
+            "protein_g": "2.69",
+            "total_fat_g": "0.28",
+            "saturated_fat_g": "0.077",
+            "carbohydrate_g": "28.17",
+            "fiber_g": "0.4",
+            "sugars_g": "0.05",
+            "sodium_mg": "1"
+          },
+          "evidence": {
+            "kind": "authoritative_citation",
+            "organization": "USDA FoodData Central, SR Legacy",
+            "citation": "FDC ID 169757; foodNutrients per 100 g (nutrient IDs 1008, 1003, 1004, 1258, 1005, 1079, 2000, 1093)",
+            "url": "https://api.nal.usda.gov/fdc/v1/food/169757?api_key=DEMO_KEY"
+          }
+        }
+      ],
+      "serving": {
+        "name": "cup",
+        "quantity": "1",
+        "grams_per_unit": "158",
+        "evidence": {
+          "kind": "authoritative_citation",
+          "organization": "USDA FoodData Central, SR Legacy",
+          "citation": "FDC ID 169757; foodPortions: 1 cup = 158 g",
+          "url": "https://api.nal.usda.gov/fdc/v1/food/169757?api_key=DEMO_KEY"
+        }
+      }
+    },
+    {
+      "recipe_id": "usda-sr-legacy-173424-hard-boiled-egg-large",
+      "ingredients": [
+        {
+          "name": "Egg, whole, cooked, hard-boiled",
+          "mass_g": "50",
+          "per_100g": {
+            "energy_kcal": "155",
+            "protein_g": "12.58",
+            "total_fat_g": "10.61",
+            "saturated_fat_g": "3.267",
+            "carbohydrate_g": "1.12",
+            "fiber_g": "0",
+            "sugars_g": "1.12",
+            "sodium_mg": "124"
+          },
+          "evidence": {
+            "kind": "authoritative_citation",
+            "organization": "USDA FoodData Central, SR Legacy",
+            "citation": "FDC ID 173424; foodNutrients per 100 g (nutrient IDs 1008, 1003, 1004, 1258, 1005, 1079, 2000, 1093)",
+            "url": "https://api.nal.usda.gov/fdc/v1/food/173424?api_key=DEMO_KEY"
+          }
+        }
+      ],
+      "serving": {
+        "name": "large egg",
+        "quantity": "1",
+        "grams_per_unit": "50",
+        "evidence": {
+          "kind": "authoritative_citation",
+          "organization": "USDA FoodData Central, SR Legacy",
+          "citation": "FDC ID 173424; foodPortions: 1 large egg = 50 g",
+          "url": "https://api.nal.usda.gov/fdc/v1/food/173424?api_key=DEMO_KEY"
+        }
+      }
+    },
+    {
+      "recipe_id": "usda-sr-legacy-171265-whole-milk-cup",
+      "ingredients": [
+        {
+          "name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "mass_g": "244",
+          "per_100g": {
+            "energy_kcal": "61",
+            "protein_g": "3.15",
+            "total_fat_g": "3.25",
+            "saturated_fat_g": "1.865",
+            "carbohydrate_g": "4.8",
+            "fiber_g": "0",
+            "sugars_g": "5.05",
+            "sodium_mg": "43"
+          },
+          "evidence": {
+            "kind": "authoritative_citation",
+            "organization": "USDA FoodData Central, SR Legacy",
+            "citation": "FDC ID 171265; foodNutrients per 100 g (nutrient IDs 1008, 1003, 1004, 1258, 1005, 1079, 2000, 1093)",
+            "url": "https://api.nal.usda.gov/fdc/v1/food/171265?api_key=DEMO_KEY"
+          }
+        }
+      ],
+      "serving": {
+        "name": "cup",
+        "quantity": "1",
+        "grams_per_unit": "244",
+        "evidence": {
+          "kind": "authoritative_citation",
+          "organization": "USDA FoodData Central, SR Legacy",
+          "citation": "FDC ID 171265; foodPortions: 1 cup = 244 g",
+          "url": "https://api.nal.usda.gov/fdc/v1/food/171265?api_key=DEMO_KEY"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nms_mode": "class_aware (cv2.dnn.NMSBoxesBatched)",
+  "images_checked": 10,
+  "all_exact_count_match": true,
+  "global_raw_tensor_max_diff": 0.008545,
+  "details": [
+    {
+      "image": "val/indian_food_yolo_si_mit_01537.jpg",
+      "pt_cls_aware_count": 2,
+      "onnx_cls_aware_count": 2,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.000916
+    },
+    {
+      "image": "val/indian_food_yolo_si_mit_01538.jpg",
+      "pt_cls_aware_count": 2,
+      "onnx_cls_aware_count": 2,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.001312
+    },
+    {
+      "image": "val/indian_food_yolo_si_mit_01539.jpg",
+      "pt_cls_aware_count": 1,
+      "onnx_cls_aware_count": 1,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.001129
+    },
+    {
+      "image": "val/indian_food_yolo_si_mit_01540.jpg",
+      "pt_cls_aware_count": 1,
+      "onnx_cls_aware_count": 1,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.001984
+    },
+    {
+      "image": "val/indian_food_yolo_si_mit_01541.jpg",
+      "pt_cls_aware_count": 1,
+      "onnx_cls_aware_count": 1,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.00087
+    },
+    {
+      "image": "test/sohl_multidish_yolo_00057.jpg",
+      "pt_cls_aware_count": 11,
+      "onnx_cls_aware_count": 11,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.001419
+    },
+    {
+      "image": "test/sohl_multidish_yolo_00058.jpg",
+      "pt_cls_aware_count": 13,
+      "onnx_cls_aware_count": 13,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.001556
+    },
+    {
+      "image": "test/sohl_multidish_yolo_00059.jpg",
+      "pt_cls_aware_count": 11,
+      "onnx_cls_aware_count": 11,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.00174
+    },
+    {
+      "image": "test/sohl_multidish_yolo_00069.jpg",
+      "pt_cls_aware_count": 2,
+      "onnx_cls_aware_count": 2,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.002441
+    },
+    {
+      "image": "test/sohl_multidish_yolo_00070.jpg",
+      "pt_cls_aware_count": 2,
+      "onnx_cls_aware_count": 2,
+      "exact_count_match": true,
+      "raw_tensor_max_diff": 0.008545
+    }
+  ]
+}

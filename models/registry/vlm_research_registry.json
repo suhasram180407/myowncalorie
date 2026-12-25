@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "purpose": "Unpromoted VLM research comparison; no production model selected",
+  "selected_research_baseline": "Qwen/Qwen3-VL-2B-Instruct",
+  "production_version": null,
+  "candidates": [
+    {
+      "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+      "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+      "source_manifest": "smolvlm2_500m_source.json",
+      "license": "apache-2.0",
+      "status": "research_candidate_rejected_for_structured_food_use",
+      "observed_development_json_valid": "0/7 on both tested prompts",
+      "benchmark_artifacts": ["reports/vlm_baseline_gpu.json", "reports/vlm_smolvlm_short_prompt.json"],
+      "limitations": "Repeated rice, hallucinated meat/dairy and empty-plate lettuce; no independently annotated benchmark"
+    },
+    {
+      "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+      "source_manifest": "qwen3_vl_2b_source.json",
+      "license": "apache-2.0",
+      "status": "research_baseline_not_promoted",
+      "observed_development_json_valid": "7/7 two-pass on same seven AI-provisional photos; not an accuracy measure",
+      "benchmark_artifacts": ["reports/vlm_qwen_gpu.json", "reports/vlm_qwen_prompt_short.json", "reports/vlm_qwen_two_pass.json"],
+      "cpu_single_image_observed": {"food": "pizza", "generation_seconds": 14.394, "rss_gib_after": 8.69},
+      "cpu_indian_thali_two_pass_observed": {"caption_seconds": 22.690, "structure_seconds": 11.528, "rss_gib_after": 8.59, "note": "Unverified broad rice/curry/flatbread names, no nutrition"},
+      "gpu_single_image_observed": {"food": "Indian thali", "generation_seconds": 5.158, "peak_torch_allocated_mib": 4140.56},
+      "limitations": "Prompt-sensitive false food/no-food decisions, generic gravies, no boxes/masks/portion/recipe coverage and no human-reviewed accuracy benchmark"
+    }
+  ],
+  "production_gates": {
+    "human_reviewed_multi_food_evaluation": "missing",
+    "unknown_food_calibration": "missing",
+    "localized_instance_masks": "missing",
+    "measured_portion_validation": "missing",
+    "recipe_coverage": "missing",
+    "cpu_end_to_end_meal_test": "missing",
+    "privacy_and_license_review": "partial"
+  }
+}

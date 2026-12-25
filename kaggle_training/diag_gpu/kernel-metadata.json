@@ -1,0 +1,14 @@
+{
+  "id": "suhasramm/myowncal-gpu-diagnostic-check",
+  "title": "MyOwnCal GPU Diagnostic Check",
+  "code_file": "diag_gpu_check.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,23 @@
+dataset:
+  image_column: image_path
+  label_column: class_name
+  group_column: group_id
+training:
+  architecture: mobilenet_v3_small
+  pretrained: true
+  pretrained_checkpoint: models/pretrained/torchvision_mobilenet_v3_small_v1/mobilenet_v3_small-047dcff4.pth
+  pretrained_manifest: models/registry/pretrained_mobilenetv3_small.json
+  # Official TorchVision ImageNet checkpoint; deployment rights require separate review.
+  image_size: 160
+  epochs: 12
+  freeze_epochs: 2
+  early_stopping_patience: 4
+  batch_size: 8
+  mixed_precision: true
+  learning_rate: 0.001
+  finetune_learning_rate: 0.0001
+  weight_decay: 0.0001
+  seed: 20261214
+  device: auto
+  deterministic: true
+  split: [0.7, 0.15, 0.15]

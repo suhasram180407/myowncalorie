@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "license": "Apache-2.0 (per official model card)",
+  "prepared_directory": "D:\\myowncalorie\\models\\pretrained\\qwen3_vl_2b\\prepared",
+  "total_bytes": 4266640306,
+  "files": [
+    {
+      "name": "chat_template.json",
+      "bytes": 5502,
+      "publisher_hash": "e49e75bdda104c8de941eb20e0b3765184fb27bc",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/chat_template.json"
+    },
+    {
+      "name": "config.json",
+      "bytes": 1505,
+      "publisher_hash": "0cd8c646eb55794594b14fefcd1d3acea5cc000f",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/config.json"
+    },
+    {
+      "name": "generation_config.json",
+      "bytes": 269,
+      "publisher_hash": "7bb37933d2d86e4ceaabcc6540be989658f238e9",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/generation_config.json"
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 1671839,
+      "publisher_hash": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/merges.txt"
+    },
+    {
+      "name": "model.safetensors",
+      "bytes": 4255140312,
+      "publisher_hash": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+      "hash_method": "sha256",
+      "local_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/model.safetensors"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "bytes": 390,
+      "publisher_hash": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/preprocessor_config.json"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 7032403,
+      "publisher_hash": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/tokenizer.json"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 10868,
+      "publisher_hash": "d3d3763207692c78780f4bf42d4dadf49a5c8012",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/tokenizer_config.json"
+    },
+    {
+      "name": "video_preprocessor_config.json",
+      "bytes": 385,
+      "publisher_hash": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/video_preprocessor_config.json"
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 2776833,
+      "publisher_hash": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "hash_method": "git-blob-sha1",
+      "local_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/vocab.json"
+    }
+  ],
+  "created_utc": "2026-12-17T00:10:44.493016+00:00",
+  "status": "downloaded_verified_not_evaluated",
+  "trust_remote_code": false
+}

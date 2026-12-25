@@ -1,0 +1,167 @@
+select { font: inherit; outline: none; width: 100%; border: 1px solid #dde5db; border-radius: 10px; background: #fff; padding: 13px 15px; color: #203229; }
+select:focus-visible { border-color: #388765; box-shadow: 0 0 0 3px #b7dec891; }
+.review-controls select { margin-top: 5px; padding: 8px 10px; font-size: 12px; border-radius: 7px; }
+.estimate details { margin-top: 14px; font-size: 12px; }
+.estimate summary { cursor: pointer; font-weight: 700; color: #286d4c; }
+.estimate details ul { padding-left: 19px; line-height: 1.8; }
+.unknown-value { font-size: 13px; letter-spacing: 0; font-weight: 700; }
+.history-actions { display: flex; gap: 12px; padding: 0 18px 12px 73px; }
+.history-actions button { border: 1px solid #d5e3d8; border-radius: 7px; padding: 7px 11px; background: #f5faf5; color: #245f46; font-weight: 700; font-size: 12px; }
+.history-actions button:hover:not(:disabled) { background: #e5f0e5; }
+.history-actions button:focus-visible { outline: 3px solid #56a27b; outline-offset: 2px; }
+.nutrition-suggestions { padding: 20px 24px; margin-top: 26px; }
+.nutrition-suggestions h2 { margin-bottom: 8px; }
+.nutrition-suggestions p { margin-bottom: 7px; font-size: 13px; }
+:root[data-theme="dark"] .history-actions button { background: #243b2d; color: #d5efda; border-color: #45624b; }
+
+/* Appearance is a device preference, not an account/food preference. */
+:root { color-scheme: light; }
+.theme-control { display: inline-flex; align-items: center; gap: 8px; color: #586b5b; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.theme-control select { width: auto; min-height: 36px; padding: 6px 28px 6px 9px; font-size: 12px; cursor: pointer; }
+.auth-form-wrap { position: relative; }
+.auth-form-wrap > .theme-control { position: absolute; top: 25px; right: 30px; }
+@media (max-width: 560px) { .topbar-right { gap: 9px; } .topbar .today-pill { display: none; } .theme-control { gap: 5px; } .auth-form-wrap > .theme-control { right: 20px; top: 28px; } }
+
+@media (max-width: 400px) { .topbar .breadcrumb { display: none; } .topbar { justify-content: flex-end; } }
+@media (max-width: 740px) {
+  .auth-form-wrap > .theme-control { position: static; display: flex; justify-content: flex-end; margin-bottom: 30px; }
+  .auth-mobile-brand { margin-bottom: 32px; }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #eaf3eb;
+  background: #121c19;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+}
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .app { background: #121c19; }
+:root[data-theme="dark"] .sidebar,
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .mobile-nav,
+:root[data-theme="dark"] .auth-page,
+:root[data-theme="dark"] .macro-card,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .meal-row,
+:root[data-theme="dark"] .empty,
+:root[data-theme="dark"] .insight-stat,
+:root[data-theme="dark"] .food-result { background: #1c2a25; border-color: #385044; }
+:root[data-theme="dark"] .sidebar,
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .mobile-nav { border-color: #385044; }
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] select { background: #24372f; border-color: #496455; color: #eaf3eb; }
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder { color: #b5c8b8; }
+:root[data-theme="dark"] input:focus,
+:root[data-theme="dark"] select:focus-visible { border-color: #9cdbad; box-shadow: 0 0 0 3px #569b7466; }
+:root[data-theme="dark"] button:focus-visible,
+:root[data-theme="dark"] a:focus-visible,
+:root[data-theme="dark"] .chart-bar:focus-visible { outline-color: #afe3b9; }
+:root[data-theme="dark"] .field-label,
+:root[data-theme="dark"] .auth-form .field-label { color: #d4e9d8; }
+:root[data-theme="dark"] .muted,
+:root[data-theme="dark"] .subtle,
+:root[data-theme="dark"] .intro-text,
+:root[data-theme="dark"] .macro-top,
+:root[data-theme="dark"] .macro-hint,
+:root[data-theme="dark"] .macro-value small,
+:root[data-theme="dark"] .breakdown-legend > div,
+:root[data-theme="dark"] .meal-row-body span,
+:root[data-theme="dark"] .meal-calories small,
+:root[data-theme="dark"] .empty p,
+:root[data-theme="dark"] .step-heading p,
+:root[data-theme="dark"] .helper-note,
+:root[data-theme="dark"] .search-tip,
+:root[data-theme="dark"] .food-result small,
+:root[data-theme="dark"] .review-controls label,
+:root[data-theme="dark"] .estimate > div:first-child,
+:root[data-theme="dark"] .estimate-macros > span,
+:root[data-theme="dark"] .estimate p,
+:root[data-theme="dark"] .prep-detail,
+:root[data-theme="dark"] .insights-filter,
+:root[data-theme="dark"] .insight-stat > span:last-child,
+:root[data-theme="dark"] .settings-head p,
+:root[data-theme="dark"] .goal-field > span,
+:root[data-theme="dark"] .preferences-list,
+:root[data-theme="dark"] .theme-control,
+:root[data-theme="dark"] .auth-note,
+:root[data-theme="dark"] .switch-mode,
+:root[data-theme="dark"] .count-label { color: #b5c8b8; }
+:root[data-theme="dark"] .eyebrow,
+:root[data-theme="dark"] .brand,
+:root[data-theme="dark"] .text-link,
+:root[data-theme="dark"] .table-toggle,
+:root[data-theme="dark"] .add-another,
+:root[data-theme="dark"] .change-food,
+:root[data-theme="dark"] .inline-link,
+:root[data-theme="dark"] .estimate summary,
+:root[data-theme="dark"] .switch-mode button { color: #a9e2b7 !important; }
+:root[data-theme="dark"] .brand-light { color: #fff !important; }
+:root[data-theme="dark"] .breadcrumb,
+:root[data-theme="dark"] .breadcrumb strong,
+:root[data-theme="dark"] .nav-caption,
+:root[data-theme="dark"] .logout,
+:root[data-theme="dark"] .mobile-link,
+:root[data-theme="dark"] .chart-grid,
+:root[data-theme="dark"] .chart-label,
+:root[data-theme="dark"] thead th { color: #bdcfbf; }
+:root[data-theme="dark"] .nav-link { color: #c6d6c8; }
+:root[data-theme="dark"] .nav-link.active,
+:root[data-theme="dark"] .nav-link:hover,
+:root[data-theme="dark"] .mobile-link.active { background: #304b3b; color: #c3f1cd; }
+:root[data-theme="dark"] .btn-secondary,
+:root[data-theme="dark"] .today-pill,
+:root[data-theme="dark"] .avatar,
+:root[data-theme="dark"] .segmented,
+:root[data-theme="dark"] .sidebar-note,
+:root[data-theme="dark"] .hint-card,
+:root[data-theme="dark"] .review-card .empty,
+:root[data-theme="dark"] .estimate-macros > span,
+:root[data-theme="dark"] .entry-details > span { background: #243b2d; border-color: #45624b; color: #c9e4cd; }
+:root[data-theme="dark"] .btn-secondary:hover:not(:disabled),
+:root[data-theme="dark"] .segmented button.selected,
+:root[data-theme="dark"] .food-result:hover,
+:root[data-theme="dark"] .upload-zone:hover { background: #36543f; color: #eff8ef; }
+:root[data-theme="dark"] .btn-ghost,
+:root[data-theme="dark"] .segmented button,
+:root[data-theme="dark"] .tabs button,
+:root[data-theme="dark"] .segmented button.selected,
+:root[data-theme="dark"] .tabs button.selected { color: #c5e9cc; }
+:root[data-theme="dark"] .sidebar-note p,
+:root[data-theme="dark"] .hint-card p { color: #bed5bf; }
+:root[data-theme="dark"] .hint-icon,
+:root[data-theme="dark"] .step-number,
+:root[data-theme="dark"] .settings-icon,
+:root[data-theme="dark"] .empty-icon,
+:root[data-theme="dark"] .meal-icon,
+:root[data-theme="dark"] .food-result-icon,
+:root[data-theme="dark"] .upload-icon { background: #30523d; color: #b4eac0; }
+:root[data-theme="dark"] .upload-zone { background: #203429; color: #c6d8c9; border-color: #658c6d; }
+:root[data-theme="dark"] .upload-zone strong,
+:root[data-theme="dark"] .upload-zone small,
+:root[data-theme="dark"] .estimate > div:first-child strong,
+:root[data-theme="dark"] .estimate-macros strong,
+:root[data-theme="dark"] .breakdown-legend strong { color: #eaf3eb; }
+:root[data-theme="dark"] .upload-overlay { background: #203429; color: #eaf3eb; }
+:root[data-theme="dark"] .message-info { background: #254335; color: #daefe0; }
+:root[data-theme="dark"] .message-error { background: #522a2b; color: #ffe0db; }
+:root[data-theme="dark"] .message-success { background: #264934; color: #d4f0dc; }
+:root[data-theme="dark"] .review-item,
+:root[data-theme="dark"] .history-entry,
+:root[data-theme="dark"] .tabs,
+:root[data-theme="dark"] .estimate,
+:root[data-theme="dark"] .food-result,
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] td { border-color: #385044; }
+:root[data-theme="dark"] .stack-track,
+:root[data-theme="dark"] .stack-empty { background: #32473b; }
+:root[data-theme="dark"] .chart { --series-1: #338ced; }
+:root[data-theme="dark"] .chart-bars { border-color: #536d59; background: linear-gradient(to bottom, transparent calc(50% - .5px), #385044 calc(50% - .5px), #385044 calc(50% + .5px), transparent calc(50% + .5px)); }
+:root[data-theme="dark"] .chart-bar:hover,
+:root[data-theme="dark"] .chart-bar:focus { background: #67a7f1; }
+:root[data-theme="dark"] .bar-tooltip { background: #eaf3eb; color: #121c19; }
+:root[data-theme="dark"] .summary-card { background: #245f46; }

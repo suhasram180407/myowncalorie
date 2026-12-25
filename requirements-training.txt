@@ -1,0 +1,3 @@
+# Optional training acceleration; choose a tested CUDA-specific PyTorch wheel.
+-r requirements-inference.txt
+-r requirements-data.txt

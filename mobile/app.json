@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "MyOwnCal",
+    "slug": "myowncal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.myowncal.app",
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow MyOwnCal to access your camera to scan meals, barcodes, and nutrition labels."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow MyOwnCal to access your microphone for voice meal logging."
+        }
+      ]
+    ]
+  }
+}

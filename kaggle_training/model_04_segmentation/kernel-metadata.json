@@ -1,0 +1,17 @@
+{
+  "id": "suhasramm/myowncal-model-04-segformer-b0-foodseg103",
+  "title": "MyOwnCal Model 04 SegFormer-B0 FoodSeg103",
+  "code_file": "train_04_segformer_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "fontainenathan/foodseg103",
+    "suhasramm/myowncal-seed-manifests-ckpt"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

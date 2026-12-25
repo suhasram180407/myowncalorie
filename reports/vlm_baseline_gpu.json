@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-17T00:04:06.377954+00:00",
+  "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "device": "cuda",
+  "image_longest_edge": 768,
+  "annotation_status": "AI provisional; not independent ground truth",
+  "no_accuracy_claim": true,
+  "samples": 7,
+  "results": [
+    {
+      "id": "commons-192022825",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/192022825/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Indian_thali_with_poori_and_rice.jpg",
+      "image_sha256": "57aa193f4cef33d22e321c06ff9ea03e97250a12e26200b5267b13758a4ccf93",
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "puffed fried flatbread (poori candidate)",
+        "several bowls of sauce or curry"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Rice, white rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice, brown rice",
+          "latency_seconds": 6.537,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " [\n    {\"name\":\"Rice\",\"category\":\"vegetarian\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"},\n    {\"name\":\"Milk\",\"category\":\"vegetarian\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"},\n    {\"name\":\"Chicken\",\"category\":\"vegetarian\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"},\n    {\"name\":\"Egg\",\"category\":\"vegetarian\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"},\n    {\"name\":\"Sauce\",\"category\":\"vegetarian\",\"visible_ingredients\":[],\"pieces",
+          "latency_seconds": 10.066,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "Unexpected content after visual JSON response"
+        }
+      }
+    },
+    {
+      "id": "commons-203675960",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/203675960/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Traditional_South_Indian_Rice_and_Curry_Meal_Plate.jpg",
+      "image_sha256": "3d38a3a67b6a18e5d27d94e3065d996dca2fc62c5e01fe71179ef7a814056b44",
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "brown gravy on rice",
+        "red-orange sauces or curries",
+        "magenta vegetable side",
+        "cooked vegetable side"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Chicken, cabbage, red cabbage, and vegetable curry.",
+          "latency_seconds": 0.889,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " [\n {\"name\":\"Chicken curry\",\"category\":\"Indian\",\"visible_ingredients\":[{\"name\":\"Chicken\",\"category\":\"Meat\"},{\"name\":\"Curry\",\"category\":\"Dish\"}],\"pieces_visible\":null,\"alternatives\":[{\"name\":\"Chicken curry\",\"category\":\"Meat\"},{\"name\":\"Chicken curry\",\"category\":\"Meat\"}],\"visual_evidence\":\"Chicken curry is served on a plate with rice and vegetables. The curry is a rich, thick sauce with chunks of chicken and vegetables. The rice is white and fluffy, and the vegetables are red and green. The plate is silver and has a shiny surface. The background is a wooden table. The image is taken from a top-down perspective. The colors are vibrant and the food is fresh and appetizing. The image is clear and well-lit. The food is arranged in a way that is visually appealing. The image",
+          "latency_seconds": 9.75,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-140925466",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140925466/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Plain_Biryani.jpg",
+      "image_sha256": "8c6d3d51a9b212cd8d531d76185ae484a702a17d5159dc3b60fb583662c8cbe0",
+      "expected_visible_foods_provisional": [
+        "seasoned rice dish (biryani candidate)",
+        "white and red onion-looking side",
+        "brown sauce"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Rice, tomato, onion, sauce.",
+          "latency_seconds": 0.731,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " spaghetti with tomato sauce and onions",
+          "latency_seconds": 0.651,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        }
+      }
+    },
+    {
+      "id": "commons-127180911",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/127180911/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Fruit_Salad_4.jpg",
+      "image_sha256": "25949a598c148df50a2bc7475890f53b33f3def3a31b0f86e4ca63bdf73483d1",
+      "expected_visible_foods_provisional": [
+        "cut watermelon",
+        "cut apple",
+        "sliced banana"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Watermelon, pineapple, banana, apple.",
+          "latency_seconds": 0.843,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " {\"foods\":[{\"name\":\"Watermelon\",\"category\":\"fruit\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"Watermelon is a fruit. It is a type of melon. It is a red color with a smooth and shiny skin. It is a fruit that is commonly eaten as a snack or used in cooking. It is a popular fruit in many cultures around the world. It is a type of melon that is known for its juicy and sweet taste. It is a fruit that is commonly eaten as a snack or used in cooking. It is a type of melon that is known for its juicy and sweet taste. It is a fruit that is commonly eaten as a snack or used in cooking. It is a type of melon that is known for its juicy and sweet taste. It is a fruit that is commonly eaten as a snack or used in cooking",
+          "latency_seconds": 9.987,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-140905425",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140905425/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Pizza_photo.jpg",
+      "image_sha256": "570bad1c5dc7af41eaeb91c9759a84a2a58062a869a0d18e22775054840eb139",
+      "expected_visible_foods_provisional": [
+        "sliced pizza"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Pizza",
+          "latency_seconds": 0.42,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " \"foods\": [\n    {\"name\":\"Pizza\",\"category\":\"Food\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"},\n    {\"name\":\"Mushroom and Pea Pizza\",\"category\":\"Food\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"},\n    {\"name\":\"Mushroom and Pea Pizza\",\"category\":\"Food\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"}\n],\n\"image_quality_warning\":null}",
+          "latency_seconds": 7.946,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "Unexpected content after visual JSON response"
+        }
+      }
+    },
+    {
+      "id": "commons-40715206",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/40715206/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Veg_Sandwich.jpg",
+      "image_sha256": "bf0ef1670f56356c0c4a9ac1b7b2dc513a0f220d3a69daea84ddfd78337109cd",
+      "expected_visible_foods_provisional": [
+        "white-bread triangle sandwiches"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Toast sandwich.",
+          "latency_seconds": 0.566,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " \"foods\":[{\"name\":\"Tomato Ketchup\",\"category\":\"vegetable\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"}], \"unknown_food\":true, \"image_quality_warning\":null}",
+          "latency_seconds": 3.603,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "Unexpected content after visual JSON response"
+        }
+      }
+    },
+    {
+      "id": "commons-159656798",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/159656798/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Empty_plate..jpg",
+      "image_sha256": "968a34c521e30a5535639c98042bb6e8d904743e4d502f51f9b33ffe8d3edc82",
+      "expected_visible_foods_provisional": [],
+      "expected_kind_provisional": "non_food",
+      "variants": {
+        "caption": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " Lettuce.",
+          "latency_seconds": 0.601,
+          "peak_gpu_allocated_mib": 1122.82,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+          "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+          "device": "cuda",
+          "raw_text": " \"foods\":[{\"name\":\"...\",\"category\":\"...\",\"visible_ingredients\":[],\"pieces_visible\":null,\"alternatives\":[],\"visual_evidence\":\"...\",\"status\":\"observed\"}], \"unknown_food\":true, \"image_quality_warning\":null.",
+          "latency_seconds": 3.407,
+          "peak_gpu_allocated_mib": 1123.04,
+          "structured_output": null,
+          "structured_valid": false,
+          "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+          "parse_error": "Unexpected content after visual JSON response"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+evaluation:
+  batch_size: 16
+  onnx_max_parity_samples: 16
+  onnx_max_absolute_logit_error: 0.001

@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-17T00:16:43.498305+00:00",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "device": "cuda",
+  "model_choice": "qwen3_vl_2b",
+  "processor_limits": "Smol longest edge 768 px; Qwen max 384*28*28 pixels (input thumbnail 2048px)",
+  "annotation_status": "AI provisional; not independent ground truth",
+  "no_accuracy_claim": true,
+  "samples": 7,
+  "results": [
+    {
+      "id": "commons-192022825",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/192022825/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Indian_thali_with_poori_and_rice.jpg",
+      "image_sha256": "57aa193f4cef33d22e321c06ff9ea03e97250a12e26200b5267b13758a4ccf93",
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "puffed fried flatbread (poori candidate)",
+        "several bowls of sauce or curry"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "There is no food.",
+          "latency_seconds": 1.079,
+          "peak_gpu_allocated_mib": 4146.59,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"rice\",\n      \"category\": \"grain\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"alternatives\": [\n        \"white rice\",\n        \"cooked rice\",\n        \"uncooked rice\"\n      ],\n      \"visual_evidence\": \"A serving of white rice, likely cooked, is placed in the center of the tray. It appears to be a single serving, with a mound of rice in the rectangular compartment of the tray.\"\n    },\n    {\n      \"name\": \"chapati\",\n      \"category\": \"bread\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"water\",\n        \"yeast\"\n      ],\n      \"pieces_visible\": 1,\n      \"alternatives\": [\n        \"flatbread\",\n        \"roti\",\n        \"puri\"\n      ],\n",
+          "latency_seconds": 11.222,
+          "peak_gpu_allocated_mib": 4173.69,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-203675960",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/203675960/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Traditional_South_Indian_Rice_and_Curry_Meal_Plate.jpg",
+      "image_sha256": "3d38a3a67b6a18e5d27d94e3065d996dca2fc62c5e01fe71179ef7a814056b44",
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "brown gravy on rice",
+        "red-orange sauces or curries",
+        "magenta vegetable side",
+        "cooked vegetable side"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "There is no food.",
+          "latency_seconds": 0.574,
+          "peak_gpu_allocated_mib": 4145.61,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"curry\",\n      \"category\": \"curry\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"chili\",\n        \"vegetable\",\n        \"spices\"\n      ],\n      \"pieces_visible\": 4,\n      \"alternatives\": [\n        \"chicken curry\",\n        \"vegetable curry\",\n        \"mutton curry\"\n      ],\n      \"visual_evidence\": \"A plate with rice and four pieces of curry, including a red sauce, a brown sauce, a green sauce, and a yellow sauce.\"\n    },\n    {\n      \"name\": \"rice\",\n      \"category\": \"rice\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"alternatives\": [\n        \"white rice\",\n        \"brown rice\",\n        \"basmati rice\"\n      ],\n      \"",
+          "latency_seconds": 11.086,
+          "peak_gpu_allocated_mib": 4173.13,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-140925466",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140925466/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Plain_Biryani.jpg",
+      "image_sha256": "8c6d3d51a9b212cd8d531d76185ae484a702a17d5159dc3b60fb583662c8cbe0",
+      "expected_visible_foods_provisional": [
+        "seasoned rice dish (biryani candidate)",
+        "white and red onion-looking side",
+        "brown sauce"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "Biryani, coleslaw, sauce",
+          "latency_seconds": 0.773,
+          "peak_gpu_allocated_mib": 4149.7,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"Biryani\",\n      \"category\": \"Indian\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"curry\",\n        \"sauce\",\n        \"coconut\",\n        \"chopped onions\",\n        \"chopped garlic\",\n        \"chopped ginger\",\n        \"chopped chili\",\n        \"chopped coriander\",\n        \"chopped mint\",\n        \"chopped cumin\",\n        \"chopped turmeric\",\n        \"chopped cardamom\",\n        \"chopped cloves\",\n        \"chopped cinnamon\",\n        \"chopped cloves\",\n        \"chopped ginger\",\n        \"chopped garlic\",\n        \"chopped chili\",\n        \"chopped coriander\",\n        \"chopped mint\",\n        \"chopped cumin\",\n        \"chopped turmeric\",\n        \"chopped cardamom\",\n        \"chopped cloves",
+          "latency_seconds": 11.065,
+          "peak_gpu_allocated_mib": 4178.1,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-127180911",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/127180911/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Fruit_Salad_4.jpg",
+      "image_sha256": "25949a598c148df50a2bc7475890f53b33f3def3a31b0f86e4ca63bdf73483d1",
+      "expected_visible_foods_provisional": [
+        "cut watermelon",
+        "cut apple",
+        "sliced banana"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "There is no food.",
+          "latency_seconds": 0.55,
+          "peak_gpu_allocated_mib": 4144.69,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"watermelon\",\n      \"category\": \"fruit\",\n      \"visible_ingredients\": [\n        \"watermelon\"\n      ],\n      \"pieces_visible\": 6,\n      \"alternatives\": [\n        \"cucumber\",\n        \"melon\",\n        \"cantaloupe\"\n      ],\n      \"visual_evidence\": \"A plate with six pieces of watermelon, cut into chunks, with some pieces showing the red flesh and rind.\"\n    },\n    {\n      \"name\": \"banana\",\n      \"category\": \"fruit\",\n      \"visible_ingredients\": [\n        \"banana\"\n      ],\n      \"pieces_visible\": 7,\n      \"alternatives\": [\n        \"plantain\",\n        \"coconut\",\n        \"mango\"\n      ],\n      \"visual_evidence\": \"Seven slices of banana, cut into halves and quarters, with some pieces showing the yellow flesh",
+          "latency_seconds": 11.079,
+          "peak_gpu_allocated_mib": 4173.69,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-140905425",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140905425/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Pizza_photo.jpg",
+      "image_sha256": "570bad1c5dc7af41eaeb91c9759a84a2a58062a869a0d18e22775054840eb139",
+      "expected_visible_foods_provisional": [
+        "sliced pizza"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "There is no food.",
+          "latency_seconds": 0.526,
+          "peak_gpu_allocated_mib": 4143.09,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"pizza\",\n      \"category\": \"pizza\",\n      \"visible_ingredients\": [\n        \"cheese\",\n        \"mushrooms\",\n        \"onions\",\n        \"peppers\",\n        \"sauce\",\n        \"bread\"\n      ],\n      \"pieces_visible\": 8,\n      \"alternatives\": [\n        \"vegetable pizza\",\n        \"cheese pizza\",\n        \"mushroom pizza\"\n      ],\n      \"visual_evidence\": \"A round pizza with eight slices, topped with melted cheese, mushrooms, onions, and green peppers. The crust appears golden brown and slightly crispy. The pizza is served on a black plate with a red menu in the background.\",\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false,\n  \"image_quality_warning\": null\n}\n```",
+          "latency_seconds": 10.61,
+          "peak_gpu_allocated_mib": 4173.69,
+          "structured_valid": true,
+          "structured_output": {
+            "foods": [
+              {
+                "name": "pizza",
+                "category": "pizza",
+                "visible_ingredients": [
+                  "cheese",
+                  "mushrooms",
+                  "onions",
+                  "peppers",
+                  "sauce",
+                  "bread"
+                ],
+                "pieces_visible": 8,
+                "alternatives": [
+                  "vegetable pizza",
+                  "cheese pizza",
+                  "mushroom pizza"
+                ],
+                "visual_evidence": "A round pizza with eight slices, topped with melted cheese, mushrooms, onions, and green peppers. The crust appears golden brown and slightly crispy. The pizza is served on a black plate with a red menu in the background.",
+                "status": "observed"
+              }
+            ],
+            "unknown_food": false,
+            "image_quality_warning": null
+          },
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values."
+        }
+      }
+    },
+    {
+      "id": "commons-40715206",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/40715206/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Veg_Sandwich.jpg",
+      "image_sha256": "bf0ef1670f56356c0c4a9ac1b7b2dc513a0f220d3a69daea84ddfd78337109cd",
+      "expected_visible_foods_provisional": [
+        "white-bread triangle sandwiches"
+      ],
+      "expected_kind_provisional": "food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "There is no food.",
+          "latency_seconds": 0.544,
+          "peak_gpu_allocated_mib": 4143.09,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"sandwich\",\n      \"category\": \"sandwich\",\n      \"visible_ingredients\": [\n        \"bread\",\n        \"tomato\",\n        \"ketchup\"\n      ],\n      \"pieces_visible\": 3,\n      \"alternatives\": [\n        \"triangular sandwich\",\n        \"small sandwich\",\n        \"tuna sandwich\"\n      ],\n      \"visual_evidence\": \"A white plate holds three triangular sandwiches made of white bread, with a visible tomato filling and a red ketchup packet nearby. The sandwiches are cut into triangular shapes and appear to be made of two slices of bread each, with the filling visible in the center. The ketchup packet is red with the brand name 'Lite' and the words 'Tomato Ketchup'.\",\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false,\n  \"image_quality_warning\":",
+          "latency_seconds": 13.152,
+          "peak_gpu_allocated_mib": 4173.69,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM output is not valid JSON"
+        }
+      }
+    },
+    {
+      "id": "commons-159656798",
+      "image_path": "datasets/raw/vlm_benchmark_commons_20261216/159656798/original.jpg",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Empty_plate..jpg",
+      "image_sha256": "968a34c521e30a5535639c98042bb6e8d904743e4d502f51f9b33ffe8d3edc82",
+      "expected_visible_foods_provisional": [],
+      "expected_kind_provisional": "non_food",
+      "variants": {
+        "caption": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "there is no food.",
+          "latency_seconds": 0.754,
+          "peak_gpu_allocated_mib": 4144.69,
+          "structured_valid": false,
+          "structured_output": null,
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values.",
+          "parse_error": "VLM returned no JSON object"
+        },
+        "structured": {
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "device": "cuda",
+          "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"plate\",\n      \"category\": \"diningware\",\n      \"visible_ingredients\": [],\n      \"pieces_visible\": 1,\n      \"alternatives\": [\n        \"ceramic plate\",\n        \"porcelain plate\",\n        \"decorative plate\"\n      ],\n      \"visual_evidence\": \"A round, white ceramic plate with a scalloped edge and a floral pattern in pink, green, and blue. The plate is placed on a brown surface.\",\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false,\n  \"image_quality_warning\": null\n}\n```",
+          "latency_seconds": 8.443,
+          "peak_gpu_allocated_mib": 4173.69,
+          "structured_valid": true,
+          "structured_output": {
+            "foods": [
+              {
+                "name": "plate",
+                "category": "diningware",
+                "visible_ingredients": [],
+                "pieces_visible": 1,
+                "alternatives": [
+                  "ceramic plate",
+                  "porcelain plate",
+                  "decorative plate"
+                ],
+                "visual_evidence": "A round, white ceramic plate with a scalloped edge and a floral pattern in pink, green, and blue. The plate is placed on a brown surface.",
+                "status": "observed"
+              }
+            ],
+            "unknown_food": false,
+            "image_quality_warning": null
+          },
+          "warning": "Research-only pretrained VLM visual observation, not calibrated confidence, masks, measured portions or nutrient values."
+        }
+      }
+    }
+  ]
+}

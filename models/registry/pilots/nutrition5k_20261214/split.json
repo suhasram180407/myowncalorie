@@ -1,0 +1,156 @@
+{
+  "dish_id_groups_disjoint": true,
+  "seed": 20261214,
+  "splits": {
+    "test": [
+      {
+        "dish_id": "dish_1556575558",
+        "kcal": 103.300003,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575558\\rgb.png",
+        "sha256": "3680559f8f2ff7def757bebea662eca07d9b9ebbdc53ee1462778d4fed1d2c70"
+      },
+      {
+        "dish_id": "dish_1556575499",
+        "kcal": 103.299995,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575499\\rgb.png",
+        "sha256": "ac1317fc028d0fd8b637665ddb29c56b59a18651c56f0e440e9c6dcef2e251d1"
+      },
+      {
+        "dish_id": "dish_1556575014",
+        "kcal": 71.299995,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575014\\rgb.png",
+        "sha256": "d835040e3baaa35e7d70c94fb342b533501e0068b53daaad9c0e9327e7229140"
+      }
+    ],
+    "train": [
+      {
+        "dish_id": "dish_1556575083",
+        "kcal": 27.52,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575083\\rgb.png",
+        "sha256": "d8c83343a95e099d3da71b76ec0bfe95ba2ddbb72d8be7ecf2dd6fd294f36495"
+      },
+      {
+        "dish_id": "dish_1557861697",
+        "kcal": 13.144,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557861697\\rgb.png",
+        "sha256": "0065238e7fdede2682a846c85581f2c82b6c0ceebf06ade07811e003e2c7fb50"
+      },
+      {
+        "dish_id": "dish_1557861216",
+        "kcal": 0.0,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557861216\\rgb.png",
+        "sha256": "e8070b03dc07d5f65bdef10b0ef7738c01413e9ce113c5a5255dd0e7aa353275"
+      },
+      {
+        "dish_id": "dish_1557853429",
+        "kcal": 330.152985,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557853429\\rgb.png",
+        "sha256": "0db3b1982ce8607d7a1717791e8521483d6bec314baa14e4b52e02f5cada2822"
+      },
+      {
+        "dish_id": "dish_1557861605",
+        "kcal": 35.099998,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557861605\\rgb.png",
+        "sha256": "cbfbffd5462ea52ea52720b98cfd4ef17ea74b72e629dbda2419b9d89e7a6579"
+      },
+      {
+        "dish_id": "dish_1556575327",
+        "kcal": 103.300003,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575327\\rgb.png",
+        "sha256": "eb24ab97c8a29d093d0f6f66df303a0bd7a1040c9608a8b967df3f02743b8d22"
+      },
+      {
+        "dish_id": "dish_1556575124",
+        "kcal": 4.48,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575124\\rgb.png",
+        "sha256": "0ebcdb5e6128dd65559a1f86ed92a849c4c894e63010e5298d445e7f84f4f9e5"
+      },
+      {
+        "dish_id": "dish_1556575700",
+        "kcal": 0.0,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575700\\rgb.png",
+        "sha256": "8883b9db161213ad2b030ab61ae582de050dda8b1874e8e5bb7f32135be61c97"
+      },
+      {
+        "dish_id": "dish_1557861795",
+        "kcal": 13.64,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557861795\\rgb.png",
+        "sha256": "375539826a87e5a773616383c45fed4312b318d0f16e116d53af8a1667ed19ba"
+      },
+      {
+        "dish_id": "dish_1557853154",
+        "kcal": 18.810001,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557853154\\rgb.png",
+        "sha256": "80e2f8916b60fbf95959c881efe312c61462b68517c44ea7a98f5a523c33bfaa"
+      },
+      {
+        "dish_id": "dish_1557853314",
+        "kcal": 115.413002,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557853314\\rgb.png",
+        "sha256": "e97f01c1cf2441e2598677f3425fde4081446c429da156ddc221cf3b67ad306d"
+      },
+      {
+        "dish_id": "dish_1557862345",
+        "kcal": 103.949997,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557862345\\rgb.png",
+        "sha256": "9bb881a94badc4b005a2f7eec9c7ae07871d7e085aa432abd6765d0a270dbefa"
+      },
+      {
+        "dish_id": "dish_1556572657",
+        "kcal": 41.399998,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556572657\\rgb.png",
+        "sha256": "e5707ef717c93d9556e8f3ce9e3181e9cce863369bf86c4731e1a32d5b337e51"
+      },
+      {
+        "dish_id": "dish_1556575446",
+        "kcal": 103.299995,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575446\\rgb.png",
+        "sha256": "1897a6922f18ec061a740b636d1310f2610f621c7c664bf730cb830c8c9ecd95"
+      },
+      {
+        "dish_id": "dish_1557853229",
+        "kcal": 195.929993,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557853229\\rgb.png",
+        "sha256": "a524aff2fe48ddf80c366b01f26ebf5111a1c1c823e41e052746c870935e88df"
+      },
+      {
+        "dish_id": "dish_1557862696",
+        "kcal": 19.25,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557862696\\rgb.png",
+        "sha256": "5ff3788f8647a4b782ef46659777b9e28f0868f880b7b390236e99d222fddbe9"
+      },
+      {
+        "dish_id": "dish_1557861837",
+        "kcal": 61.883999,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557861837\\rgb.png",
+        "sha256": "8aa7718aa370e8be9e72d8e168eff63a5e3919d3191e3cbbab92e413c7c95b3e"
+      }
+    ],
+    "val": [
+      {
+        "dish_id": "dish_1556575273",
+        "kcal": 103.300003,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575273\\rgb.png",
+        "sha256": "7297bde818196338163aa240504bb6a04c8efe27db87551ff85f7fd5ab47fc56"
+      },
+      {
+        "dish_id": "dish_1556575386",
+        "kcal": 103.299995,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556575386\\rgb.png",
+        "sha256": "2f9295098cdb7c0c91b242f7710aec21ffa5aed846072ef0670fe5c851ba9cf5"
+      },
+      {
+        "dish_id": "dish_1556573514",
+        "kcal": 6.44,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1556573514\\rgb.png",
+        "sha256": "18e9430c77cb4fed6b2bc6ef3ec43a7c8da90181a4113542742c3cf2175ffabe"
+      },
+      {
+        "dish_id": "dish_1557862738",
+        "kcal": 319.779999,
+        "path": "D:\\myowncalorie\\datasets\\raw\\nutrition5k\\imagery\\realsense_overhead\\dish_1557862738\\rgb.png",
+        "sha256": "1f9331d6ae9051da3b1520ec76a3378ab0fe4fb1c82f86cb4bcc2d5a650e9931"
+      }
+    ]
+  }
+}

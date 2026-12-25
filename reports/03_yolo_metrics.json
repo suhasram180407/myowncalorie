@@ -1,0 +1,29 @@
+{
+  "architecture": "yolov8s",
+  "dataset": "sohl_multidish_yolo + indian_food_yolo_si_mit (1748/1748 labels)",
+  "classes": 36,
+  "train_elapsed_sec": 5143.9,
+  "val": {
+    "precision": 0.5225,
+    "recall": 0.5149,
+    "f1": 0.5187,
+    "mAP50": 0.5642,
+    "mAP50_95": 0.3601
+  },
+  "peak_vram_mib": 2836.4,
+  "test": {
+    "precision": 0.3249,
+    "recall": 0.256,
+    "f1": 0.2864,
+    "mAP50": 0.2498,
+    "mAP50_95": 0.0989
+  },
+  "epochs_completed": 99,
+  "onnx_out_shape": [
+    1,
+    40,
+    8400
+  ],
+  "sha256_onnx": "8ae077b6ca466d29e920aa64486bf3cd5a61e4027733a00cb329ed88e949439d",
+  "sha256_pt": "aeb8ea755a4288815f6c965fbc5912e3584368bc5fbe8ee819a03f5f3207da61"
+}

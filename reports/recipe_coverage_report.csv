@@ -1,0 +1,351 @@
+recipe_id,dish_name,cuisine,preparation,ingredient_count,linked_usda_ingredients,provenance,license
+katori-soya-chaap-home,Soya chaap,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dal-makhani-home,Dal makhani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dal-makhani-restaurant,Dal makhani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dal-makhani-dhaba,Dal makhani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-butter-masala-home,Paneer butter masala,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-butter-masala-restaurant,Paneer butter masala,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-butter-masala-dhaba,Paneer butter masala,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chole-bhature-home,Chole bhature,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chole-bhature-restaurant,Chole bhature,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-rajma-chawal-home,Rajma chawal,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-rajma-chawal-restaurant,Rajma chawal,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-masala-dosa-home,Masala dosa,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-masala-dosa-restaurant,Masala dosa,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-palak-paneer-home,Palak paneer,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-palak-paneer-restaurant,Palak paneer,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-aloo-paratha-home,Aloo paratha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-aloo-paratha-restaurant,Aloo paratha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-butter-chicken-home,Butter chicken,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-butter-chicken-restaurant,Butter chicken,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-butter-chicken-dhaba,Butter chicken,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-idli-home,Idli,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-poha-home,Poha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-poha-restaurant,Poha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-roti-home,Roti,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-roti-restaurant,Roti,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-rice-home,Rice,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-jeera-rice-home,Jeera rice,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-jeera-rice-restaurant,Jeera rice,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-biryani-home,Chicken biryani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-biryani-restaurant,Chicken biryani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-samosa-home,Samosa,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-samosa-restaurant,Samosa,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-naan-home,Naan,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dosa-home,Dosa,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dosa-restaurant,Dosa,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-veg-biryani-home,Veg biryani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-veg-biryani-restaurant,Veg biryani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paratha-home,Paratha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paratha-restaurant,Paratha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-sambar-home,Sambar,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-sambar-restaurant,Sambar,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-veg-pulao-home,Veg pulao,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-veg-pulao-restaurant,Veg pulao,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dal-tadka-home,Dal tadka,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-dal-tadka-restaurant,Dal tadka,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-moong-dal-home,Moong dal,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-moong-dal-restaurant,Moong dal,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chana-dal-home,Chana dal,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chana-dal-restaurant,Chana dal,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-masoor-dal-home,Masoor dal,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-masoor-dal-restaurant,Masoor dal,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-tikka-home,Paneer tikka,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-tikka-restaurant,Paneer tikka,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-tikka-dhaba,Paneer tikka,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-shahi-paneer-home,Shahi paneer,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-shahi-paneer-restaurant,Shahi paneer,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-shahi-paneer-dhaba,Shahi paneer,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-kadai-paneer-home,Kadai paneer,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-kadai-paneer-restaurant,Kadai paneer,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-kadai-paneer-dhaba,Kadai paneer,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-matar-paneer-home,Matar paneer,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-matar-paneer-restaurant,Matar paneer,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-curry-home,Chicken curry,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-curry-restaurant,Chicken curry,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-curry-dhaba,Chicken curry,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-tikka-home,Chicken tikka,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-tikka-restaurant,Chicken tikka,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-tikka-dhaba,Chicken tikka,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-korma-home,Chicken korma,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-korma-restaurant,Chicken korma,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-tandoori-chicken-home,Tandoori chicken,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-tandoori-chicken-restaurant,Tandoori chicken,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-tandoori-chicken-dhaba,Tandoori chicken,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-tikka-masala-home,Chicken tikka masala,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chicken-tikka-masala-restaurant,Chicken tikka masala,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-mutton-biryani-home,Mutton biryani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-mutton-biryani-restaurant,Mutton biryani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-egg-biryani-home,Egg biryani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-egg-biryani-restaurant,Egg biryani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-biryani-home,Paneer biryani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-biryani-restaurant,Paneer biryani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-hyderabadi-biryani-home,Hyderabadi biryani,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-hyderabadi-biryani-restaurant,Hyderabadi biryani,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-gobi-paratha-home,Gobi paratha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-gobi-paratha-restaurant,Gobi paratha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-paratha-home,Paneer paratha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-paneer-paratha-restaurant,Paneer paratha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-mooli-paratha-home,Mooli paratha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-mooli-paratha-restaurant,Mooli paratha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-mix-veg-paratha-home,Mix veg paratha,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-mix-veg-paratha-restaurant,Mix veg paratha,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-butter-naan-home,Butter naan,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-butter-naan-restaurant,Butter naan,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-garlic-naan-home,Garlic naan,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-garlic-naan-restaurant,Garlic naan,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-cheese-naan-home,Cheese naan,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-cheese-naan-restaurant,Cheese naan,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-gulab-jamun-home,Gulab jamun,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-gulab-jamun-restaurant,Gulab jamun,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-rasmalai-home,Rasmalai,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-rasmalai-restaurant,Rasmalai,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-kaju-katli-home,Kaju katli,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-kaju-katli-restaurant,Kaju katli,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-jalebi-home,Jalebi,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-jalebi-restaurant,Jalebi,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-ladoo-home,Ladoo,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-ladoo-restaurant,Ladoo,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-barfi-home,Barfi,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-barfi-restaurant,Barfi,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-gajar-halwa-home,Gajar halwa,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-gajar-halwa-restaurant,Gajar halwa,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-toor-dal-home,Toor dal,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-toor-dal-restaurant,Toor dal,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-urad-dal-home,Urad dal,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-urad-dal-restaurant,Urad dal,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-upma-home,Upma,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-upma-restaurant,Upma,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chana-masala-home,Chana masala,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chana-masala-restaurant,Chana masala,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-pani-puri-home,Pani puri,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-pani-puri-restaurant,Pani puri,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-pakora-home,Pakora,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-pakora-restaurant,Pakora,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-poppadom-home,Poppadom,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-peshwari-naan-home,Peshwari naan,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-peshwari-naan-restaurant,Peshwari naan,Indian,restaurant,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-chai-home,Chai,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+katori-lassi-home,Mango lassi,Indian,general,1,1,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced,CC BY 4.0
+indian-recipe-0129,Amla Rasam Recipe,South Indian Recipes,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0130,Andhra Style Kandi Pachadi (Recipe In Hindi),Andhra,homemade,13,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0131,Andhra Style Peanut Chutney Recipe,Andhra,homemade,9,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0132,Badanekaayi Gojju Recipe,South Karnataka,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0133,Baked Chinese Potato Recipe,Kerala Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0134,Broccoli And Aloo Poriyal Recipe (Recipe In Hindi),South Indian Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0135,Broccoli Rava Idli Recipe,South Indian Recipes,homemade,15,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0136,Broccoli Stir Fry (Recipe In Hindi),Tamil Nadu,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0137,Cabbage Palya (Recipe In Hindi),South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0138,Carrot And Capsicum Mix Dal Recipe,South Indian Recipes,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0139,Carrot Capsicum Poriyal Recipe,South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0140,Chettinad Dry Pepper Chicken Recipe,Chettinad,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0141,Chettinad Style Paneer Kurma (Recipe In Hindi),Chettinad,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0142,Coconut Peanut Chutney (Recipe In Hindi),South Indian Recipes,homemade,6,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0143,Dondakkai Puli Curry Recipe,Tamil Nadu,homemade,11,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0144,Gongura Chicken Curry Recipe,Andhra,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0145,Kalyana Veetu Senai Curry Recipe,Tamil Nadu,homemade,12,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0146,Kambu Murukku (Recipe In Hindi),South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0147,Karnataka Style Sorakkai Palya (Recipe In Hindi),Karnataka,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0148,Kathirikai Gotsu Recipe,South Indian Recipes,homemade,14,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0149,Madurai Spicy Tomato Chutney Recipe,Tamil Nadu,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0150,Palak Tambuli (Recipe In Hindi),Karnataka,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0151,Puli Keerai (Recipe In Hindi),South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0152,Radish Leaves Pachadi (Recipe In Hindi),South Indian Recipes,homemade,14,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0153,"Rava Upma Recipe With Peanuts, Peas & Corn",South Indian Recipes,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0154,Ridge Gourd Pachadi (Recipe In Hindi),South Indian Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0155,Senai Kizhangu Varuval Recipe,South Indian Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0156,South Indian Egg Curry Recipe,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0157,Spicy Potato Roast Recipe (Recipe In Hindi),South Indian Recipes,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0158,Tamarind Ginger Chutney,South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0159,Togarikaayi Usli Recipe,North Karnataka,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0160,Tomato Chutney (Recipe In Hindi),South Indian Recipes,homemade,11,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0161,Veggie Rava Idli (Recipe In Hindi),South Indian Recipes,homemade,16,16,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0162,Aam Ki Kheer Recipe - Mango Coconut Payasam Recipe,Kerala Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0163,Aava Pettina Majjiga Pulusu Recipe - Andhra Style Mor Kuzhambu,Andhra,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0164,Aavryachi Bhaji-Avarakkai Poriyal Recipe-Broad Beans Stir Fry,North Karnataka,homemade,8,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0165,Achappam Recipe | Kerala Style Fried Rose Cookies,Kerala Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0166,Ada Pradhaman Recipe - Kerala Style Rice Ada Pudding With Jaggery & Coconut Milk,Kerala Recipes,homemade,10,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0167,Ada Pradhaman Recipe With Homemade Ada- Kerala Special Payasam Recipe,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0168,Agathi Keerai Recipe,South Indian Recipes,homemade,10,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0169,Alasande Kalu Saaru Recipe (Malnad Style Black Eyed Beans Curry),Karnataka,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0170,Allam Pachadi | Ginger Chutney Recipe,South Indian Recipes,homemade,14,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0171,Ambade Kaarle Lonche Recipe - Hog Plums & Bitter Gourd Pickle,Coastal Karnataka,homemade,11,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0172,Ambode Recipe (Karnataka Style Masala Vada),Karnataka,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0173,Ambur Star Chicken Biryani Recipe,Tamil Nadu,homemade,18,18,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0174,American Perugu Pachadi Recipe -Raw Mango Yogurt Pachadi,Andhra,homemade,10,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0175,Ammini Kozhukattai (Rice Flour Dumplings) Recipe,South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0176,Ammini Kozhukattai Recipe,South Indian Recipes,homemade,10,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0177,Andhra Avakaya Recipe - Spicy Raw Mango Pickle Recipe,Andhra,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0178,Andhra Dondakaya Chutney Recipe - Tindora Chutney,Andhra,homemade,15,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0179,Andhra Dondakaya Ulli Kura Karam Recipe | Andhra Kovakkai Fry,Andhra,homemade,16,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0180,Andhra Gongura Pulihora Recipe | Gongura Puliyodarai | Spicy Red Roselle Leaves Rice,South Indian Recipes,homemade,16,16,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0181,Andhra Pepper Chicken Recipe,Andhra,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0182,Andhra Steel Ingavu Charu Recipe - Asfoitida Flavored Tamarand Rasam,Andhra,homemade,10,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0183,Andhra Steel Kandi Attu Recipe (Tour Dal Dosa Recipe),Andhra,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0184,Andhra Steel Tomato Knock Recipe (Tomato Chutney),Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0185,Andhra Style Alam Pachadi Recipe - Adrak Chutney (Recipe),Andhra,homemade,12,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0186,Andhra Style Allam Pachadi (Ginger Chutney Recipe),Andhra,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0187,Andhra Style Aratikaya Vepudu Recipe - Raw Banana Dry Sabzi,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0188,Andhra Style Bangaladumpa Vepudu Recipe - Potato Fry Recipe,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0189,Andhra Style Beerakaya Pappu Recipe (Ridge Gourd Dal Recipe),Andhra,homemade,19,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0190,Andhra Style Beetroot Vepudu Recipe (Stir Fried Beetroot),Andhra,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0191,Andhra Style Bendakaya Charu Recipe - Ladies Finger Rasam,Andhra,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0192,Andhra Style Bobbarlu Vada/ Alsanda Vada Recipe -Spicy Lobia Vada Recipe,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0193,Andhra Style Chama Dumpa Pulusu Recipe - Arbi With Sesame Tamarind Sauce Recipe,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0194,Andhra Style Chepa Vepudu Recipe - Andhra Fish Fry Recipe,Andhra,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0195,Andhra Style Chicken Fry Recipe,Andhra,homemade,16,16,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0196,"Andhra Style Chilakada Dumpa Pulusu Recipe (Sweet Potato in Tangy, Sweet & Spicy Curry Recipe)",Andhra,homemade,16,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0197,Andhra Style Coconut Flavored Rice Upma Recipe,Andhra,homemade,13,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0198,Andhra Style Corn Vada Recipe,South Indian Recipes,homemade,11,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0199,Andhra Style Cucumbers / Caramel Undalu Recipe (Rice Flour Chochonuth Fritters),Andhra,homemade,5,4,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0200,Andhra Style Davva Aava koora Recipe (Sweet and Spicy Banana Stem Peanut Curry Recipe),Andhra,homemade,19,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0201,Andhra Style Erra Kaaram Dosa Recipe (Spicy Red Chilli Chutney Dosa Recipe),Andhra,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0202,Andhra Style Green Chilli Chicken Recipe,Andhra,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0203,Andhra Style Kakarakaya Vepudu Recipe - Bitter Gourd Stir Fry,Andhra,homemade,13,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0204,Andhra Style Kandagadda Vepudu Recipe - Yam Stir Fry Recipe,Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0205,Andhra Style Kandi Pachadi Recipe (Masoor Dal Chutney Recipe),Andhra,homemade,13,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0206,Andhra Style Karivepaku Pachadi Recipe (Curry Leaf Chutney Recipe),Andhra,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0207,Andhra Style Lettuce Pulp Recipe (Spinach Dal Recipe),Andhra,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0208,Andhra Style Makka Garelu Recipe (Corn Vada Recipe),Andhra,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0209,Andhra Style Mirapakaya Bajji Recipe - Stuffed Chilli Recipe,Andhra,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0210,Andhra Style Mukkala Pulusu Recipe-Mixed Vegetable Sambar,Andhra,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0211,Andhra Style Mukkala Pulusu Recipe-Sweet Tangy Vegetable Stew,Andhra,homemade,20,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0212,Andhra Style Multi Lentil Garelu (Vada Recipe),Andhra,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0213,Andhra Style Munakkada Masala Kura Recipe - Drumstick Dry Curry Recipe,Andhra,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0214,Andhra Style Mutton Curry Recipe,Andhra,homemade,16,16,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0215,Andhra Style Nalla Karam Podi Recipe,Andhra,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0216,Andhra Style Palakura Vepudu Recipe - Spinach Stir Fry Recipe,Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0217,Andhra Style Pappu Charu Recipe (Lentil Soup Style Curry),Andhra,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0218,Andhra Style Pappu Urumindi Recipe,Andhra,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0219,Andhra Style Paruppu Podi Recipe - Dal Podi,Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0220,Andhra Style Patoli Recipe (Dal Usli/ Crumbled Dal Recipe),Andhra,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0221,Andhra Style Peanut Chutney Recipe With Tomatoes,Andhra,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0222,Andhra Style Pesarattu Upma Recipe,Andhra,homemade,20,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0223,Andhra Style Pindi Miriyam Recipe,Andhra,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0224,Andhra Style Potato Korma Recipe,Andhra,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0225,Andhra Style Pulihora Recipe (Spicy & Tangy Tamarind Rice),Andhra,homemade,14,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0226,Andhra Style Pulses Recipes,Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0227,Andhra Style Raw Soup Recipe -Ra Tamarind Juice,Andhra,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0228,Andhra Style Sarva Pindi/Gine Pindi Recipe (Rice Flour and Chana Dal Flatbread Recipe),Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0229,Andhra Style Sorakaya Kura Recipe - Bottle Gourd And Toor Dal Recipe,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0230,Andhra Style Stuffed Boils Recipe (Crispy Tapioke Snack),Andhra,homemade,9,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0231,Andhra Style Uppu Pindi Recipe (Rice Rava and Moong Dal Pudding Recipe),Andhra,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0232,Andhra Style Urlugadda Munagakaya Charu Recipe - Potato And Drumstick Gravy,Andhra,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0233,Andhra Style Usirikaya Pachadi Recipe (Indian Gooseberries Chutney),Andhra,homemade,7,5,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0234,Andhra Style Vankaya Kothamira Karam Recipe - Andhra Style Vankaya Kothimeera Karam Recipe,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0235,Andhra Style Vankaya Kothimeera Karam Recipe - Brinjal Cooked With Spicy Coriander Mix Recipe,Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0236,Andhra Style Vegetarian Biryani with Soya Chunks Recipe,Andhra,homemade,19,18,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0237,Andhra Style Zucchini Tomato Chutney Recipe,Andhra,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0238,Andhra Vankaya Fry Recipe With Peanuts - Brinjal Peanut Sabzi,Andhra,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0239,Andi Unda (Kerala Special Cashew & Rice Balls) Recipe,Kerala Recipes,homemade,4,4,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0240,Angaya Podi Recipe,Tamil Nadu,homemade,16,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0241,Appe Payasa Recipe - Poori Payasam,South Indian Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0242,Arachuvitta Sambar Recipe - Sambar With Fresh Ground Spices,Tamil Nadu,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0243,Aratikaya Masala Pulusu Recipe - Raw Banana Stir Fry,Andhra,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0244,Artichoke Bodi Surri Recipe - Artichoke Fry,South Indian Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0245,Attirachi Kuzhambu Recipe - Spicy Mutton Gravy,South Indian Recipes,homemade,20,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0246,Attukal Mochai Kuzhambu Recipe-Mutton Leg & Field Beans Gravy,Tamil Nadu,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0247,Authentic Godumai Dosai Recipe - Whole Wheat Flour Crepes,South Indian Recipes,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0248,Aval Dosa | Poha Dosa Recipe (Savory Flattened Rice Crepe),South Indian Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0249,Aval Payasam Recipe - Sweet Flattened Rice Payasam,Tamil Nadu,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0250,Aval Upma Recipe - South Indian Style Poha,South Indian Recipes,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0251,Avalakki Bella Usuli Recipe (Jaggery & Flattened Rice),Karnataka,homemade,5,5,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0252,Avalakki Porridge In Warm Spiced Berries Recipe,South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0253,Avarakalu Rawa Laddu Recipe - No field beans semolina,Karnataka,homemade,6,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0254,Avarakkai Poricha Kootu Recipe - Broad Beans Kootu Recipe,Tamil Nadu,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0255,Avarekaalu Obbatu Recipe ( Sweet Paratha stuffed with Field Beans Recipe),Karnataka,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0256,Avarekalu Kadubu Recipe (Hyacinth Beans Steamed Dumplings),Karnataka,homemade,6,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0257,Avarekalu Masala Vada Recipe,South Indian Recipes,homemade,12,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0258,Avarekalu Payasa Recipe - Broad Beans Payasa,Karnataka,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0259,Avarekalu Tikki Recipe,Karnataka,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0260,Avarekalu Usli (Broad Bean In Gravy) Recipe,South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0261,Avarekalu Usli Recipe,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0262,Avocado Ada Pradhaman Recipe (With Vegan Option),South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0263,Ayala Fish Fry Recipe,South Indian Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0264,Baale Dindu Kadale Palya - Banana Stem Curry With Chickpeas Recipe,Coastal Karnataka,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0265,Baby Corn and Green Peas Sabzi Recipe,South Indian Recipes,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0266,Baby Corn Stew Recipe,South Indian Recipes,homemade,19,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0267,Baby Potato Theeyal Recipe - Kerala Style Potatoes In Shallots And Roasted Coconut,Kerala Recipes,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0268,Baked Banana Chips Recipe,Kerala Recipes,homemade,5,5,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0269,Baked Chinese Potato Recipe (Koorka Mezhukuperatti),Kerala Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0270,Baked Fish In Coconut Milk Recipe,South Indian Recipes,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0271,Banana Stem Poriyal Recipe With Curry Powder,Karnataka,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0272,Banana Stem Thoran Recipe - Ayurvedic No Onion No Garlic Recipe,Kerala Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0273,Bangaladumpa Thalimpu Recipe - Potato Stir Fry,Tamil Nadu,homemade,11,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0274,Bangalore Restaurant Style Sambar Recipe - For Idlis,South Indian Recipes,homemade,18,18,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0275,Barley Rava Idli Recipe,South Indian Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0276,Barnyard Millet Bisi Bele Bath Recipe,South Indian Recipes,homemade,20,19,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0277,Barnyard Millet Idli And Dosa Recipe,South Indian Recipes,homemade,5,5,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0278,Barnyard Millet Jaggery Payasam Recipe,South Indian Recipes,homemade,6,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0279,Barnyard Millet Sweet Pongal Recipe (Kuthiraivali Sakkarai Pongal),South Indian Recipes,homemade,7,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0280,Batani Gassi Recipe - Udupi Style Potatoes And Peas Curry,Udupi,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0281,Beans Mezhukkupuratti Recipe - Kerala Style Stir Fried Beans,Kerala Recipes,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0282,Beans Muttai Poriyal Recipe - Chettinad Egg Scramble with Beans,South Indian Recipes,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0283,Beans Vepudu Recipe (Andhra Style Beans Cooked With Spicy Sesame Spicy Mix),Andhra,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0284,Beerakaya Tomato Koora Recipe (Andhra Style Ridge Gourd Curry),Andhra,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0285,Beetroot Chutney Recipe,South Indian Recipes,homemade,12,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0286,Beetroot Garlic Lemon Rasam Recipe,South Indian Recipes,homemade,18,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0287,Beetroot Millet Paniyaram Recipe,Chettinad,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0288,Beetroot Poriyal (Recipe In Hindi),South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0289,Beetroot Sambar Recipe,South Indian Recipes,homemade,11,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0290,Beetroot Stew with Coconut Milk Recipe (With a South Indian Flavor),South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0291,Beetroot Thoran Recipe,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0292,Bele Dose Recipe (Lentil Dosa Recipe),Karnataka,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0293,Bellada Coffee Recipe With Milk (Karnataka Style Filter Coffee With Jaggery),Karnataka,homemade,4,4,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0294,Bendekaayi Gojju (Lady Finger In Coconut Curry) Recipe,South Indian Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0295,Bengaluru Style Brinjal Gravy Recipe - For Biryani,Karnataka,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0296,Bhindi Huli Recipe - South Indian Style Tangy Okra,South Indian Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0297,Bhindi With Cashews and Coconut Sabzi Recipe,South Indian Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0298,Biryani Chammanthi Recipe (Green Chutney Recipe),Kerala Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0299,Bisi Bele Bath Recipe - A Spicy Mixed Vegetable Sambar Rice,South Indian Recipes,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0300,Bitter gourd poriel recipe - Pavakkai Poriyal Recipe,South Indian Recipes,homemade,14,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0301,Black Eyed Peas Masala Vadas Recipe,Karnataka,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0302,Bonda Mor Kuzhambu Recipe,South Indian Recipes,homemade,16,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0303,Boodida Gummadikaya Pachi Vadiyalu Recipe -Andhra Style Ash Gourd Fritters Recipe,Andhra,homemade,6,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0304,Boti Masala Chaat Recipe - Fryums Chaat Recipe,South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0305,Bottle Gourd Peel Chutney Recipe,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0306,Brahmi Chutney Recipe,South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0307,Brahmi Chutney Recipe - Brahmi Chutney (Recipe In Hindi),South Indian Recipes,homemade,4,4,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0308,Brahmin Style Vegetable Kurma Recipe,South Indian Recipes,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0309,"Bread, Paneer & Potato Instant Vada Recipe",South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0310,Brinjal Curry Recipe,South Karnataka,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0311,Brinjal Mor Kuzhambu Recipe,Tamil Nadu,homemade,16,16,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0312,Broccoli And Aloo Poriyal Recipe - South Indian Broccoli And Potato Stir Fry,South Indian Recipes,homemade,8,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0313,Broccoli Keema and Utapam Recipe,South Indian Recipes,homemade,11,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0314,"Broccoli, Carrot And Capsicum Sabzi Recipe",South Indian Recipes,homemade,14,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0315,Broken Wheat and Mixed Millet Upma Recipe,South Indian Recipes,homemade,17,17,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0316,Buy Manga Soya Sundal Recipe,South Indian Recipes,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0317,Cabbage And Carrot Poriyal Recipe - No Onion And Garlic,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0318,Cabbage And Carrot Thoran Recipe,Kerala Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0319,Cabbage Onion Vada Recipe,South Indian Recipes,homemade,7,7,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0320,Cabbage Pachadi Recipe,South Indian Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0321,Cabbage Palya Recipe,South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0322,Cabbage Pea Fry Recipe - Tamil Nadu Style Coffee and Beef Stir Fry,Tamil Nadu,homemade,9,8,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0323,Cabbage Poricha Kootu Recipe (Red Cabbage) - South Indian Cabbage Dal,Tamil Nadu,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0324,Cabbage Thoran Recipe,Kerala Recipes,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0325,Cabbage Tomato Pachadi Recipe,South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0326,Calamari Roast Recipe (Kerala Style Squid),Kerala Recipes,homemade,14,14,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0327,Calicut Payyoli Chicken Fry Recipe,Kerala Recipes,homemade,13,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0328,Capsicum Masala Poriyal (Recipe in Hindi),South Indian Recipes,homemade,14,13,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0329,Capsicum Masala Poriyal Recipe (South Indian Style Bell Pepper Stir Fry),South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0330,Capsicum Usili Recipe (Tamil Nadu Style Capsicum cooked with lentils spice mix),Tamil Nadu,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0331,Caramel Folded Plum Cake Recipe,Kerala Recipes,homemade,16,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0332,Carrot And Beans Poriyal Recipe For Babies And Toddlers,South Indian Recipes,homemade,6,6,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0333,Carrot And Broccoli Poriyal Recipe,Tamil Nadu,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0334,Carrot and Ginger Spiced Dosa Recipe,South Indian Recipes,homemade,5,5,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0335,Carrot Beans Thoran Recipe - Kerala Thoran For Onam Sadya,Kerala Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0336,Carrot Idli Recipe,South Indian Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0337,Carrot Lemon Rice Recipe,South Indian Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0338,Carrot Methi Pachadi Recipe,South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0339,Carrot Pachadi With Coconut Recipe,Tamil Nadu,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0340,Carrot Paruppu Usili Recipe - Steamed Lentils Crumbled With Carrots,Tamil Nadu,homemade,10,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0341,Carrot Peanut Chutney Recipe,South Indian Recipes,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0342,Carrot Podi Dosa Recipe,South Indian Recipes,homemade,4,4,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0343,Carrot Poriyal Recipe - Steamed Carrot Stir Fry,South Indian Recipes,homemade,10,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0344,Carrots Dill and Peanut Sadam - South Indian Style Stir Fried Rice,South Indian Recipes,homemade,15,15,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0345,Case Podimas Recipe (South Indian Style Blindine Mash),Tamil Nadu,homemade,10,10,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0346,Cashew Bunch Recipe,Tamil Nadu,homemade,11,11,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0347,Cauliflower And Red Bell Pepper Stir Fry Recipe,South Indian Recipes,homemade,9,9,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0348,Cauliflower Coconut Milk Stew (Recipe In Hindi),South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0349,Cauliflower Coconut Milk Stew Recipe,South Indian Recipes,homemade,12,12,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required
+indian-recipe-0350,Cauliflower Kurma (Tamil Nadu Restaurant Style Cauliflower Chops) Recipe,Tamil Nadu,homemade,20,20,Anupam007/indian-recipe-dataset (Archana's Kitchen),Research / source attribution required

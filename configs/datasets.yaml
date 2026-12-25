@@ -1,0 +1,33 @@
+version: 1
+manifest: datasets/manifests/dataset_manifest.json
+observed:
+  nutrition5k:
+    rgb_images: 24
+    metadata_csv: 3
+    sample_selection: lexicographically_first_24_not_representative
+    license: CC-BY-4.0
+  commons_food_research:
+    verified_manifest_photos: 32
+    provisional_crops: 24
+    independent_human_annotation_review: false
+    class_counts: {food_005: 5, food_006: 9, food_015: 10}
+    per_file_license_manifest: datasets/manifests/commons_food_research.csv
+    training_metadata: datasets/splits/commons_3class_provisional_v3.csv
+    status: research_candidate_only
+  usda:
+    foundation_zip_count: 1
+    nutrient_tables_present: false
+  food101:
+    image_use_license_verified: false
+  foodseg103:
+    image_use_license_verified: false
+  indian_thali:
+    image_use_license_verified: false
+  ifct2017:
+    product_use_authorization: false
+splitting:
+  group_by: dish_id
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  test_fraction: 0.15
+  forbid_duplicate_hash_across_splits: true

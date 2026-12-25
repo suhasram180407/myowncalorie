@@ -1,0 +1,276 @@
+{
+  "created_utc": "2026-12-17T00:19:56.379085+00:00",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "source_caption_run": "D:\\myowncalorie\\reports\\vlm_qwen_prompt_short.json",
+  "results": [
+    {
+      "id": "commons-192022825",
+      "caption": "The visible food dishes are rice, a variety of curries, and a flatbread.",
+      "structured": {
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"curry\"},{\"name\":\"flatbread\"}],\"unknown_food\":false}",
+        "latency_seconds": 1.823,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "flatbread",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "puffed fried flatbread (poori candidate)",
+        "several bowls of sauce or curry"
+      ]
+    },
+    {
+      "id": "commons-203675960",
+      "caption": "A plate of rice with several types of curry and pickled vegetables.",
+      "structured": {
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"curry\"},{\"name\":\"pickled vegetables\"}],\"unknown_food\":false}",
+        "latency_seconds": 1.47,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "pickled vegetables",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "brown gravy on rice",
+        "red-orange sauces or curries",
+        "magenta vegetable side",
+        "cooked vegetable side"
+      ]
+    },
+    {
+      "id": "commons-140925466",
+      "caption": "A plate of biryani with a side of coleslaw and a small portion of sauce.",
+      "structured": {
+        "raw_text": "{\"foods\":[{\"name\":\"biryani\"},{\"name\":\"coleslaw\"},{\"name\":\"sauce\"}],\"unknown_food\":false}",
+        "latency_seconds": 1.519,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [
+            {
+              "name": "biryani",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "coleslaw",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": [
+        "seasoned rice dish (biryani candidate)",
+        "white and red onion-looking side",
+        "brown sauce"
+      ]
+    },
+    {
+      "id": "commons-127180911",
+      "caption": "A plate with chopped watermelon, bananas, and apples.",
+      "structured": {
+        "raw_text": "{\"foods\":[{\"name\":\"chopped watermelon\"},{\"name\":\"bananas\"},{\"name\":\"apples\"}],\"unknown_food\":false}",
+        "latency_seconds": 1.618,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [
+            {
+              "name": "chopped watermelon",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "bananas",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "apples",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": [
+        "cut watermelon",
+        "cut apple",
+        "sliced banana"
+      ]
+    },
+    {
+      "id": "commons-140905425",
+      "caption": "A pizza on a black plate.",
+      "structured": {
+        "raw_text": "{\"foods\":[{\"name\":\"pizza\"}],\"unknown_food\":false}",
+        "latency_seconds": 0.826,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [
+            {
+              "name": "pizza",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": [
+        "sliced pizza"
+      ]
+    },
+    {
+      "id": "commons-40715206",
+      "caption": "Three sandwiches and a ketchup packet on a plate.",
+      "structured": {
+        "raw_text": "{\"foods\":[{\"name\":\"three sandwiches and a ketchup packet\"}],\"unknown_food\":false}",
+        "latency_seconds": 1.165,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [
+            {
+              "name": "three sandwiches and a ketchup packet",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": [
+        "white-bread triangle sandwiches"
+      ]
+    },
+    {
+      "id": "commons-159656798",
+      "caption": "empty plate",
+      "structured": {
+        "raw_text": "{\"foods\":[],\"unknown_food\":true}",
+        "latency_seconds": 0.592,
+        "structured_valid": true,
+        "structured_output": {
+          "foods": [],
+          "unknown_food": true,
+          "image_quality_warning": null
+        },
+        "warning": "Structured text is derived from an unverified VLM caption; it is not independent visual evidence."
+      },
+      "expected_visible_foods_provisional": []
+    }
+  ],
+  "valid_json_count": 7,
+  "note": "Prompt tuning on AI-provisional images; no independently measured food recognition metrics."
+}

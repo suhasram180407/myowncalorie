@@ -1,0 +1,16 @@
+{
+  "id": "suhasramm/myowncal-model-05-portion-nutrition5k-rgb-and-rgbd",
+  "title": "MyOwnCal Model 05 Portion Nutrition5k RGB and RGBD",
+  "code_file": "train_05_portion_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "suhasramm/myowncal-seed-manifests-ckpt"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

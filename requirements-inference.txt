@@ -1,0 +1,7 @@
+# Run from project root, with CPU-specific torch index configured for your platform.
+-r requirements-backend.txt
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.2.6
+onnx==1.18.0
+onnxruntime==1.22.0

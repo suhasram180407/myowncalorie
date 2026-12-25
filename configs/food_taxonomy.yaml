@@ -1,0 +1,111 @@
+# Proposed product vocabulary, NOT observed image-class labels.
+# Stable IDs are permanent API-facing identifiers; first 30 entries are proposed
+# classifier vocabulary and last 3 entries are manual_logging_only USDA-linked
+# concepts. Do not train a classifier on any entry until licensed, single-class
+# labeled images and plate-level splits are acquired and inspected. All counts
+# here are observed supervised image counts.
+version: 1
+status: proposed_unverified
+image_class_definition: single dominant dish, not ingredient co-occurrence
+verified_supervised_images: 0
+nutrition5k_rgb_plate_images: 24
+nutrition5k_plate_images_are_single_class_labels: false
+classes:
+  - {id: food_001, name: rice, labeled_images: 0}
+  - {id: food_002, name: roti, labeled_images: 0}
+  - {id: food_003, name: naan, labeled_images: 0}
+  - {id: food_004, name: dal, labeled_images: 0}
+  - {id: food_005, name: idli, labeled_images: 0}
+  - {id: food_006, name: dosa, labeled_images: 0}
+  - {id: food_007, name: sambar, labeled_images: 0}
+  - {id: food_008, name: biryani, labeled_images: 0}
+  - {id: food_009, name: poha, labeled_images: 0}
+  - {id: food_010, name: upma, labeled_images: 0}
+  - {id: food_011, name: paneer_curry, labeled_images: 0}
+  - {id: food_012, name: chicken_curry, labeled_images: 0}
+  - {id: food_013, name: chole, labeled_images: 0}
+  - {id: food_014, name: rajma, labeled_images: 0}
+  - {id: food_015, name: samosa, labeled_images: 0}
+  - {id: food_016, name: egg, labeled_images: 0}
+  - {id: food_017, name: bread, labeled_images: 0}
+  - {id: food_018, name: sandwich, labeled_images: 0}
+  - {id: food_019, name: salad, labeled_images: 0}
+  - {id: food_020, name: soup, labeled_images: 0}
+  - {id: food_021, name: pasta, labeled_images: 0}
+  - {id: food_022, name: pizza, labeled_images: 0}
+  - {id: food_023, name: burger, labeled_images: 0}
+  - {id: food_024, name: fries, labeled_images: 0}
+  - {id: food_025, name: yogurt, labeled_images: 0}
+  - {id: food_026, name: fruit, labeled_images: 0}
+  - {id: food_027, name: oatmeal, labeled_images: 0}
+  - {id: food_028, name: grilled_fish, labeled_images: 0}
+  - {id: food_029, name: grilled_chicken, labeled_images: 0}
+  - {id: food_030, name: vegetables, labeled_images: 0}
+  - {id: food_031, name: plain_white_rice, usage: manual_logging_only, labeled_images: 0}
+  - {id: food_032, name: boiled_egg, usage: manual_logging_only, labeled_images: 0}
+  - {id: food_033, name: whole_milk, usage: manual_logging_only, labeled_images: 0}
+  # South Indian/Tamil target vocabulary; no supported visual recognition or recipe data yet.
+  - {id: food_034, name: rava_idli, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_035, name: plain_dosa, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_036, name: masala_dosa, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_037, name: rava_dosa, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_038, name: uttapam, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_039, name: onion_uttapam, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_040, name: ven_pongal, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_041, name: rava_upma, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_042, name: semiya_upma, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_043, name: idiyappam, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_044, name: appam, category: breakfast, usage: unsupported, labeled_images: 0}
+  - {id: food_045, name: brown_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_046, name: curd_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_047, name: lemon_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_048, name: tomato_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_049, name: tamarind_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_050, name: coconut_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_051, name: sambar_rice, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_052, name: vegetable_biryani, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_053, name: egg_biryani, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_054, name: chicken_biryani, category: rice, usage: unsupported, labeled_images: 0}
+  - {id: food_055, name: carrot_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_056, name: beans_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_057, name: cabbage_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_058, name: beetroot_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_059, name: potato_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_060, name: cauliflower_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_061, name: mixed_vegetable_poriyal, category: poriyal, usage: unsupported, labeled_images: 0}
+  - {id: food_062, name: spinach_preparation, category: vegetables, usage: unsupported, labeled_images: 0}
+  - {id: food_063, name: vegetable_kootu, category: vegetables, usage: unsupported, labeled_images: 0}
+  - {id: food_064, name: rasam, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_065, name: vegetable_kurma, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_066, name: puli_kuzhambu, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_067, name: vatha_kuzhambu, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_068, name: kara_kuzhambu, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_069, name: egg_curry, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_070, name: fish_curry, category: gravies, usage: unsupported, labeled_images: 0}
+  - {id: food_071, name: coconut_chutney, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_072, name: tomato_chutney, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_073, name: onion_chutney, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_074, name: mint_chutney, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_075, name: coriander_chutney, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_076, name: peanut_chutney, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_077, name: pickle, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_078, name: appalam, category: sides, usage: unsupported, labeled_images: 0}
+  - {id: food_079, name: medu_vada, category: fried, usage: unsupported, labeled_images: 0}
+  - {id: food_080, name: masala_vada, category: fried, usage: unsupported, labeled_images: 0}
+  - {id: food_081, name: bonda, category: fried, usage: unsupported, labeled_images: 0}
+  - {id: food_082, name: bajji, category: fried, usage: unsupported, labeled_images: 0}
+  - {id: food_083, name: poori, category: bread, usage: unsupported, labeled_images: 0}
+  - {id: food_084, name: chapati, category: bread, usage: unsupported, labeled_images: 0}
+  - {id: food_085, name: parotta, category: bread, usage: unsupported, labeled_images: 0}
+  - {id: food_086, name: omelette, category: eggs, usage: unsupported, labeled_images: 0}
+  - {id: food_087, name: tea, category: drinks, usage: unsupported, labeled_images: 0}
+  - {id: food_088, name: coffee, category: drinks, usage: unsupported, labeled_images: 0}
+  - {id: food_089, name: buttermilk, category: drinks, usage: unsupported, labeled_images: 0}
+  - {id: food_090, name: fruit_juice, category: drinks, usage: unsupported, labeled_images: 0}
+category_hierarchy:
+  vegetable_preparation:
+    poriyal: [food_055, food_056, food_057, food_058, food_059, food_060, food_061]
+    other: [food_062, food_063]
+  breakfast: [food_005, food_006, food_010, food_034, food_035, food_036, food_037, food_038, food_039, food_040, food_041, food_042, food_043, food_044]
+  rice_varieties: [food_001, food_008, food_031, food_045, food_046, food_047, food_048, food_049, food_050, food_051, food_052, food_053, food_054]
+# Regional aliases must be verified before introduction; none inferred from names.

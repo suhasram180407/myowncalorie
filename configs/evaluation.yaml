@@ -1,0 +1,17 @@
+version: 1
+classification:
+  metrics: [accuracy, macro_precision, macro_recall, macro_f1, top3_accuracy, per_class_recall, confusion_matrix, cpu_latency_ms]
+  require_authorized_single_class_labels: true
+  minimum_test_groups_per_class: 5
+  final_test_is_immutable: true
+segmentation:
+  metrics: [detection_map50, detection_map50_95, mask_map, mask_iou, dice, piece_count_mae]
+  require_real_multi_food_plate_images: true
+nutrition:
+  metrics: [calorie_mae, calorie_rmse, relative_error, portion_weight_mae, interval_coverage]
+  require_independent_measured_real_meals: true
+promotion:
+  forbid_candidate_on_test_baseline_regression: true
+  require_license_review: true
+  require_cpu_onnx_parity: true
+  require_manual_approval: true

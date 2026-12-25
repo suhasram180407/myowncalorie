@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-25T14:25:00+00:00",
+  "verified_files": {
+    "models/candidates/food_nonfood_gate/food_nonfood_gate.onnx": {
+      "sha256": "533262d72576b379f7c6b3d269be82a30f1e93ecee90f377ac0b574a64057b5b",
+      "bytes": 16025317,
+      "status": "verified"
+    },
+    "models/candidates/yolo_detector/food_detector_yolov8s.pt": {
+      "sha256": "aeb8ea755a4288815f6c965fbc5912e3584368bc5fbe8ee819a03f5f3207da61",
+      "bytes": 22538851,
+      "status": "verified"
+    },
+    "models/candidates/yolo_detector/food_detector_yolov8s.onnx": {
+      "sha256": "8ae077b6ca466d29e920aa64486bf3cd5a61e4027733a00cb329ed88e949439d",
+      "bytes": 44774089,
+      "status": "verified"
+    }
+  },
+  "pending_files": {
+    "models/candidates/qwen3_vl_2b_lora_colab_v2.zip": {
+      "expected_sha256": "c5290fce3adbdaba76df9e42a86afc22fb8951d4927828b2b98de392318ca864",
+      "status": "pending_drive_download_suhasram04"
+    },
+    "models/candidates/foodseg103_segformer_b0.zip": {
+      "status": "pending_kaggle_gpu_training"
+    },
+    "models/candidates/portion_n5k/portion_rgb_resnet18.onnx": {
+      "status": "pending_kaggle_gpu_training"
+    },
+    "models/candidates/portion_n5k/portion_rgbd_resnet18.onnx": {
+      "status": "pending_kaggle_gpu_training"
+    }
+  }
+}

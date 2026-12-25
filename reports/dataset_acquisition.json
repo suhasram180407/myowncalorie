@@ -1,0 +1,32 @@
+{
+  "classification_feasibility": "NOT DEMONSTRATED: no single-dish class labels on these plate images; ingredient IDs and nutrient totals are not mutually exclusive image classes. No claim of 30/100/300-class supervised classification is supported by this acquisition.",
+  "dish_metadata_row_counts": {
+    "dish_metadata_cafe1.csv": 4768,
+    "dish_metadata_cafe2.csv": 238
+  },
+  "generated_utc": "2026-12-14T17:59:01.975094+00:00",
+  "manifest": "D:\\myowncalorie\\datasets\\manifests\\acquisition_state.json",
+  "planned_objects": 28,
+  "rgb_plates_with_dish_metadata": 24,
+  "state_entries": 28,
+  "usda_archive_entries": [
+    "FoodData_Central_foundation_food_csv_2026-10-29/",
+    "FoodData_Central_foundation_food_csv_2026-10-29/agricultural_samples.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/food_protein_conversion_factor.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/acquisition_samples.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/lab_method_nutrient.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/sub_sample_result.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/measure_unit.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/market_acquisition.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/Download API Field Descriptions.xlsx",
+    "FoodData_Central_foundation_food_csv_2026-10-29/lab_method.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/foundation_food.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/food_category.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/food_attribute_type.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/lab_method_code.csv",
+    "FoodData_Central_foundation_food_csv_2026-10-29/nutrient.csv"
+  ],
+  "verified_bytes": 14184823,
+  "verified_objects": 28,
+  "verified_rgb_plates": 24
+}

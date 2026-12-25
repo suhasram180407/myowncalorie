@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "description": "Template for importing real-world Indian meal photographs and measurements into MyOwnCal.",
+  "meals": [
+    {
+      "meal_id": "example_meal_001",
+      "image_path": "datasets/raw/custom_indian/example_meal_001.jpg",
+      "split_designation": "independent_eval",
+      "group_id": "household_a_20261217",
+      "preparation_type": "homemade",
+      "camera_angle": "oblique_45",
+      "lighting": "daylight",
+      "plate_diameter_cm": 26.0,
+      "license_or_source": "user_original_photo",
+      "consent_for_evaluation": true,
+      "consent_for_training": false,
+      "notes": "Two steamed idlis with sambar and coconut chutney on steel plate.",
+      "items": [
+        {
+          "food_name": "idli",
+          "visible_ingredients": ["steamed rice-lentil batter cake"],
+          "known_recipe_ingredients": ["parboiled rice", "urad dal", "fenugreek seeds", "salt", "water"],
+          "piece_count": 2,
+          "measured_weight_g": 110.0
+        },
+        {
+          "food_name": "sambar",
+          "visible_ingredients": ["orange-brown lentil gravy", "drumstick", "carrot", "curry leaves"],
+          "known_recipe_ingredients": ["toor dal", "tamarind", "sambar powder", "drumstick", "carrot", "shallots", "oil", "salt"],
+          "piece_count": null,
+          "measured_weight_g": 145.0
+        },
+        {
+          "food_name": "coconut_chutney",
+          "visible_ingredients": ["white ground coconut paste", "mustard seeds", "curry leaves"],
+          "known_recipe_ingredients": ["grated coconut", "roasted gram", "green chilli", "ginger", "mustard seeds", "oil", "salt"],
+          "piece_count": null,
+          "measured_weight_g": 45.0
+        }
+      ]
+    }
+  ]
+}

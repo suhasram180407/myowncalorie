@@ -1,0 +1,57 @@
+{
+  "schema_version": 8,
+  "updated_utc": "2026-12-25T18:01:00+00:00",
+  "workspace": "D:\\myowncalorie",
+  "github_remote": "https://github.com/suhasram180407/myowncalorie.git (currently empty, ready to initialize)",
+  "compute_policy": "free_kaggle_t4_gpu_only_no_paid_compute_no_quota_circumvention",
+  "accounts": {
+    "kaggle_preferred_verified": "dragnor52yt (dragnor52yt@gmail.com) — browser Phone Verification = Verified; CLI token file NOT yet saved locally",
+    "kaggle_existing_cli_untouched": "suhasramm (~/.kaggle/kaggle.json preserved untouched; API returned CPU+offline)",
+    "gdrive_plugin": "dragnor52yt@gmail.com (Model 02 zip is in suhasram04@gmail.com Drive)"
+  },
+  "models": {
+    "model_01_food_nonfood_gate": {
+      "state": "COMPLETED",
+      "architecture": "efficientnet_b0",
+      "onnx_path": "models/candidates/food_nonfood_gate/food_nonfood_gate.onnx",
+      "sha256": "533262d72576b379f7c6b3d269be82a30f1e93ecee90f377ac0b574a64057b5b",
+      "bytes": 16025317,
+      "independent_eval_n268": { "accuracy": 0.9813, "tp": 14, "tn": 249, "fp": 5, "fn": 0, "frr": 0.0 }
+    },
+    "model_02_qwen3_vl_2b_lora": {
+      "state": "RESUMABLE",
+      "note": "Already trained on Colab T4; awaiting retrieval of qwen3_vl_2b_lora_colab_v2.zip from suhasram04@gmail.com Drive",
+      "expected_path": "models/candidates/qwen3_vl_2b_lora_colab_v2.zip",
+      "expected_sha256": "c5290fce3adbdaba76df9e42a86afc22fb8951d4927828b2b98de392318ca864"
+    },
+    "model_03_yolo_detector": {
+      "state": "COMPLETED",
+      "architecture": "yolov8s (36 classes)",
+      "pt_path": "models/candidates/yolo_detector/food_detector_yolov8s.pt",
+      "onnx_path": "models/candidates/yolo_detector/food_detector_yolov8s.onnx",
+      "sha256_pt": "aeb8ea755a4288815f6c965fbc5912e3584368bc5fbe8ee819a03f5f3207da61",
+      "sha256_onnx": "8ae077b6ca466d29e920aa64486bf3cd5a61e4027733a00cb329ed88e949439d",
+      "onnx_parity": "10/10 exact class-aware NMS match (max_raw_diff=0.008545)"
+    },
+    "model_04_segformer_foodseg103": {
+      "state": "RESUMABLE",
+      "resume_checkpoint": "checkpoints/local_rtx3050/segformer_foodseg/last_full.pt",
+      "resume_epoch": 4,
+      "resume_best_miou": 0.1995,
+      "mask_type": "semantic_ingredient_104class_NOT_dish_instances",
+      "blocker": "Awaiting dragnor52yt Kaggle API token file (~/.kaggle/kaggle_dragnor52yt.json or Downloads/kaggle.json) to run GPU diagnostic and launch training"
+    },
+    "model_05_portion_nutrition5k": {
+      "state": "PREPARING",
+      "mass_scope": "total_plate_mass_NOT_single_dish",
+      "split": "2776 train / 339 val / 358 test (disjoint verified)",
+      "blocker": "Queued strictly after Model 04 completes and is verified"
+    }
+  },
+  "baseline_tests": {
+    "pytest_backend_and_ml": "54 passed, 1 warning (49.89s)",
+    "frontend_vitest": "10/10 passed",
+    "frontend_build": "tsc -b && vite build succeeded (4.71s)",
+    "mobile_tsc": "npx tsc --noEmit exited 0"
+  }
+}

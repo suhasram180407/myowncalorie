@@ -1,0 +1,3 @@
+# Deployment verification — 2026-12-14
+
+**PARTIALLY_IMPLEMENTED.** Windows local FastAPI and Vite served real HTTP requests; `/health`, `/ready`, authenticated API proxy, and Chrome registration→USDA meal calculation→history/dashboard completed against SQLite. Browser screenshots inspected. Backend and frontend processes started for smoke were stopped afterward. `docker-compose.yml` defines PostgreSQL, migration, backend and nginx frontend, but Docker and PostgreSQL executables/services are absent locally; no container image was built or database migration run on PostgreSQL. Review `README.md` for required secrets and startup instructions. The absence of evaluated recognition and mixed-dish nutrient references prevents production deployment regardless of service health.

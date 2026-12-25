@@ -1,0 +1,18 @@
+{
+  "batch_size": 1,
+  "cpu_onnxruntime_ms": {
+    "median_ms": 10.711249997257255,
+    "p95_ms": 11.471699996036477
+  },
+  "cpu_pytorch_ms": {
+    "median_ms": 14.38715000404045,
+    "p95_ms": 15.01060000009602
+  },
+  "includes_image_io_and_preprocessing": true,
+  "max_absolute_prediction_difference_kcal": 1.862645149230957e-06,
+  "onnx_sha256": "d327d88aa56b3e3ae2f1c4668f324e938134620e65f2b029add455ed97f15418",
+  "repeats": 30,
+  "task": "non_production_calorie_regression_pilot",
+  "test_images_checked": 3,
+  "warmups": 5
+}

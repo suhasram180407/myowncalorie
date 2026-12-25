@@ -1,0 +1,319 @@
+recognizable_dish,canonical_food_id,regional_aliases,classification_samples,vlm_train_samples,nutrition_status,recipe_or_usda_id,recipe_ingredients,linked_usda_ingredients,macro_coverage_of_5,micro_coverage_of_24,serving_info,missing_fields_sample,data_source
+rice,food_001,,0,0,mapped_documented_recipe,katori-rice-home,1,1,5,24,1 katori (120 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+roti,food_002,,0,0,mapped_documented_recipe,katori-roti-home,1,0,0,0,1 medium roti (40 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+naan,food_003,,50,11,mapped_documented_recipe,katori-naan-home,1,0,0,0,1 naan (90 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+dal,food_004,,0,0,mapped_documented_recipe,katori-dal-makhani-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+idli,food_005,idly; idlis; steamed rice cake; இட்லி; ഇഡ്ഡലി; ಇಡ್ಲಿ,349,38,reference_recipe_db,katori-idli-home,1,0,5,10,2 DB serving units,heat-sensitive vitamins null if unmeasured,SQLite verified reference
+dosa,food_006,dosai; sada dosa; தோசை; ദോശ; ದೋಸೆ; దోశ,0,0,mapped_documented_recipe,katori-dosa-home,1,0,0,0,1 plain dosa (54 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+sambar,food_007,sambhar; tiffin sambar; arachuvitta sambar; drumstick sambar; சாம்பார்; സാമ്പാർ,51,35,reference_recipe_db,katori-sambar-home,1,0,5,10,2 DB serving units,heat-sensitive vitamins null if unmeasured,SQLite verified reference
+biryani,food_008,,50,35,mapped_documented_recipe,katori-chicken-biryani-home,1,0,0,0,1 plate (300 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+poha,food_009,,50,11,mapped_documented_recipe,katori-poha-home,1,0,0,0,1 plate (140 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+upma,food_010,,0,0,mapped_documented_recipe,katori-upma-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+paneer curry,food_011,,0,0,mapped_documented_recipe,indian-recipe-1041,20,20,5,22,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+chicken curry,food_012,,57,36,mapped_documented_recipe,katori-chicken-curry-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+chole,food_013,,0,0,mapped_documented_recipe,katori-chole-bhature-home,1,0,0,0,"1 plate (2 bhature, 1 katori chole, 302 g)",cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+rajma,food_014,,0,0,mapped_documented_recipe,katori-rajma-chawal-home,1,0,0,0,"1 plate (1 katori rajma, 1 katori rice, 270 g)",cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+samosa,food_015,,255,10,mapped_documented_recipe,katori-samosa-home,1,0,0,0,1 medium samosa (90 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+egg,food_016,,0,0,mapped_documented_recipe,katori-egg-biryani-home,1,0,0,0,1 plate (305 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+bread,food_017,,0,0,mapped_documented_recipe,indian-recipe-0784,18,17,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+sandwich,food_018,,0,0,mapped_documented_recipe,indian-recipe-0806,8,8,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+salad,food_019,,0,0,mapped_documented_recipe,indian-recipe-0835,11,11,5,19,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+soup,food_020,,0,0,mapped_documented_recipe,indian-recipe-0464,10,10,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pasta,food_021,,0,0,mapped_documented_recipe,indian-recipe-0852,17,17,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pizza,food_022,,259,8,mapped_documented_recipe,indian-recipe-0881,15,15,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+burger,food_023,,307,10,mapped_documented_recipe,indian-recipe-0978,20,20,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+fries,food_024,,0,0,mapped_documented_recipe,indian-recipe-0936,6,6,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+yogurt,food_025,,0,0,mapped_documented_recipe,indian-recipe-0805,8,8,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+fruit,food_026,,0,0,mapped_documented_recipe,indian-recipe-0496,7,7,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+oatmeal,food_027,,0,0,mapped_documented_recipe,indian-recipe-0836,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+grilled fish,food_028,,0,0,mapped_usda_direct,usda-175120,1,1,5,19,2 USDA portions,vitamin_d_mcg; vitamin_e_mg; vitamin_k_mcg; choline_mg; fluoride_mcg,USDA FoodData Central SR Legacy (CC0)
+grilled chicken,food_029,,0,0,mapped_documented_recipe,indian-recipe-0838,16,16,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+vegetables,food_030,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+plain white rice,food_031,,0,0,mapped_documented_recipe,katori-rice-home,1,1,5,24,1 katori (120 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+boiled egg,food_032,,0,0,mapped_documented_recipe,indian-recipe-1132,7,7,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+whole milk,food_033,,0,0,mapped_usda_direct,usda-171265,1,1,5,23,4 USDA portions,fluoride_mcg,USDA FoodData Central SR Legacy (CC0)
+rava idli,food_034,,0,0,mapped_documented_recipe,indian-recipe-0135,15,13,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+plain dosa,food_035,plain dosai; roast dosa; paper dosa,0,0,reference_recipe_db,,0,0,5,10,1 DB serving units,heat-sensitive vitamins null if unmeasured,SQLite verified reference
+masala dosa,food_036,masala dosai; aloo dosa; mysore masala dosa; மசாலா தோசை; മസാല ദോശ,355,35,mapped_documented_recipe,katori-masala-dosa-home,1,0,0,0,1 masala dosa (137 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+rava dosa,food_037,rava dosai; ravai dosai; onion rava dosa,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+uttapam,food_038,uthappam; oothappam; oothapam; ஊத்தப்பம்; ഊത്തപ്പം,67,35,mapped_documented_recipe,indian-recipe-1129,12,12,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+onion uttapam,food_039,,0,0,mapped_documented_recipe,indian-recipe-1129,12,12,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+ven pongal,food_040,khara pongal; ghee pongal; pongal; huggi; வெண் பொங்கல்; പൊങ്കൽ,0,0,mapped_documented_recipe,indian-recipe-0827,10,10,5,21,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+rava upma,food_041,upma; uppittu; rava uppuma; உப்புமா; ഉപ്പുമാവ്; ಉಪ್ಪಿಟ್ಟು,4,2,mapped_documented_recipe,katori-upma-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+semiya upma,food_042,,0,0,mapped_documented_recipe,indian-recipe-1172,18,17,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+idiyappam,food_043,string hoppers; nool puttu; sevai; இடியாப்பம்; ഇടിയപ്പം,0,0,mapped_documented_recipe,indian-recipe-0376,12,11,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+appam,food_044,palappam; vellappam; hoppers; ஆப்பம்; അപ്പം,69,35,mapped_documented_recipe,indian-recipe-0697,6,6,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+brown rice,food_045,,0,0,mapped_documented_recipe,indian-recipe-0809,16,16,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+curd rice,food_046,thayir sadam; dahi chawal; mosaranna; தயிர் சாதம்; തൈര് സാദം,0,0,mapped_documented_recipe,indian-recipe-0899,18,18,5,21,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+lemon rice,food_047,elumichai sadam; chitranna; எலுமிச்சை சாதம்,0,0,mapped_documented_recipe,indian-recipe-0781,11,11,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+tomato rice,food_048,,0,0,mapped_documented_recipe,indian-recipe-0801,12,12,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+tamarind rice,food_049,puliyodarai; puliyogare; pulihora; telugu tamarind rice; புளியோதரை,0,0,mapped_documented_recipe,indian-recipe-0180,16,16,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+coconut rice,food_050,,0,0,mapped_documented_recipe,indian-recipe-0843,12,12,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+sambar rice,food_051,sambar sadam; bisibele bath; சாம்பார் சாதம்,0,0,mapped_documented_recipe,indian-recipe-0299,20,20,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+vegetable biryani,food_052,,0,0,mapped_documented_recipe,indian-recipe-0411,20,20,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+egg biryani,food_053,,0,0,mapped_documented_recipe,katori-egg-biryani-home,1,0,0,0,1 plate (305 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+chicken biryani,food_054,,0,0,mapped_documented_recipe,katori-chicken-biryani-home,1,0,0,0,1 plate (300 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+carrot poriyal,food_055,carrot porial; carrot thoran; கேரட் பொரியல்; ക്യാരറ്റ് തോരൻ,0,0,reference_recipe_db,indian-recipe-0343,10,9,5,10,2 DB serving units,heat-sensitive vitamins null if unmeasured,SQLite verified reference
+beans poriyal,food_056,beans porial; beans thoran; பீன்ஸ் பொரியல்; ബീൻസ് തോരൻ,3,0,mapped_documented_recipe,indian-recipe-0282,8,8,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+cabbage poriyal,food_057,cabbage porial; muttaikose poriyal; cabbage thoran; முட்டைகோஸ் பொரியல்,1,0,mapped_documented_recipe,indian-recipe-0324,14,14,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+beetroot poriyal,food_058,beetroot porial; beetroot thoran; பீட்ரூட் பொரியல்,2,0,mapped_documented_recipe,indian-recipe-0288,12,12,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+potato poriyal,food_059,urulaikizhangu poriyal; potato fry; aloo fry; உருளைக்கிழங்கு பொரியல்,0,0,mapped_documented_recipe,indian-recipe-0134,7,7,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+cauliflower poriyal,food_060,,0,0,mapped_documented_recipe,indian-recipe-0369,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+mixed vegetable poriyal,food_061,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+spinach preparation,food_062,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+vegetable kootu,food_063,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+rasam,food_064,rasam; pepper rasam; tomato rasam; ரசம்; രസം; రసం,0,0,mapped_documented_recipe,indian-recipe-0129,14,14,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+vegetable kurma,food_065,,0,0,mapped_documented_recipe,indian-recipe-0308,17,17,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+puli kuzhambu,food_066,,0,0,mapped_documented_recipe,indian-recipe-0423,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+vatha kuzhambu,food_067,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kara kuzhambu,food_068,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+egg curry,food_069,,0,0,mapped_documented_recipe,indian-recipe-0156,13,13,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+fish curry,food_070,meen kuzhambu; meen curry; fish curry; kerala fish curry; மீன் குழம்பு; മീൻ കറി,0,0,mapped_documented_recipe,indian-recipe-0716,12,12,5,22,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+coconut chutney,food_071,thengai chutney; nariyal chutney; தேங்காய் சட்னி; തേങ്ങാ ചട്നി,0,0,mapped_documented_recipe,indian-recipe-0142,6,6,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+tomato chutney,food_072,thakkali chutney; kara chutney; தக்காளி சட்னி,0,0,mapped_documented_recipe,indian-recipe-0160,11,10,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+onion chutney,food_073,,0,0,mapped_documented_recipe,indian-recipe-0848,11,10,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+mint chutney,food_074,pudina chutney; mint chutney; புதினா சட்னி,0,0,mapped_documented_recipe,indian-recipe-0880,8,8,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+coriander chutney,food_075,,0,0,mapped_documented_recipe,indian-recipe-0455,8,8,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+peanut chutney,food_076,,0,0,mapped_documented_recipe,indian-recipe-0131,9,8,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pickle,food_077,,0,0,mapped_documented_recipe,indian-recipe-0894,5,5,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+appalam,food_078,,14,9,mapped_documented_recipe,indian-recipe-1198,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+medu vada,food_079,medu vadai; ulundu vadai; uzhunnu vada; vada; vadai; uddina vada,0,0,reference_recipe_db,,0,0,5,10,1 DB serving units,heat-sensitive vitamins null if unmeasured,SQLite verified reference
+masala vada,food_080,paruppu vadai; chana dal vada; ambode; மசாலா வடை; പരിപ്പ് വട,76,35,mapped_documented_recipe,indian-recipe-0257,12,11,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+bonda,food_081,,4,1,mapped_documented_recipe,indian-recipe-0302,16,15,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+bajji,food_082,,0,0,mapped_documented_recipe,indian-recipe-0209,15,15,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+poori,food_083,puri; poori masala; பூரி; പൂരി,0,0,mapped_documented_recipe,indian-recipe-1026,14,14,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+chapati,food_084,roti; phulka; chapathi; சப்பாத்தி; ചപ്പാത്തി,520,37,mapped_documented_recipe,katori-roti-home,1,0,0,0,1 medium roti (40 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+parotta,food_085,malabar parotta; kerala parotta; barotta; porotta; பரோட்டா; പൊറോട്ട,0,0,mapped_documented_recipe,indian-recipe-0910,15,15,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+omelette,food_086,,55,35,mapped_documented_recipe,indian-recipe-0836,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+tea,food_087,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+coffee,food_088,,0,0,mapped_documented_recipe,indian-recipe-0772,4,4,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+buttermilk,food_089,,0,0,mapped_documented_recipe,indian-recipe-0784,18,17,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+fruit juice,food_090,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+mini idli,food_091,,0,0,mapped_documented_recipe,katori-idli-home,1,0,0,0,2 medium idli (100 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+sweet pongal,food_092,sakkarai pongal; chakkara pongal; sweet pongal; சர்க்கரை பொங்கல்; ശർക്കര പൊങ്കൽ,3,0,mapped_documented_recipe,indian-recipe-0356,9,9,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+puttu,food_093,pittu; rice puttu; புட்டு; പുട്ട്,51,34,mapped_documented_recipe,indian-recipe-1040,6,6,5,21,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kadala curry,food_094,kadala; black chickpea curry; കടല കറി,3,1,mapped_documented_recipe,indian-recipe-0689,15,15,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+avial,food_095,aviyal; அவியல்; അവിയൽ,67,36,mapped_documented_recipe,indian-recipe-0701,14,14,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+thoran,food_096,vegetable thoran; തോരൻ,0,0,mapped_documented_recipe,indian-recipe-0272,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+olan,food_097,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bisi bele bath,food_098,bisi bele bhath; ಬಿಸಿಬೇಳೆ ಬಾತ್,0,0,mapped_documented_recipe,katori-sambar-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+neer dosa,food_099,neer dosai; ನೀರ್ ದೋಸೆ,0,0,mapped_documented_recipe,indian-recipe-0845,8,8,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+ragi mudde,food_100,ragi ball; kelvaragu kali; ರಾಗಿ ಮುದ್ದೆ; கேழ்வரகு களி,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+akki rotti,food_101,akki roti; ಅಕ್ಕಿ ರೊಟ್ಟಿ,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+pesarattu,food_102,pesarattu dosa; green gram dosa; పెసరట్టు,4,1,mapped_documented_recipe,indian-recipe-0965,10,10,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pulihora,food_103,pulihora; tamarind rice andhra; పులిహోర,0,0,mapped_documented_recipe,indian-recipe-0225,14,13,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pappu,food_104,dal andhra; mudda pappu; tomato pappu; పప్పు,0,0,mapped_documented_recipe,katori-toor-dal-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+gongura pachadi,food_105,sorrel leaves chutney; gongura pickle; గోంగూర పచ్చడి,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+puducherry fish curry,food_106,,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+vegetable pulao,food_107,,0,0,mapped_documented_recipe,katori-veg-pulao-home,1,0,0,0,1 katori (120 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+dal makhani,food_108,,363,12,mapped_documented_recipe,katori-dal-makhani-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+dal tadka,food_109,,50,11,mapped_documented_recipe,katori-dal-tadka-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+palak paneer,food_110,,119,36,mapped_documented_recipe,katori-palak-paneer-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+kadai paneer,food_111,,459,12,mapped_documented_recipe,katori-kadai-paneer-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+aloo gobi,food_112,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bhindi masala,food_113,,50,12,mapped_documented_recipe,indian-recipe-0928,14,14,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+chole bhature,food_114,,406,10,mapped_documented_recipe,katori-chole-bhature-home,1,0,0,0,"1 plate (2 bhature, 1 katori chole, 302 g)",cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+pav bhaji,food_115,,347,13,mapped_documented_recipe,indian-recipe-1004,19,19,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kal dosa,food_116,set dosa; sponge dosa; கல் தோசை,0,0,mapped_documented_recipe,katori-dosa-home,1,0,0,0,1 plain dosa (54 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+paniyaram,food_117,kuzhi paniyaram; paddu; gundponglu; unniyappam savoury; குழி பணியாரம்,0,0,mapped_documented_recipe,indian-recipe-0287,8,8,5,19,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+salna,food_118,empty salna; parotta salna; சால்னா,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+matta rice,food_119,palakkadan matta rice; kerala red rice; മട്ട അരി,0,0,mapped_documented_recipe,indian-recipe-1163,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+erissery,food_120,mathanga erissery; എരിശ്ശേരി,0,0,mapped_documented_recipe,indian-recipe-0355,14,14,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pachadi,food_121,cucumber pachadi; beetroot pachadi; പച്ചടി; பச்சடி,0,0,mapped_documented_recipe,indian-recipe-0152,14,13,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kerala fish fry,food_122,meen varuval; meen fry; fish fry; மீൻ வறுവൽ; മീൻ വറുത്തത്,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chicken stew,food_123,kerala chicken stew; ishtu; ചിക്കൻ സ്റ്റൂ,0,0,mapped_documented_recipe,indian-recipe-0711,17,17,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pazham pori,food_124,ethakka appam; banana fritter; പഴം പൊരി,2,0,mapped_documented_recipe,indian-recipe-0692,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+banana chips,food_125,nendran chips; upperi; ഏത്തക്കായ ഉപ്പേരി,68,34,mapped_documented_recipe,indian-recipe-0268,5,5,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+unniyappam,food_126,karappam; ഉണ്ണിയപ്പം,0,0,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+paneer butter masala,food_127,,50,11,mapped_documented_recipe,katori-paneer-butter-masala-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+butter chicken,food_128,,50,12,mapped_documented_recipe,katori-butter-chicken-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+rajma chawal,food_129,rajma; kidney bean curry rice; राजमा चावल,0,0,mapped_documented_recipe,katori-rajma-chawal-home,1,0,0,0,"1 plate (1 katori rajma, 1 katori rice, 270 g)",cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+aloo paratha,food_130,,0,0,mapped_documented_recipe,katori-aloo-paratha-home,1,0,0,0,1 aloo paratha (119 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+jeera rice,food_131,,0,0,mapped_documented_recipe,katori-jeera-rice-home,1,0,0,0,1 katori (120 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+chicken tikka,food_132,,50,12,mapped_documented_recipe,katori-chicken-tikka-home,1,0,0,0,"1 plate (6 pieces, 141 g)",cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+jalebi,food_133,jangiri; imarti; ஜிலேபி; जलेबी,351,13,mapped_documented_recipe,katori-jalebi-home,1,0,0,0,1 medium piece (30 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+gulab jamun,food_134,jamun; குலாப் ஜாமுன்; गुलाब जामुन,64,12,mapped_documented_recipe,katori-gulab-jamun-home,1,0,0,0,1 medium piece (33 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+adhirasam,unmapped_visual_class,,49,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+akbar,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+aloo matar,unmapped_visual_class,,50,10,mapped_documented_recipe,indian-recipe-0810,19,19,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+aloo methi,unmapped_visual_class,,50,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+aloo shimla mirch,unmapped_visual_class,,50,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+aloo tikki,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0833,8,8,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+anarsa,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0972,7,7,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+apricot delight,unmapped_visual_class,,5,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+arisalu,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+ariselu,unmapped_visual_class,,46,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+awan bangwi,unmapped_visual_class,,9,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+badam ki jali,unmapped_visual_class,,9,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+badam pak,unmapped_visual_class,,7,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+badam tat flower,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+badusha,unmapped_visual_class,,5,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bal mithai,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+banana jamun,unmapped_visual_class,,7,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bandar laddu,unmapped_visual_class,,54,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+basundi,unmapped_visual_class,,50,10,mapped_documented_recipe,indian-recipe-1012,5,5,5,20,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+bellam gavvalu,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bendi snack,unmapped_visual_class,,5,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bengali gujiya,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bhakarwadi,unmapped_visual_class,,9,6,mapped_documented_recipe,indian-recipe-0871,20,20,5,22,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+bhatura,unmapped_visual_class,,50,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+bobbatlu poli,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+boondi,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0585,18,18,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+brigadeiro,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+butter naan,unmapped_visual_class,,327,10,mapped_documented_recipe,katori-butter-naan-home,1,0,0,0,1 butter naan (96 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+carrot gajar halwa,unmapped_visual_class,,11,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+cashew bullets,unmapped_visual_class,,4,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+cashew roseflower,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+cashew sitaphal,unmapped_visual_class,,16,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chai,unmapped_visual_class,,381,11,mapped_documented_recipe,katori-chai-home,1,0,0,0,1 cup (150 ml),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+chak hao kheer,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chak hao kheer nap naang,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+cham cham,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chana masala,unmapped_visual_class,,50,11,mapped_documented_recipe,katori-chana-masala-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+chhena kheeri,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chicken razala,unmapped_visual_class,,50,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chicken tikka masala,unmapped_visual_class,,34,11,mapped_documented_recipe,katori-chicken-tikka-masala-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+chikki,unmapped_visual_class,,50,13,mapped_documented_recipe,indian-recipe-1201,4,4,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+chilakalu,unmapped_visual_class,,11,8,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+chocolate cake,unmapped_visual_class,,72,11,mapped_documented_recipe,indian-recipe-0983,12,12,5,19,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+corn chips,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+daal baati churma,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+daal puri,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-1120,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+dharwad pedha,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0456,6,6,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+dhokla,unmapped_visual_class,,287,11,mapped_documented_recipe,indian-recipe-0853,20,20,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+doodhpak,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+double ka meetha,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+double ka metha,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+dry fruit laddu,unmapped_visual_class,,5,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+dum aloo,unmapped_visual_class,,50,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+dum ki roti,unmapped_visual_class,,9,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+fried rice,unmapped_visual_class,,354,10,mapped_documented_recipe,indian-recipe-0809,16,16,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+fruit salad,unmapped_visual_class,,77,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+gajar ka halwa,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+gavvalu,unmapped_visual_class,,48,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+ghevar,unmapped_visual_class,,60,12,mapped_documented_recipe,indian-recipe-0947,7,7,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+goan khaje,unmapped_visual_class,,7,5,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+gulab jamun thandai,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+halwa,unmapped_visual_class,,5,2,mapped_documented_recipe,katori-gajar-halwa-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+imarti,food_133,jangiri; imarti; ஜிலேபி; जलेबी,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+jackfruit chips,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+jantikalu,unmapped_visual_class,,12,8,mapped_documented_recipe,indian-recipe-0449,10,10,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+jelebi,unmapped_visual_class,,14,9,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+junnu milkpudding,unmapped_visual_class,,5,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaara sev,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaathi rolls,unmapped_visual_class,,285,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kachori,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0938,19,19,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kaddu ka kheer,unmapped_visual_class,,4,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kadhi pakoda,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kajjikaya,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kajjikayi gujiya,unmapped_visual_class,,5,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaju casata,unmapped_visual_class,,13,8,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaju kamal,unmapped_visual_class,,12,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaju katli,unmapped_visual_class,,6,4,mapped_documented_recipe,katori-kaju-katli-home,1,0,0,0,1 piece (10 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+kaju katori,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaju paan,unmapped_visual_class,,15,9,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaju pakoda,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kaju pista roll,unmapped_visual_class,,12,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kakinada khaja,unmapped_visual_class,,50,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kalakand,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0826,5,5,5,17,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kalakandh kalakani,unmapped_visual_class,,7,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kara boondhi,unmapped_visual_class,,12,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+karachi halwa,unmapped_visual_class,,4,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+karchi biscuits,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+karela bharta,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kofta,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0822,20,20,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kova,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kova apple,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+kulfi,unmapped_visual_class,,288,13,mapped_documented_recipe,indian-recipe-0872,5,5,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kunafa,unmapped_visual_class,,21,11,mapped_documented_recipe,indian-recipe-0870,9,9,5,17,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+kuzhi paniyaram,food_117,kuzhi paniyaram; paddu; gundponglu; unniyappam savoury; குழி பணியாரம்,50,12,mapped_documented_recipe,indian-recipe-0287,8,8,5,19,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+laddu,unmapped_visual_class,,11,7,mapped_documented_recipe,indian-recipe-0253,6,6,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+langcha,unmapped_visual_class,,7,5,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+lassi,unmapped_visual_class,,50,9,mapped_documented_recipe,katori-lassi-home,1,0,0,0,1 glass of mango lassi (250 ml),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+ledikeni,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+lemonade,unmapped_visual_class,,24,12,mapped_documented_recipe,indian-recipe-0841,7,7,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+litti chokha,unmapped_visual_class,,50,10,mapped_documented_recipe,indian-recipe-0968,17,17,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+lyangcha,unmapped_visual_class,,49,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+maach jhol,unmapped_visual_class,,50,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+madatakaja,unmapped_visual_class,,13,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+makhana,unmapped_visual_class,,8,5,mapped_documented_recipe,indian-recipe-1149,8,8,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+makki di roti sarson da saag,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+malapua,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+malpua malpuri,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+mamidi aam tandra,unmapped_visual_class,,5,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+marble cake,unmapped_visual_class,,54,13,mapped_documented_recipe,indian-recipe-1003,8,8,5,19,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+matar namkeen,unmapped_visual_class,,11,8,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+metha rice,unmapped_visual_class,,5,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+mishti doi,unmapped_visual_class,,12,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+misi roti,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+misti doi,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+modak,unmapped_visual_class,,62,11,mapped_documented_recipe,indian-recipe-1038,9,9,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+momos,unmapped_visual_class,,310,9,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+moong dal,unmapped_visual_class,,10,7,mapped_documented_recipe,katori-moong-dal-home,1,0,0,0,1 katori (150 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+mothichur laddu,unmapped_visual_class,,7,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+murukku,unmapped_visual_class,,7,4,mapped_documented_recipe,indian-recipe-0146,10,10,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+mutton biryani,unmapped_visual_class,,60,37,mapped_documented_recipe,katori-mutton-biryani-home,1,0,0,0,1 plate (300 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+mysore pak,unmapped_visual_class,,53,10,mapped_documented_recipe,indian-recipe-0534,4,4,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+navrattan korma,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-1194,18,18,5,21,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+onion pakodi,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+orange candy,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+osmania biscuit,unmapped_visual_class,,9,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+paani puri,unmapped_visual_class,,129,12,mapped_documented_recipe,katori-pani-puri-home,1,0,0,0,"1 plate (6 puris, 197 g)",cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+pakode,unmapped_visual_class,,276,10,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+pancake,unmapped_visual_class,,64,12,mapped_documented_recipe,indian-recipe-0860,15,15,5,19,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pappu chegodi,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+parwal mithai,unmapped_visual_class,,14,8,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+peanut chikki,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+peanut pakoda,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+petha,unmapped_visual_class,,4,1,mapped_documented_recipe,indian-recipe-0862,14,14,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pheni,unmapped_visual_class,,4,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+phirni,unmapped_visual_class,,50,13,mapped_documented_recipe,indian-recipe-0834,8,8,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+pista roll,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+pistachio roll,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+pithas,unmapped_visual_class,,4,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+pithe,unmapped_visual_class,,50,12,mapped_documented_recipe,indian-recipe-0987,12,12,5,24,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+poha mixture,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+poornalu,unmapped_visual_class,,50,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+pootharekulu,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+purnam burelu,unmapped_visual_class,,7,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+putharekulu,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+qubani ka meetha,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+rabri,unmapped_visual_class,,48,13,mapped_documented_recipe,indian-recipe-1012,5,5,5,20,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+ras malai,unmapped_visual_class,,59,13,mapped_documented_recipe,katori-rasmalai-home,1,0,0,0,1 piece with its milk (80 g),cooked_yield_g null; exact hidden oil/salt unknown,Kaggle shivamverma011999/indian-food-nutrition-63-dishes-usda-sourced
+rasagulla,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+rasgulla,unmapped_visual_class,,49,13,mapped_documented_recipe,indian-recipe-0923,8,8,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+regi vadiyalu,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+ribbon pakoda,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+rose laddu,unmapped_visual_class,,8,5,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+roses flower,unmapped_visual_class,,11,8,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+roshkodom,unmapped_visual_class,,7,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sakin gata,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sakkinalu,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+salted cashew,unmapped_visual_class,,11,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+salted channa,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sandesh,unmapped_visual_class,,50,11,mapped_documented_recipe,indian-recipe-0980,8,8,5,23,needs_serving_unit,cooked_yield_g null; exact hidden oil/salt unknown,HF Anupam007/indian-recipe-dataset
+sel roti,unmapped_visual_class,,4,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+semya,unmapped_visual_class,,12,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sesame laddu,unmapped_visual_class,,4,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sev,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sev murmura,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+shahtoot malai,unmapped_visual_class,,11,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+shankarpali,unmapped_visual_class,,50,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sheer korma,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sheera,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+shrikhand,unmapped_visual_class,,50,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+small chekodi,unmapped_visual_class,,8,5,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sohan halwa,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sohan papdi,unmapped_visual_class,,50,13,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+srawberry kova,unmapped_visual_class,,8,5,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sunnudalu,unmapped_visual_class,,5,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sunnunda,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+sutar feni,unmapped_visual_class,,50,12,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+tamarind spoon,unmapped_visual_class,,6,4,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+thaati tandra,unmapped_visual_class,,4,2,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+thekua,unmapped_visual_class,,6,3,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+tirumala laddu,unmapped_visual_class,,11,8,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+tirumala vada,unmapped_visual_class,,9,6,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+tirunelveli halwa,unmapped_visual_class,,3,1,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+tukdi,unmapped_visual_class,,10,7,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none
+unni appam,unmapped_visual_class,,50,11,unsupported_nutrition,,0,0,0,0,none,no_verified_recipe_or_usda_mapping,none

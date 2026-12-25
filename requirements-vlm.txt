@@ -1,0 +1,8 @@
+# Research-only open-weight VLM inference; pinned after local compatibility checks.
+# transformers 4.57.0 was yanked by PyPI for a setup issue but imported and loaded
+# native SmolVLM locally; evaluate a separately authorized upgrade before deployment.
+-r requirements-inference.txt
+transformers==4.57.0
+accelerate==1.10.1
+safetensors==0.5.3
+num2words==0.5.14

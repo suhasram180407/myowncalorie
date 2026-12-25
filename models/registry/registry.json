@@ -1,0 +1,38 @@
+{
+  "note": "Two small Commons research classifiers are registered as unpromoted candidates; no reliable production dish classifier is available. The unrelated Nutrition5k regression pilot is under pilots/ and must never be served as a classifier.",
+  "runs": [
+    {
+      "checkpoint_sha256": "26990a150ff84229f82849bb46912534fd414b268f81fc6186a5ca9f65f5b2d5",
+      "manifest": "runs/20261215T152923Z-3e441147/manifest.json",
+      "run_id": "20261215T152923Z-3e441147",
+      "status": "candidate",
+      "test_accuracy": 0.4,
+      "test_macro_f1": 0.1904761904761905
+    },
+    {
+      "checkpoint_sha256": "cd2e51eadcf62ac3cde832650d868724a102c272e4c53be457d38ad5f33d704e",
+      "manifest": "runs/20261215T153246Z-30719fbf/manifest.json",
+      "run_id": "20261215T153246Z-30719fbf",
+      "status": "candidate",
+      "test_accuracy": null,
+      "test_macro_f1": null
+    },
+    {
+      "checkpoint_sha256": "a6d9a1ea0d7e6177904e671a382e3dadee2ea863f6c5e301e13d28dc869ca907",
+      "manifest": "runs/20261215T161717Z-b31937cd/manifest.json",
+      "run_id": "20261215T161717Z-b31937cd",
+      "status": "candidate",
+      "test_accuracy": null,
+      "test_macro_f1": null
+    },
+    {
+      "checkpoint_sha256": "dd1efbe71b04264a526e090cc624216f8a7de626f654f42300020506abfab8f9",
+      "manifest": "runs/20261216T091408Z-5deada61/manifest.json",
+      "run_id": "20261216T091408Z-5deada61",
+      "status": "candidate",
+      "test_accuracy": null,
+      "test_macro_f1": null
+    }
+  ],
+  "schema_version": 1
+}

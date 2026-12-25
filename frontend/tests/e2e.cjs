@@ -1,0 +1,75 @@
+// Real Chrome interaction against running Vite+FastAPI. No mocked API or AI inference.
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+
+(async () => {
+  const browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', args: ['--no-first-run'] });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1365, height: 900 }, colorScheme: 'dark' });
+    const unexpected = [];
+    page.on('pageerror', error => unexpected.push(error.message));
+    const baseUrl = process.env.MYOWNCAL_E2E_URL || 'http://127.0.0.1:5173/';
+    if (!/^http:\/\/127\.0\.0\.1:\d+\/$/.test(baseUrl)) throw new Error('E2E URL must be loopback');
+    await page.goto(baseUrl, { waitUntil: 'networkidle' });
+    assert.match(await page.title(), /MyOwnCal/);
+    const appearance = page.getByRole('combobox', { name: 'Appearance' });
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+    await appearance.selectOption('light');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+    await page.reload({ waitUntil: 'networkidle' });
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+    await appearance.selectOption('dark');
+    await page.reload({ waitUntil: 'networkidle' });
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+    await appearance.selectOption('system');
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.waitForFunction(() => document.documentElement.dataset.theme === 'light');
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
+    await page.getByRole('button', { name: 'Create an account' }).click();
+    await page.getByLabel('Email address').fill(`browser-${Date.now()}@example.test`);
+    await page.getByLabel('Password').fill('local-browser-password-123');
+    await page.getByRole('button', { name: 'Create account' }).click();
+    await page.getByText('Good to see you.').waitFor();
+    await page.locator('.summary-number').getByText('Not available').waitFor();
+    await page.locator('.intro-action[href="/log"]').click();
+    await page.getByRole('tab', { name: 'Search foods' }).click();
+    await page.getByLabel('Search for a food').fill('Plain white rice');
+    await page.locator('.food-result').first().waitFor();
+    await page.locator('.food-result').first().click();
+    await page.getByText('Estimated energy').waitFor();
+    await page.getByText('205', { exact: false }).first().waitFor();
+    await page.getByLabel('Meal source').selectOption('restaurant');
+    await page.getByRole('button', { name: 'Add another food' }).click();
+    await page.getByLabel('Search for a food').fill('Boiled egg');
+    await page.locator('.food-result').first().waitFor();
+    await page.locator('.food-result').first().click();
+    await page.locator('.review-controls input[type="number"]').nth(1).fill('2');
+    await page.getByText('360', { exact: false }).first().waitFor();
+    await page.getByText('Micronutrient details').click();
+    await page.getByText('Calcium: 65.8 mg').waitFor();
+    await page.getByRole('button', { name: 'Save this meal' }).click();
+    await page.getByText('Meal saved successfully.').waitFor();
+    await page.locator('.history-entry').first().waitFor();
+    assert.equal(await page.locator('.history-entry').count(), 1);
+    await page.getByRole('link', { name: 'Insights' }).first().click();
+    await page.getByRole('heading', { name: 'Your insights' }).waitFor();
+    await page.getByRole('button', { name: 'Weekly' }).click();
+    await page.locator('.chart-label').first().waitFor();
+    assert.match(await page.locator('.chart-label').first().innerText(), /^W\d{2}$/);
+    await page.getByRole('button', { name: 'Monthly' }).click();
+    await page.locator('.chart-label').first().waitFor();
+    assert.match(await page.locator('.chart-label').first().innerText(), /^[A-Za-z]{3}$/);
+    await page.locator('a[href="/"]').first().click();
+    await page.getByText('Good to see you.').waitFor();
+    await page.screenshot({ path: 'tests/browser_smoke.png', fullPage: true });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.locator('.mobile-nav').waitFor({ state: 'visible' });
+    assert.equal(await page.locator('.mobile-nav').isVisible(), true);
+    await page.screenshot({ path: 'tests/browser_mobile.png', fullPage: true });
+    console.log(JSON.stringify({ passed: true, current_url: page.url(), history_count: 1, mobile_nav_visible: true, page_errors: unexpected }));
+    assert.equal(unexpected.length, 0);
+  } finally {
+    await browser.close();
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

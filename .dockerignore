@@ -1,0 +1,23 @@
+# Never send local environments, food photos, trained models, user data or secrets to Docker.
+.venv/
+.git/
+.claude/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.log
+logs/
+datasets/
+models/
+experiments/
+reports/
+notebooks/
+tests/
+frontend/node_modules/
+frontend/dist/
+frontend/tests/browser_*.png
+__pycache__/
+.pytest_cache/
+*.pyc

@@ -1,0 +1,2549 @@
+{
+  "created_utc": "2026-12-17T13:35:08.783331+00:00",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "device": "cuda",
+  "dataset_size": 24,
+  "caveat": "Commons category/title-based evaluation; not independent weighed human ground truth.",
+  "summary": {
+    "direct_short_json": {
+      "total_images": 24,
+      "food_images": 23,
+      "non_food_images": 1,
+      "schema_valid_count": 5,
+      "schema_valid_rate": 0.2083,
+      "food_category_match_count": 3,
+      "food_category_recall": 0.1304,
+      "missed_food_count": 18,
+      "missed_food_rate": 0.7826,
+      "non_food_rejection_count": 0,
+      "non_food_rejection_rate": 0.0,
+      "latency_mean_s": 7.821,
+      "latency_median_s": 7.796,
+      "peak_vram_max_mib": 4155.19
+    },
+    "two_pass_caption_json": {
+      "total_images": 24,
+      "food_images": 23,
+      "non_food_images": 1,
+      "schema_valid_count": 24,
+      "schema_valid_rate": 1.0,
+      "food_category_match_count": 12,
+      "food_category_recall": 0.5217,
+      "missed_food_count": 0,
+      "missed_food_rate": 0.0,
+      "non_food_rejection_count": 1,
+      "non_food_rejection_rate": 1.0,
+      "latency_mean_s": 3.014,
+      "latency_median_s": 2.744,
+      "peak_vram_max_mib": 4147.79
+    },
+    "regional_south_indian_json": {
+      "total_images": 24,
+      "food_images": 23,
+      "non_food_images": 1,
+      "schema_valid_count": 12,
+      "schema_valid_rate": 0.5,
+      "food_category_match_count": 8,
+      "food_category_recall": 0.3478,
+      "missed_food_count": 12,
+      "missed_food_rate": 0.5217,
+      "non_food_rejection_count": 1,
+      "non_food_rejection_rate": 1.0,
+      "latency_mean_s": 8.071,
+      "latency_median_s": 6.893,
+      "peak_vram_max_mib": 4203.61
+    }
+  },
+  "results": {
+    "direct_short_json": [
+      {
+        "id": "commons-192022825",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/192022825/original.jpg",
+        "kind": "food",
+        "target_category": "thali",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chapati\",\n      \"visible_ingredients\": [\n        \"bread\",\n        \"flour\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"curry\",\n      \"visible_ingredients\": [\n        \"curry\",\n        \"chicken\",\n        \"spices\"\n     ",
+        "structured_output": null,
+        "latency_seconds": 9.536,
+        "peak_vram_mib": 4151.34,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-203675960",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/203675960/original.jpg",
+        "kind": "food",
+        "target_category": "thali",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"curry\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"chili\",\n        \"garlic\",\n        \"onion\",\n        \"tomato\",\n        \"cumin\",\n        \"coriander\",\n        \"ginger\",\n        \"pepper\",\n        \"cinnamon\",\n        \"cardamom\",\n        \"cloves\",\n        \"nutmeg\",\n        \"bay leaf\",\n        \"turmeric\",\n        \"black pepper\",\n        \"salt\",\n        \"water\",\n        \"oil\",\n        \"chili powder\",\n        \"cur",
+        "structured_output": null,
+        "latency_seconds": 8.431,
+        "peak_vram_mib": 4151.04,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-140925466",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140925466/original.jpg",
+        "kind": "food",
+        "target_category": "biryani",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"Biryani\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"curry\",\n        \"sauce\",\n        \"coconut\",\n        \"chili\",\n        \"onion\",\n        \"garlic\",\n        \"cumin\",\n        \"turmeric\",\n        \"ginger\",\n        \"cinnamon\",\n        \"cardamom\",\n        \"cloves\",\n        \"nutmeg\",\n        \"black pepper\",\n        \"salt\",\n        \"chopped onions\",\n        \"chopped garlic\",\n        \"chopped ginger\",\n        \"chopped",
+        "structured_output": null,
+        "latency_seconds": 7.927,
+        "peak_vram_mib": 4154.74,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-127180911",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/127180911/original.jpg",
+        "kind": "food",
+        "target_category": "fruit_salad",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"watermelon\",\n      \"visible_ingredients\": [\n        \"watermelon\"\n      ],\n      \"pieces_visible\": [\n        \"cubed\"\n      ],\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"banana\",\n      \"visible_ingredients\": [\n        \"banana\"\n      ],\n      \"pieces_visible\": [\n        \"sliced\"\n      ],\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"apple\",\n      \"visible_ingredients\": [\n        \"apple\"\n      ],\n      \"pieces_visible",
+        "structured_output": null,
+        "latency_seconds": 9.62,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-140905425",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140905425/original.jpg",
+        "kind": "food",
+        "target_category": "pizza",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"pizza\",\n      \"visible_ingredients\": [\n        \"cheese\",\n        \"mushrooms\",\n        \"onions\",\n        \"peppers\",\n        \"sauce\",\n        \"bread\"\n      ],\n      \"pieces_visible\": 8,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "pizza",
+              "category": null,
+              "visible_ingredients": [
+                "cheese",
+                "mushrooms",
+                "onions",
+                "peppers",
+                "sauce",
+                "bread"
+              ],
+              "pieces_visible": 8,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 5.626,
+        "peak_vram_mib": 4147.73,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "pizza"
+          ]
+        }
+      },
+      {
+        "id": "commons-40715206",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/40715206/original.jpg",
+        "kind": "food",
+        "target_category": "sandwich",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"sandwich\",\n      \"visible_ingredients\": [\n        \"bread\",\n        \"tomato\",\n        \"ketchup\"\n      ],\n      \"pieces_visible\": 3,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "sandwich",
+              "category": null,
+              "visible_ingredients": [
+                "bread",
+                "tomato",
+                "ketchup"
+              ],
+              "pieces_visible": 3,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.553,
+        "peak_vram_mib": 4147.73,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "sandwich"
+          ]
+        }
+      },
+      {
+        "id": "commons-159656798",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/159656798/original.jpg",
+        "kind": "non_food",
+        "target_category": "empty_plate",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"plate\",\n      \"visible_ingredients\": [\n        \"ceramic\",\n        \"flowers\",\n        \"pink\",\n        \"green\",\n        \"red\",\n        \"white\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 5.292,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40915156",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40915156/original.jpg",
+        "kind": "food",
+        "target_category": "carrot_poriyal",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"vegetable salad\",\n      \"visible_ingredients\": [\n        \"carrots\",\n        \"green beans\",\n        \"onions\",\n        \"garlic\",\n        \"chili\",\n        \"sesame seeds\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "vegetable salad",
+              "category": null,
+              "visible_ingredients": [
+                "carrots",
+                "green beans",
+                "onions",
+                "garlic",
+                "chili",
+                "sesame seeds"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 6.308,
+        "peak_vram_mib": 4151.18,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "vegetable salad"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40962850",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40962850/original.jpg",
+        "kind": "food",
+        "target_category": "carrot_poriyal",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"vegetable stir-fry\",\n      \"visible_ingredients\": [\n        \"carrots\",\n        \"onions\",\n        \"green peppers\",\n        \"green beans\",\n        \"rice\"\n      ],\n      \"pieces_visible\": [\n        \"carrot\",\n        \"onion\",\n        \"green pepper\",\n        \"green bean\",\n        \"rice\"\n      ],\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 7.183,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-103573155",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/103573155/original.jpg",
+        "kind": "food",
+        "target_category": "sambar",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"idli\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"water\",\n        \"oil\",\n        \"curry leaves\"\n      ],\n      \"pieces_visible\": 3,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chili\",\n        \"garlic\",\n        \"green chilies\",\n        \"tamarind\",\n        \"curry leaves\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n",
+        "structured_output": null,
+        "latency_seconds": 8.221,
+        "peak_vram_mib": 4151.18,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40917664",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40917664/original.jpg",
+        "kind": "food",
+        "target_category": "sambar",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"vegetable stew\",\n      \"visible_ingredients\": [\n        \"tomato\",\n        \"pepper\",\n        \"zucchini\",\n        \"eggplant\",\n        \"carrot\",\n        \"onion\",\n        \"cucumber\",\n        \"green beans\",\n        \"pepper\",\n        \"garlic\",\n        \"onion\",\n        \"pepper\",\n        \"onion\",\n        \"pepper\",\n        \"onion\",\n        \"pepper\",\n        \"onion\",\n        \"pepper\",\n        \"onion\",\n        \"pepper\",\n       ",
+        "structured_output": null,
+        "latency_seconds": 8.137,
+        "peak_vram_mib": 4151.18,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-62051279",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/62051279/original.jpg",
+        "kind": "food",
+        "target_category": "rasam",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"curry\",\n      \"visible_ingredients\": [\n        \"tomato\",\n        \"cucumber\",\n        \"green chilies\",\n        \"onion\",\n        \"cumin\",\n        \"coriander\",\n        \"ginger\",\n        \"chili\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n        \"cabbage\",\n",
+        "structured_output": null,
+        "latency_seconds": 7.91,
+        "peak_vram_mib": 4150.75,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40974526",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40974526/original.jpg",
+        "kind": "food",
+        "target_category": "rasam",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"black-eyed peas soup\",\n      \"visible_ingredients\": [\n        \"black-eyed peas\",\n        \"chili\",\n        \"ginger\",\n        \"cumin\",\n        \"coriander\",\n        \"turmeric\",\n        \"ginger\",\n        \"lemon juice\",\n        \"vegetable oil\",\n        \"water\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 6.925,
+        "peak_vram_mib": 4153.83,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-164140275",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/164140275/original.jpg",
+        "kind": "food",
+        "target_category": "chapati",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"fried egg\",\n      \"visible_ingredients\": [\n        \"egg\",\n        \"fried\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"vegetables\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"vegetable\",\n      \"visible_ingredients\": [\n        \"green beans\",\n        \"carrots\"\n      ],\n",
+        "structured_output": null,
+        "latency_seconds": 7.892,
+        "peak_vram_mib": 4151.04,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-87474990",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/87474990/original.jpg",
+        "kind": "food",
+        "target_category": "chapati",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"curried eggplant and potatoes\",\n      \"visible_ingredients\": [\n        \"eggplant\",\n        \"potatoes\",\n        \"chicken\",\n        \"spices\"\n      ],\n      \"pieces_visible\": 1\n    },\n    {\n      \"name\": \"roti\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"water\",\n        \"oil\"\n      ],\n      \"pieces_visible\": 4\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 8.208,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-39783609",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/39783609/original.jpg",
+        "kind": "food",
+        "target_category": "medu_vada",
+        "source": "vlm_south_indian_eval_dir",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"fritter\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\",\n        \"sugar\"\n      ],\n      \"pieces_visible\": 3,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 15.462,
+        "peak_vram_mib": 4147.73,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40988782",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40988782/original.jpg",
+        "kind": "food",
+        "target_category": "medu_vada",
+        "source": "vlm_south_indian_eval_dir",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"idli\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"oil\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"dosa\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chutney\"\n      ],\n      \"",
+        "structured_output": null,
+        "latency_seconds": 17.209,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-62206858",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/62206858/original.jpg",
+        "kind": "food",
+        "target_category": "masala_dosa",
+        "source": "vlm_south_indian_eval_dir",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"pan-fried flatbread\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\",\n        \"sugar\",\n        \"turmeric\",\n        \"chili flakes\"\n      ],\n      \"pieces_visible\": 10,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 6.113,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-41432080",
+        "image_path": "datasets/raw/commons_food_research/idli/41432080/da2d75cd0591d69d.jpg",
+        "kind": "food",
+        "target_category": "idli",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"ice cream\",\n      \"visible_ingredients\": [\n        \"ice cream\",\n        \"spoon\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "ice cream",
+              "category": null,
+              "visible_ingredients": [
+                "ice cream",
+                "spoon"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.365,
+        "peak_vram_mib": 4155.19,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "ice cream"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-57326526",
+        "image_path": "datasets/raw/commons_food_research/idli/57326526/6cb1510f5700da92.jpg",
+        "kind": "food",
+        "target_category": "idli",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"idli\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"flour\",\n        \"water\"\n      ],\n      \"pieces_visible\": 2,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chutney\",\n        \"oil\",\n        \"garlic\",\n        \"chili\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"dosa\",\n     ",
+        "structured_output": null,
+        "latency_seconds": 7.737,
+        "peak_vram_mib": 4151.18,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-1405535",
+        "image_path": "datasets/raw/commons_food_research/dosa/1405535/97f74c2a6bb81524.jpg",
+        "kind": "food",
+        "target_category": "dosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"dosa\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\",\n        \"turmeric\",\n        \"chili\",\n        \"sugar\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chili\",\n        \"garlic\",\n        \"ginger\",\n        \"tamarind\",\n        \"cumin\",\n        \"mustard seeds\"\n      ],\n      \"pieces_visible\": ",
+        "structured_output": null,
+        "latency_seconds": 7.791,
+        "peak_vram_mib": 4151.18,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-64130235",
+        "image_path": "datasets/raw/commons_food_research/dosa/64130235/a0aa585b4257c33b.jpg",
+        "kind": "food",
+        "target_category": "dosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"dosa\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\",\n        \"turmeric\",\n        \"chilli\",\n        \"sugar\",\n        \"salt\",\n        \"water\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chilli\",\n        \"garlic\",\n        \"ginger\",\n        \"cumin\",\n        \"coriander\",\n        \"mustard\",\n       ",
+        "structured_output": null,
+        "latency_seconds": 7.8,
+        "peak_vram_mib": 4153.83,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-29708807",
+        "image_path": "datasets/raw/commons_food_research/samosa/29708807/dfd0f5c1d99f7a96.jpg",
+        "kind": "food",
+        "target_category": "samosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"potato and green bean dumpling\",\n      \"visible_ingredients\": [\n        \"potato\",\n        \"green beans\",\n        \"flour\",\n        \"oil\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 5.047,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-154516993",
+        "image_path": "datasets/raw/commons_food_research/samosa/154516993/79389e9cb329332f.jpg",
+        "kind": "food",
+        "target_category": "samosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"samosa\",\n      \"visible_ingredients\": [\n        \"crispy pastry\",\n        \"sauce\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "samosa",
+              "category": null,
+              "visible_ingredients": [
+                "crispy pastry",
+                "sauce"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.411,
+        "peak_vram_mib": 4149.13,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "samosa"
+          ]
+        }
+      }
+    ],
+    "two_pass_caption_json": [
+      {
+        "id": "commons-192022825",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/192022825/original.jpg",
+        "kind": "food",
+        "target_category": "thali",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "The visible food dishes are rice, a type of flatbread, and five small bowls of different sauces.",
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"flatbread\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "flatbread",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.281,
+        "peak_vram_mib": 4141.11,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "rice",
+            "flatbread",
+            "sauce",
+            "sauce",
+            "sauce",
+            "sauce"
+          ]
+        }
+      },
+      {
+        "id": "commons-203675960",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/203675960/original.jpg",
+        "kind": "food",
+        "target_category": "thali",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "A plate of rice with several types of curry and pickled vegetables.",
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"curry\"},{\"name\":\"pickled vegetables\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "pickled vegetables",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.628,
+        "peak_vram_mib": 4144.08,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "rice",
+            "curry",
+            "pickled vegetables"
+          ]
+        }
+      },
+      {
+        "id": "commons-140925466",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140925466/original.jpg",
+        "kind": "food",
+        "target_category": "biryani",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "A plate of biryani with a side of coleslaw and a small portion of sauce.",
+        "raw_text": "{\"foods\":[{\"name\":\"biryani\"},{\"name\":\"coleslaw\"},{\"name\":\"sauce\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "biryani",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "coleslaw",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 3.022,
+        "peak_vram_mib": 4146.13,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "biryani",
+            "coleslaw",
+            "sauce"
+          ]
+        }
+      },
+      {
+        "id": "commons-127180911",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/127180911/original.jpg",
+        "kind": "food",
+        "target_category": "fruit_salad",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "A plate with chopped watermelon, bananas, and apples.",
+        "raw_text": "{\"foods\":[{\"name\":\"chopped watermelon\"},{\"name\":\"bananas\"},{\"name\":\"apples\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "chopped watermelon",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "bananas",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "apples",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.729,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "chopped watermelon",
+            "bananas",
+            "apples"
+          ]
+        }
+      },
+      {
+        "id": "commons-140905425",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140905425/original.jpg",
+        "kind": "food",
+        "target_category": "pizza",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "A pizza on a black plate.",
+        "raw_text": "{\"foods\":[{\"name\":\"pizza\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "pizza",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 1.51,
+        "peak_vram_mib": 4141.37,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "pizza"
+          ]
+        }
+      },
+      {
+        "id": "commons-40715206",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/40715206/original.jpg",
+        "kind": "food",
+        "target_category": "sandwich",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "Three sandwiches and a ketchup packet on a white plate.",
+        "raw_text": "{\"foods\":[{\"name\":\"three sandwiches and a ketchup packet\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "three sandwiches and a ketchup packet",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.189,
+        "peak_vram_mib": 4141.37,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "three sandwiches and a ketchup packet"
+          ]
+        }
+      },
+      {
+        "id": "commons-159656798",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/159656798/original.jpg",
+        "kind": "non_food",
+        "target_category": "empty_plate",
+        "source": "vlm_benchmark_manifest",
+        "caption_raw": "empty plate",
+        "raw_text": "{\"foods\":[],\"unknown_food\":true}",
+        "structured_output": {
+          "foods": [],
+          "unknown_food": true,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 0.987,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": true,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40915156",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40915156/original.jpg",
+        "kind": "food",
+        "target_category": "carrot_poriyal",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A square container of mixed vegetables, including carrots, green beans, and other ingredients, is served in a teal-colored container.",
+        "raw_text": "{\"foods\":[{\"name\":\"mixed vegetables\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "mixed vegetables",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 3.092,
+        "peak_vram_mib": 4144.28,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "mixed vegetables"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40962850",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40962850/original.jpg",
+        "kind": "food",
+        "target_category": "carrot_poriyal",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A bowl of mixed vegetables and rice.",
+        "raw_text": "{\"foods\":[{\"name\":\"mixed vegetables and rice\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "mixed vegetables and rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 1.772,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "mixed vegetables and rice"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-103573155",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/103573155/original.jpg",
+        "kind": "food",
+        "target_category": "sambar",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "The visible food dishes are three white dosas, a bowl of red curry, and a bowl of green chutney.",
+        "raw_text": "{\"foods\":[{\"name\":\"white dosa\"},{\"name\":\"red curry\"},{\"name\":\"green chutney\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "white dosa",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "red curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "green chutney",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 3.471,
+        "peak_vram_mib": 4144.28,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "white dosa",
+            "red curry",
+            "green chutney"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40917664",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40917664/original.jpg",
+        "kind": "food",
+        "target_category": "sambar",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A bowl of colorful vegetable curry with various vegetables like tomatoes, peppers, and zucchini.",
+        "raw_text": "{\"foods\":[{\"name\":\"colorful vegetable curry\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "colorful vegetable curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.36,
+        "peak_vram_mib": 4144.28,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "colorful vegetable curry"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-62051279",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/62051279/original.jpg",
+        "kind": "food",
+        "target_category": "rasam",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A plate with rice, curry, chutney, and a crispy fried item.",
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"curry\"},{\"name\":\"chutney\"},{\"name\":\"crispy fried item\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "crispy fried item",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.337,
+        "peak_vram_mib": 4143.67,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "rice",
+            "curry",
+            "chutney",
+            "crispy fried item"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40974526",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40974526/original.jpg",
+        "kind": "food",
+        "target_category": "rasam",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A bowl of black-eyed peas soup with spices and herbs.",
+        "raw_text": "{\"foods\":[{\"name\":\"black-eyed peas soup with spices and herbs\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "black-eyed peas soup with spices and herbs",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 3.239,
+        "peak_vram_mib": 4144.62,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "black-eyed peas soup with spices and herbs"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-164140275",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/164140275/original.jpg",
+        "kind": "food",
+        "target_category": "chapati",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A plate with rice, green beans, scrambled eggs, and a folded flatbread.",
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"green beans\"},{\"name\":\"scrambled eggs\"},{\"name\":\"folded flatbread\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "green beans",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "scrambled eggs",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "folded flatbread",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.182,
+        "peak_vram_mib": 4144.08,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "rice",
+            "green beans",
+            "scrambled eggs",
+            "folded flatbread"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-87474990",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/87474990/original.jpg",
+        "kind": "food",
+        "target_category": "chapati",
+        "source": "vlm_south_indian_eval_manifest",
+        "caption_raw": "A bowl of curry with flatbread on a plate.",
+        "raw_text": "{\"foods\":[{\"name\":\"curry with flatbread\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "curry with flatbread",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.488,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "curry with flatbread"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-39783609",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/39783609/original.jpg",
+        "kind": "food",
+        "target_category": "medu_vada",
+        "source": "vlm_south_indian_eval_dir",
+        "caption_raw": "Three fried doughnuts on a metal plate.",
+        "raw_text": "{\"foods\":[{\"name\":\"three fried doughnuts\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "three fried doughnuts",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 6.944,
+        "peak_vram_mib": 4141.37,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "three fried doughnuts"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40988782",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40988782/original.jpg",
+        "kind": "food",
+        "target_category": "medu_vada",
+        "source": "vlm_south_indian_eval_dir",
+        "caption_raw": "A plate with rice, a dosa, and two small bowls of chutney.",
+        "raw_text": "{\"foods\":[{\"name\":\"rice\"},{\"name\":\"dosa\"},{\"name\":\"chutney\"},{\"name\":\"chutney\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "dosa",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 3.583,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "rice",
+            "dosa",
+            "chutney",
+            "chutney"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-62206858",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/62206858/original.jpg",
+        "kind": "food",
+        "target_category": "masala_dosa",
+        "source": "vlm_south_indian_eval_dir",
+        "caption_raw": "The visible food dishes are a long line of fried flatbreads on a griddle.",
+        "raw_text": "{\"foods\":[{\"name\":\"fried flatbreads\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "fried flatbreads",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.349,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "fried flatbreads"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-41432080",
+        "image_path": "datasets/raw/commons_food_research/idli/41432080/da2d75cd0591d69d.jpg",
+        "kind": "food",
+        "target_category": "idli",
+        "source": "commons_food_research_sample",
+        "caption_raw": "A wooden plate with a scoop of white food, likely ice cream, on it.",
+        "raw_text": "{\"foods\":[{\"name\":\"ice cream\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "ice cream",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.156,
+        "peak_vram_mib": 4147.79,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "ice cream"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-57326526",
+        "image_path": "datasets/raw/commons_food_research/idli/57326526/6cb1510f5700da92.jpg",
+        "kind": "food",
+        "target_category": "idli",
+        "source": "commons_food_research_sample",
+        "caption_raw": "Two idlis and two bowls of food.",
+        "raw_text": "{\"foods\":[{\"name\":\"idlis\"},{\"name\":\"bowls of food\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "idlis",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "bowls of food",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.142,
+        "peak_vram_mib": 4144.28,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "idlis",
+            "bowls of food"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-1405535",
+        "image_path": "datasets/raw/commons_food_research/dosa/1405535/97f74c2a6bb81524.jpg",
+        "kind": "food",
+        "target_category": "dosa",
+        "source": "commons_food_research_sample",
+        "caption_raw": "A plate with a dosa and two small bowls of chutney.",
+        "raw_text": "{\"foods\":[{\"name\":\"dosas\"},{\"name\":\"chutney\"},{\"name\":\"chutney\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "dosas",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.759,
+        "peak_vram_mib": 4144.28,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "dosas",
+            "chutney",
+            "chutney"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-64130235",
+        "image_path": "datasets/raw/commons_food_research/dosa/64130235/a0aa585b4257c33b.jpg",
+        "kind": "food",
+        "target_category": "dosa",
+        "source": "commons_food_research_sample",
+        "caption_raw": "A large dosa with five small bowls of sauce and a side of rice and curry on a banana leaf.",
+        "raw_text": "{\"foods\":[{\"name\":\"large dosa\"},{\"name\":\"rice\"},{\"name\":\"curry\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"},{\"name\":\"sauce\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "large dosa",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "curry",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.564,
+        "peak_vram_mib": 4144.62,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "large dosa",
+            "rice",
+            "curry",
+            "sauce",
+            "sauce",
+            "sauce",
+            "sauce",
+            "sauce"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-29708807",
+        "image_path": "datasets/raw/commons_food_research/samosa/29708807/dfd0f5c1d99f7a96.jpg",
+        "kind": "food",
+        "target_category": "samosa",
+        "source": "commons_food_research_sample",
+        "caption_raw": "A slice of a savory, golden-brown stuffed pastry with green peas and a yellow filling.",
+        "raw_text": "{\"foods\":[{\"name\":\"slice of a savory, golden-brown stuffed pastry with green peas and a yellow filling\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "slice of a savory, golden-brown stuffed pastry with green peas and a yellow filling",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 3.162,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "slice of a savory, golden-brown stuffed pastry with green peas and a yellow filling"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-154516993",
+        "image_path": "datasets/raw/commons_food_research/samosa/154516993/79389e9cb329332f.jpg",
+        "kind": "food",
+        "target_category": "samosa",
+        "source": "commons_food_research_sample",
+        "caption_raw": "A samosa with a small bowl of red sauce on a metal plate.",
+        "raw_text": "{\"foods\":[{\"name\":\"samosa\"},{\"name\":\"red sauce\"}],\"unknown_food\":false}",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "samosa",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "red sauce",
+              "category": null,
+              "visible_ingredients": [],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 2.388,
+        "peak_vram_mib": 4141.83,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "samosa",
+            "red sauce"
+          ]
+        }
+      }
+    ],
+    "regional_south_indian_json": [
+      {
+        "id": "commons-192022825",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/192022825/original.jpg",
+        "kind": "food",
+        "target_category": "thali",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"white rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chapati\",\n      \"visible_ingredients\": [\n        \"chapati\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"curry\",\n      \"visible_ingredients\": [\n        \"curry\"\n      ],\n      \"pieces_visible\": 4,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"milk\",\n      \"visible_ingredients\": [\n        \"milk\"\n      ],\n      \"",
+        "structured_output": null,
+        "latency_seconds": 10.056,
+        "peak_vram_mib": 4194.55,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-203675960",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/203675960/original.jpg",
+        "kind": "food",
+        "target_category": "thali",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"white rice\"\n      ],\n      \"pieces_visible\": null,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"curry\",\n      \"visible_ingredients\": [\n        \"chicken\",\n        \"vegetables\",\n        \"spices\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"red pickled vegetables\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"curry\",\n      \"visible_",
+        "structured_output": null,
+        "latency_seconds": 10.217,
+        "peak_vram_mib": 4196.71,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-140925466",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140925466/original.jpg",
+        "kind": "food",
+        "target_category": "biryani",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"Biryani\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"curry\",\n        \"sauce\",\n        \"chopped onions\",\n        \"chopped cabbage\"\n      ],\n      \"pieces_visible\": null,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "Biryani",
+              "category": null,
+              "visible_ingredients": [
+                "rice",
+                "curry",
+                "sauce",
+                "chopped onions",
+                "chopped cabbage"
+              ],
+              "pieces_visible": null,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 5.229,
+        "peak_vram_mib": 4199.67,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "biryani"
+          ]
+        }
+      },
+      {
+        "id": "commons-127180911",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/127180911/original.jpg",
+        "kind": "food",
+        "target_category": "fruit_salad",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"fruit salad\",\n      \"visible_ingredients\": [\n        \"watermelon\",\n        \"banana\",\n        \"apple\"\n      ],\n      \"pieces_visible\": 10\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "fruit salad",
+              "category": null,
+              "visible_ingredients": [
+                "watermelon",
+                "banana",
+                "apple"
+              ],
+              "pieces_visible": 10,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.101,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "fruit salad"
+          ]
+        }
+      },
+      {
+        "id": "commons-140905425",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/140905425/original.jpg",
+        "kind": "food",
+        "target_category": "pizza",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"pizza\",\n      \"visible_ingredients\": [\n        \"cheese\",\n        \"mushrooms\",\n        \"onions\",\n        \"peppers\",\n        \"tomatoes\",\n        \"bacon\",\n        \"olives\",\n        \"sauce\"\n      ],\n      \"pieces_visible\": 8,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "pizza",
+              "category": null,
+              "visible_ingredients": [
+                "cheese",
+                "mushrooms",
+                "onions",
+                "peppers",
+                "tomatoes",
+                "bacon",
+                "olives",
+                "sauce"
+              ],
+              "pieces_visible": 8,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 6.079,
+        "peak_vram_mib": 4192.61,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "pizza"
+          ]
+        }
+      },
+      {
+        "id": "commons-40715206",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/40715206/original.jpg",
+        "kind": "food",
+        "target_category": "sandwich",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"sandwich\",\n      \"visible_ingredients\": [\n        \"bread\",\n        \"tomato\",\n        \"ketchup\"\n      ],\n      \"pieces_visible\": 3,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "sandwich",
+              "category": null,
+              "visible_ingredients": [
+                "bread",
+                "tomato",
+                "ketchup"
+              ],
+              "pieces_visible": 3,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 5.382,
+        "peak_vram_mib": 4192.61,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "sandwich"
+          ]
+        }
+      },
+      {
+        "id": "commons-159656798",
+        "image_path": "datasets/raw/vlm_benchmark_commons_20261216/159656798/original.jpg",
+        "kind": "non_food",
+        "target_category": "empty_plate",
+        "source": "vlm_benchmark_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [],\n  \"unknown_food\": true\n}\n```",
+        "structured_output": {
+          "foods": [],
+          "unknown_food": true,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 1.384,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": true,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40915156",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40915156/original.jpg",
+        "kind": "food",
+        "target_category": "carrot_poriyal",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"carrot and green bean salad\",\n      \"visible_ingredients\": [\n        \"carrots\",\n        \"green beans\",\n        \"onions\",\n        \"garlic\",\n        \"chili\",\n        \"sesame seeds\",\n        \"cumin seeds\"\n      ],\n      \"pieces_visible\": 10,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "carrot and green bean salad",
+              "category": null,
+              "visible_ingredients": [
+                "carrots",
+                "green beans",
+                "onions",
+                "garlic",
+                "chili",
+                "sesame seeds",
+                "cumin seeds"
+              ],
+              "pieces_visible": 10,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 6.234,
+        "peak_vram_mib": 4197.97,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "carrot and green bean salad"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40962850",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40962850/original.jpg",
+        "kind": "food",
+        "target_category": "carrot_poriyal",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"carrot and onion stir-fry\",\n      \"visible_ingredients\": [\n        \"carrots\",\n        \"onions\",\n        \"green chilies\",\n        \"green beans\",\n        \"rice\"\n      ],\n      \"pieces_visible\": [\n        \"carrot\",\n        \"onion\",\n        \"green chili\",\n        \"green bean\"\n      ],\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 6.966,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-103573155",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/103573155/original.jpg",
+        "kind": "food",
+        "target_category": "sambar",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"idli\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"chili\",\n        \"green leaves\"\n      ],\n      \"pieces_visible\": 3\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chili\",\n        \"green leaves\"\n      ],\n      \"pieces_visible\": 1\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"chili\",\n        \"green leaves\"\n      ],\n      \"pieces_visible\": 1\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "idli",
+              "category": null,
+              "visible_ingredients": [
+                "rice",
+                "chili",
+                "green leaves"
+              ],
+              "pieces_visible": 3,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [
+                "chili",
+                "green leaves"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [
+                "chili",
+                "green leaves"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "uncertain"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 9.74,
+        "peak_vram_mib": 4197.97,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "idli",
+            "chutney",
+            "chutney"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-40917664",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40917664/original.jpg",
+        "kind": "food",
+        "target_category": "sambar",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"vegetable curry\",\n      \"visible_ingredients\": [\n        \"tomato\",\n        \"red bell pepper\",\n        \"green bell pepper\",\n        \"zucchini\",\n        \"eggplant\",\n        \"onion\",\n        \"carrot\",\n        \"cucumber\",\n        \"pepper\",\n        \"garlic\",\n        \"chili\",\n        \"cumin\",\n        \"coriander\",\n        \"ginger\",\n        \"cinnamon\",\n        \"cardamom\",\n        \"turmeric\",\n        \"fenugreek\",\n        \"clove\",\n        \"nutmeg\",\n        \"black pepper\",\n        \"saffron\",\n        \"chili powder\",\n        \"garam masala\",\n        \"curry",
+        "structured_output": null,
+        "latency_seconds": 10.153,
+        "peak_vram_mib": 4197.97,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-62051279",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/62051279/original.jpg",
+        "kind": "food",
+        "target_category": "rasam",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"sambar\",\n      \"visible_ingredients\": [\n        \"tomato\",\n        \"cucumber\",\n        \"green chilies\",\n        \"cumin seeds\",\n        \"coriander\",\n        \"ginger\",\n        \"onion\",\n        \"garlic\",\n        \"chickpeas\",\n        \"cabbage\",\n        \"rice\",\n        \"curry leaves\",\n        \"chutney\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"white rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n",
+        "structured_output": null,
+        "latency_seconds": 12.048,
+        "peak_vram_mib": 4194.23,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40974526",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40974526/original.jpg",
+        "kind": "food",
+        "target_category": "rasam",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"black-eyed peas soup\",\n      \"visible_ingredients\": [\n        \"black-eyed peas\",\n        \"chopped green leaves\",\n        \"chopped vegetables\",\n        \"chopped spices\"\n      ],\n      \"pieces_visible\": 0,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "black-eyed peas soup",
+              "category": null,
+              "visible_ingredients": [
+                "black-eyed peas",
+                "chopped green leaves",
+                "chopped vegetables",
+                "chopped spices"
+              ],
+              "pieces_visible": 0,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 5.551,
+        "peak_vram_mib": 4198.45,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "black-eyed peas soup"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-164140275",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/164140275/original.jpg",
+        "kind": "food",
+        "target_category": "chapati",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"pan-fried dosa\",\n      \"visible_ingredients\": [\n        \"dosa\",\n        \"rice\",\n        \"green beans\",\n        \"carrots\",\n        \"onions\",\n        \"eggs\",\n        \"mashed potatoes\"\n      ],\n      \"pieces_visible\": 2,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"green beans\",\n        \"carrots\",\n        \"onions\",\n        \"eggs\",\n        \"mashed potatoes\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"mashed potatoes",
+        "structured_output": null,
+        "latency_seconds": 10.136,
+        "peak_vram_mib": 4196.71,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-87474990",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/87474990/original.jpg",
+        "kind": "food",
+        "target_category": "chapati",
+        "source": "vlm_south_indian_eval_manifest",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"curry\",\n      \"visible_ingredients\": [\n        \"chicken\",\n        \"potatoes\",\n        \"eggplant\",\n        \"onions\",\n        \"spices\"\n      ],\n      \"pieces_visible\": 0,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chapati\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"water\"\n      ],\n      \"pieces_visible\": 4,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "curry",
+              "category": null,
+              "visible_ingredients": [
+                "chicken",
+                "potatoes",
+                "eggplant",
+                "onions",
+                "spices"
+              ],
+              "pieces_visible": 0,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            },
+            {
+              "name": "chapati",
+              "category": null,
+              "visible_ingredients": [
+                "flour",
+                "water"
+              ],
+              "pieces_visible": 4,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 10.199,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "curry",
+            "chapati"
+          ]
+        }
+      },
+      {
+        "id": "commons-si-39783609",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/39783609/original.jpg",
+        "kind": "food",
+        "target_category": "medu_vada",
+        "source": "vlm_south_indian_eval_dir",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"vada\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\"\n      ],\n      \"pieces_visible\": 3,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 25.249,
+        "peak_vram_mib": 4192.61,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-40988782",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/40988782/original.jpg",
+        "kind": "food",
+        "target_category": "medu_vada",
+        "source": "vlm_south_indian_eval_dir",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"idli\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"vada\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"upma\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"sambar\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\":",
+        "structured_output": null,
+        "latency_seconds": 10.102,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-si-62206858",
+        "image_path": "datasets/raw/vlm_south_indian_eval_20261217/62206858/original.jpg",
+        "kind": "food",
+        "target_category": "masala_dosa",
+        "source": "vlm_south_indian_eval_dir",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"uttapam\",\n      \"visible_ingredients\": [\n        \"flour\",\n        \"oil\",\n        \"turmeric\",\n        \"chilli\",\n        \"salt\"\n      ],\n      \"pieces_visible\": 10,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 5.318,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-41432080",
+        "image_path": "datasets/raw/commons_food_research/idli/41432080/da2d75cd0591d69d.jpg",
+        "kind": "food",
+        "target_category": "idli",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"rice\",\n      \"visible_ingredients\": [\n        \"rice\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "rice",
+              "category": null,
+              "visible_ingredients": [
+                "rice"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.1,
+        "peak_vram_mib": 4203.61,
+        "score": {
+          "schema_valid": true,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "rice"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-57326526",
+        "image_path": "datasets/raw/commons_food_research/idli/57326526/6cb1510f5700da92.jpg",
+        "kind": "food",
+        "target_category": "idli",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"idli\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"flour\"\n      ],\n      \"pieces_visible\": 2,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"sambar\",\n      \"visible_ingredients\": [\n        \"tomato\",\n        \"chili\",\n        \"cumin\",\n        \"coriander\",\n        \"ginger\",\n        \"onion\",\n        \"garlic\",\n        \"cabbage\",\n        \"green chilies\",\n        \"cinnamon\",\n        \"cardamom\",\n        \"cloves\",\n        \"nutmeg\",\n        \"black pepper\",\n        \"salt\",\n        \"water\"\n      ],\n      \"pieces_visible\":",
+        "structured_output": null,
+        "latency_seconds": 9.669,
+        "peak_vram_mib": 4197.97,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-1405535",
+        "image_path": "datasets/raw/commons_food_research/dosa/1405535/97f74c2a6bb81524.jpg",
+        "kind": "food",
+        "target_category": "dosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"dosa\",\n      \"visible_ingredients\": [\n        \"dosa\",\n        \"chutney\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "dosa",
+              "category": null,
+              "visible_ingredients": [
+                "dosa",
+                "chutney"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 4.397,
+        "peak_vram_mib": 4197.97,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "dosa"
+          ]
+        }
+      },
+      {
+        "id": "commons-cfr-64130235",
+        "image_path": "datasets/raw/commons_food_research/dosa/64130235/a0aa585b4257c33b.jpg",
+        "kind": "food",
+        "target_category": "dosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"dosa\",\n      \"visible_ingredients\": [\n        \"rice\",\n        \"chutney\",\n        \"sauce\",\n        \"curry\",\n        \"vegetable\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n        \"chutney\",\n       ",
+        "structured_output": null,
+        "latency_seconds": 9.565,
+        "peak_vram_mib": 4198.45,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-29708807",
+        "image_path": "datasets/raw/commons_food_research/samosa/29708807/dfd0f5c1d99f7a96.jpg",
+        "kind": "food",
+        "target_category": "samosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"potato and green bean stuffed pastry\",\n      \"visible_ingredients\": [\n        \"potato\",\n        \"green beans\",\n        \"flour\",\n        \"oil\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": null,
+        "latency_seconds": 5.016,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": false,
+          "category_matched": false,
+          "non_food_rejected": false,
+          "missed_food": true,
+          "hallucinated_on_empty": false,
+          "predicted_names": []
+        }
+      },
+      {
+        "id": "commons-cfr-154516993",
+        "image_path": "datasets/raw/commons_food_research/samosa/154516993/79389e9cb329332f.jpg",
+        "kind": "food",
+        "target_category": "samosa",
+        "source": "commons_food_research_sample",
+        "raw_text": "```json\n{\n  \"foods\": [\n    {\n      \"name\": \"samosa\",\n      \"visible_ingredients\": [\n        \"crispy pastry\",\n        \"dough\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    },\n    {\n      \"name\": \"chutney\",\n      \"visible_ingredients\": [\n        \"red sauce\"\n      ],\n      \"pieces_visible\": 1,\n      \"status\": \"observed\"\n    }\n  ],\n  \"unknown_food\": false\n}\n```",
+        "structured_output": {
+          "foods": [
+            {
+              "name": "samosa",
+              "category": null,
+              "visible_ingredients": [
+                "crispy pastry",
+                "dough"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            },
+            {
+              "name": "chutney",
+              "category": null,
+              "visible_ingredients": [
+                "red sauce"
+              ],
+              "pieces_visible": 1,
+              "alternatives": [],
+              "visual_evidence": null,
+              "status": "observed"
+            }
+          ],
+          "unknown_food": false,
+          "image_quality_warning": null
+        },
+        "latency_seconds": 6.821,
+        "peak_vram_mib": 4193.13,
+        "score": {
+          "schema_valid": true,
+          "category_matched": true,
+          "non_food_rejected": false,
+          "missed_food": false,
+          "hallucinated_on_empty": false,
+          "predicted_names": [
+            "samosa",
+            "chutney"
+          ]
+        }
+      }
+    ]
+  }
+}

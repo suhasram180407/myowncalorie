@@ -1,0 +1,153 @@
+{
+  "created_utc": "2026-12-17T00:09:45.868168+00:00",
+  "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "benchmark_manifest": "D:\\myowncalorie\\datasets\\manifests\\vlm_benchmark_manifest.json",
+  "prompt": "Look at this photograph. Reply with ONLY one minified JSON object. Use keys \"foods\" (an array of objects, each with only a \"name\" string) and \"unknown_food\" (boolean). List each distinct visible food once. If there is no food, use an empty array and unknown_food true. Do not add any other words, hidden ingredients, calories, weights or nutrient values.",
+  "note": "Prompt optimization on same AI-provisional images; no held-out accuracy claim.",
+  "samples": 7,
+  "valid_json_count": 0,
+  "results": [
+    {
+      "id": "commons-192022825",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Indian_thali_with_poori_and_rice.jpg",
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "puffed fried flatbread (poori candidate)",
+        "several bowls of sauce or curry"
+      ],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [\n    {\n        \"name\": \"Rice\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Milk\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Chicken\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Egg\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Tomato\",\n        \"unknown_food\": true\n    },\n   ",
+        "latency_seconds": 7.147,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "Unexpected content after visual JSON response"
+      }
+    },
+    {
+      "id": "commons-203675960",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Traditional_South_Indian_Rice_and_Curry_Meal_Plate.jpg",
+      "expected_visible_foods_provisional": [
+        "white rice",
+        "brown gravy on rice",
+        "red-orange sauces or curries",
+        "magenta vegetable side",
+        "cooked vegetable side"
+      ],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [\n  {\n    \"name\": \"Rice\",\n    \"unknown_food\": true\n  },\n  {\n    \"name\": \"Meat\",\n    \"unknown_food\": true\n  },\n  {\n    \"name\": \"Vegetables\",\n    \"unknown_food\": true\n  },\n  {\n    \"name\": \"Dish\",\n    \"unknown_food\": true\n  }\n]",
+        "latency_seconds": 5.793,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "Unexpected content after visual JSON response"
+      }
+    },
+    {
+      "id": "commons-140925466",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Plain_Biryani.jpg",
+      "expected_visible_foods_provisional": [
+        "seasoned rice dish (biryani candidate)",
+        "white and red onion-looking side",
+        "brown sauce"
+      ],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [['rice', 'yellow'], ['sauce', 'brown'], ['vegetables', 'white'], ['salad', 'white'], ['meat', 'brown'], ['other', 'unknown']].",
+        "latency_seconds": 2.964,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "VLM returned no JSON object"
+      }
+    },
+    {
+      "id": "commons-127180911",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Fruit_Salad_4.jpg",
+      "expected_visible_foods_provisional": [
+        "cut watermelon",
+        "cut apple",
+        "sliced banana"
+      ],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [['watermelon', '1'], ['banana', '1'], ['apple', '1'], ['orange', '1'], ['grapefruit', '1'], ['kiwi', '1'], ['grape', '1'], ['apple', '1'], ['banana', '1'], ['grapefruit', '1'], ['kiwi', '1'], ['grape', '1'], ['apple', '1'], ['banana', '1",
+        "latency_seconds": 6.252,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "VLM returned no JSON object"
+      }
+    },
+    {
+      "id": "commons-140905425",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Pizza_photo.jpg",
+      "expected_visible_foods_provisional": [
+        "sliced pizza"
+      ],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [['pizza', ['pepperoni', 'mushrooms', 'green peppers', 'onions', 'cheese']], ['pizza', ['pepperoni', 'mushrooms', 'green peppers', 'onions', 'cheese']]]",
+        "latency_seconds": 3.8,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "VLM returned no JSON object"
+      }
+    },
+    {
+      "id": "commons-40715206",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Veg_Sandwich.jpg",
+      "expected_visible_foods_provisional": [
+        "white-bread triangle sandwiches"
+      ],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [['bread', 'white'], ['tomato', 'red'], ['ketchup', 'red']]}",
+        "latency_seconds": 1.839,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "VLM returned no JSON object"
+      }
+    },
+    {
+      "id": "commons-159656798",
+      "source_file_page": "https://commons.wikimedia.org/wiki/File:Empty_plate..jpg",
+      "expected_visible_foods_provisional": [],
+      "result": {
+        "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+        "device": "cuda",
+        "raw_text": " [\n    {\n        \"name\": \"Water\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Tea\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Coffee\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Milk\",\n        \"unknown_food\": true\n    },\n    {\n        \"name\": \"Soda\",\n        \"unknown_food\": true\n    },\n   ",
+        "latency_seconds": 6.294,
+        "peak_gpu_allocated_mib": 1122.91,
+        "structured_output": null,
+        "structured_valid": false,
+        "warning": "Pretrained research VLM output is unverified visual description, not measured nutrition or segment masks.",
+        "parse_error": "Unexpected content after visual JSON response"
+      }
+    }
+  ]
+}

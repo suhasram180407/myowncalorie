@@ -1,0 +1,59 @@
+services:
+  db:
+    image: postgres:16.9-alpine
+    environment:
+      POSTGRES_DB: myowncal
+      POSTGRES_USER: myowncal
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U myowncal -d myowncal"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  migrate:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://myowncal:${POSTGRES_PASSWORD}@db:5432/myowncal
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+    depends_on:
+      db:
+        condition: service_healthy
+  seed:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["/bin/sh", "-c", "python -m scripts.import_reference_foods && python -m scripts.import_reference_micros"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://myowncal:${POSTGRES_PASSWORD}@db:5432/myowncal
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://myowncal:${POSTGRES_PASSWORD}@db:5432/myowncal
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+      TRUSTED_PROXY_HOST: frontend
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "127.0.0.1:5173:80"
+    depends_on:
+      - backend
+volumes:
+  db-data:
